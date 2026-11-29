@@ -125,6 +125,68 @@ def test_overlap_reuses_main_fares_and_dedupes_the_rest(tmp_path):
     assert sources[510] == "personal"
 
 
+def test_claim_all_reaches_a_bos_job_the_other_buckets_skip(tmp_path):
+    client, mailer, app = make_client(tmp_path)
+    token = invite(client, mailer)
+    saved = put_routes(
+        client,
+        token,
+        "BOS",
+        [{"dest": "DCA", "start": "2027-01-15", "end": "2027-01-17"}],
+    )
+    assert saved.status_code == 200, saved.text
+    other = TestClient(app)
+    invite(other, mailer, email="grace@example.com", name="Grace Hopper")
+    other_token = csrf(other)
+    saved_other = put_routes(
+        other,
+        other_token,
+        "LHR",
+        [{"dest": "LIS", "start": "2027-05-01", "end": "2027-05-05"}],
+    )
+    assert saved_other.status_code == 200, saved_other.text
+
+    auth = {"Authorization": "Bearer scraper-test-token"}
+    ewr = client.post("/api/internal/jobs/claim", json={"origin": "EWR"}, headers=auth)
+    assert ewr.status_code == 200, ewr.text
+    assert ewr.json()["jobs"] == []
+    bucket = client.post("/api/internal/jobs/claim", json={"origin": "OTHER"}, headers=auth)
+    assert bucket.status_code == 200, bucket.text
+    assert [job["origin"] for job in bucket.json()["jobs"]] == ["LHR"]
+    with app.state.SessionLocal() as db:
+        bos = db.scalar(select(ScrapeJob).where(ScrapeJob.origin == "BOS"))
+        assert bos is not None
+        assert bos.status == "pending"
+        assert bos.attempts == 0
+        assert bos.dest == "DCA"
+    released = client.post(
+        f"/api/internal/jobs/{bucket.json()['jobs'][0]['id']}/fail",
+        json={"error": "test"},
+        headers=auth,
+    )
+    assert released.status_code == 200, released.text
+
+    claimed = client.post("/api/internal/jobs/claim", json={"origin": "ALL", "limit": 5}, headers=auth)
+    assert claimed.status_code == 200, claimed.text
+    jobs = claimed.json()["jobs"]
+    assert sorted(job["origin"] for job in jobs) == ["BOS", "LHR"]
+    bos_job = next(job for job in jobs if job["origin"] == "BOS")
+    assert bos_job["dest"] == "DCA"
+    assert bos_job["window_start"] == "2027-01-15"
+    assert bos_job["window_end"] == "2027-01-17"
+    assert bos_job["trip_length_days"] == list(range(7, 16))
+    ids = [job["id"] for job in jobs]
+    for job_id in ids:
+        done = client.post(f"/api/internal/jobs/{job_id}/fail", json={"error": "test"}, headers=auth)
+        assert done.status_code == 200, done.text
+    held = client.post("/api/internal/jobs/claim", json={"origin": "ALL", "exclude": ids}, headers=auth)
+    assert held.status_code == 200, held.text
+    assert held.json()["jobs"] == []
+    with app.state.SessionLocal() as db:
+        rows = db.scalars(select(ScrapeJob)).all()
+        assert {row.status for row in rows} == {"pending"}
+
+
 def test_main_window_plan_matches_config():
     config = load_config(ROOT / "config.yaml")
     inside = plan_destination(config, "BOS", "BOG", date(2027, 3, 5), date(2027, 3, 12))
