@@ -4,5 +4,9 @@ __pycache__/
 .venv/
 venv/
 .env
+.env.*
+!.env.example
+data/
+*.db
 .DS_Store
 *.tmp

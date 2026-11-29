@@ -1,0 +1,71 @@
+name: scrape-personal
+
+on:
+  schedule:
+    # Gaps after the main origin chains (BOS 13:00, JFK 19:00, EWR 03:00 UTC).
+    # Each job joins that origin's concurrency group, so it waits instead of
+    # calling Google Flights beside the main chain. One window per run.
+    - cron: "0 16 * * *" # BOS
+    - cron: "0 22 * * *" # JFK
+    - cron: "0 6 * * *" # EWR
+    - cron: "0 9 * * *" # origins other than BOS, JFK, and EWR
+  workflow_dispatch:
+    inputs:
+      origin:
+        description: "BOS, JFK, EWR, or OTHER"
+        required: true
+        default: BOS
+
+permissions:
+  contents: read
+
+jobs:
+  personal:
+    name: ${{ matrix.origin }}
+    if: >-
+      ${{
+        (github.event_name == 'schedule' && github.event.schedule == matrix.cron) ||
+        (github.event_name == 'workflow_dispatch' && github.event.inputs.origin == matrix.origin)
+      }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    concurrency:
+      group: ${{ matrix.group }}
+      cancel-in-progress: false
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - origin: BOS
+            cron: "0 16 * * *"
+            group: scrape-BOS
+          - origin: JFK
+            cron: "0 22 * * *"
+            group: scrape-JFK
+          - origin: EWR
+            cron: "0 6 * * *"
+            group: scrape-EWR
+          - origin: OTHER
+            cron: "0 9 * * *"
+            group: scrape-personal
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      # Personal windows and fares are posted to the hosted app. Do not upload
+      # artifacts, and do not echo APP_BASE_URL or SCRAPER_TOKEN. GitHub masks
+      # those Actions secrets if they ever appear in the log.
+      - name: Scrape one personal window
+        env:
+          APP_BASE_URL: ${{ secrets.APP_BASE_URL }}
+          SCRAPER_TOKEN: ${{ secrets.SCRAPER_TOKEN }}
+          ORIGIN: ${{ matrix.origin }}
+        run: |
+          set +x
+          python -m scraper.personal_job --origin "$ORIGIN"

@@ -25,6 +25,12 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
+      - name: Leave accounts and the scrape queue off the public site
+        run: |
+          rm -f site/data/queue.json
+          find site -name '*.db' -delete
+          rm -rf site/data/accounts site/data/personal
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

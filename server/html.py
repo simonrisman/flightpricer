@@ -1,0 +1,196 @@
+"""HTML pages for accounts. The public dashboard stays in site/."""
+
+from __future__ import annotations
+
+import html
+
+
+def escape(value: object) -> str:
+    return html.escape(str(value if value is not None else ""), quote=True)
+
+
+def layout(title: str, body: str, page: str, extra_script: str = "") -> str:
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{escape(title)}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=19">
+</head>
+<body data-page="{escape(page)}">
+  <header class="top">
+    <div class="wrap top-row">
+      <div>
+        <p class="eyebrow"><a href="/">Flight Pricer</a></p>
+        <h1>{escape(title)}</h1>
+      </div>
+      <div class="top-actions" id="account-nav"></div>
+    </div>
+  </header>
+  <main class="wrap">
+    {body}
+  </main>
+  <script src="/account.js?v=2"></script>
+  {extra_script}
+</body>
+</html>
+"""
+
+
+def login_page() -> str:
+    body = """
+    <section class="auth-card">
+      <p class="note">Accounts are invite-only. There is no public sign-up.</p>
+      <form id="auth-form">
+        <label>Email <input name="email" type="email" autocomplete="username" required></label>
+        <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+        <p id="form-error" class="form-error"></p>
+        <button class="primary" type="submit">Sign in</button>
+      </form>
+      <p class="note"><a href="/account/forgot">Forgot password</a> · <a href="/request">Request access</a></p>
+    </section>
+    """
+    return layout("Sign in", body, "login")
+
+
+def request_page() -> str:
+    body = """
+    <section class="auth-card">
+      <p class="note">Ask for an account. The request is emailed to the owner, who approves or denies it.</p>
+      <form id="auth-form">
+        <label>Name <input name="name" autocomplete="name" required></label>
+        <label>Email <input name="email" type="email" autocomplete="email" required></label>
+        <label>Note <textarea name="note" maxlength="2000" placeholder="Optional"></textarea></label>
+        <p id="form-error" class="form-error"></p>
+        <p id="form-note" class="note"></p>
+        <button class="primary" type="submit">Request access</button>
+      </form>
+      <p class="note"><a href="/login">Already have an account?</a></p>
+    </section>
+    """
+    return layout("Request access", body, "request")
+
+
+def forgot_page() -> str:
+    body = """
+    <section class="auth-card">
+      <form id="auth-form">
+        <label>Email <input name="email" type="email" autocomplete="email" required></label>
+        <p id="form-error" class="form-error"></p>
+        <p id="form-note" class="note"></p>
+        <button class="primary" type="submit">Email me a reset link</button>
+      </form>
+    </section>
+    """
+    return layout("Forgot password", body, "forgot")
+
+
+def setup_page() -> str:
+    body = """
+    <section class="auth-card">
+      <p class="note">Choose a password of at least 10 characters. This link works once.</p>
+      <form id="auth-form">
+        <label>Password <input name="password" type="password" autocomplete="new-password" required></label>
+        <label>Confirm <input name="confirm" type="password" autocomplete="new-password" required></label>
+        <p id="form-error" class="form-error"></p>
+        <button class="primary" type="submit">Create account</button>
+      </form>
+    </section>
+    """
+    return layout("Set up your account", body, "setup")
+
+
+def reset_page() -> str:
+    body = """
+    <section class="auth-card">
+      <p class="note">Choose a new password of at least 10 characters. This link works once.</p>
+      <form id="auth-form">
+        <label>New password <input name="password" type="password" autocomplete="new-password" required></label>
+        <label>Confirm <input name="confirm" type="password" autocomplete="new-password" required></label>
+        <p id="form-error" class="form-error"></p>
+        <button class="primary" type="submit">Save password</button>
+      </form>
+    </section>
+    """
+    return layout("Reset password", body, "reset")
+
+
+def me_page() -> str:
+    body = """
+    <p class="note">One origin airport and up to five destinations. Each departure window is at most 31 days. Dates the main scrape already covers are reused. Anything outside that is scheduled on its own, and identical requests are fetched once.</p>
+    <section class="auth-card" id="watch-form-card">
+      <form id="watch-form">
+        <label>Origin airport <input name="origin" maxlength="3" autocapitalize="characters" placeholder="BOS" required></label>
+        <div id="destinations"></div>
+        <p><button type="button" class="secondary" id="add-dest">Add destination</button></p>
+        <p id="form-error" class="form-error"></p>
+        <button class="primary" type="submit">Save routes</button>
+      </form>
+    </section>
+    <div id="routes" class="route-list"></div>
+    """
+    return layout("My routes", body, "me", '<script src="/me.js?v=1"></script>')
+
+
+def admin_home() -> str:
+    body = """
+    <section class="auth-card">
+      <p><a href="/admin/requests">Access requests</a></p>
+      <p><a href="/admin/queue">Scrape queue</a></p>
+    </section>
+    """
+    return layout("Admin", body, "admin")
+
+
+def admin_requests_page() -> str:
+    body = """
+    <section class="auth-card">
+      <p class="note">Approve sends a one-time setup link. Deny closes the request.</p>
+      <div id="request-list"></div>
+    </section>
+    """
+    return layout("Access requests", body, "admin-requests")
+
+
+def admin_queue_page() -> str:
+    body = """
+    <p class="note">This queue is only available to the owner account.</p>
+    <section id="queue" aria-label="Scrape queue"></section>
+    """
+    return layout("Scrape queue", body, "queue", '<script src="/queue.js?v=1"></script>')
+
+
+def decide_page(name: str, email: str, note: str, token: str, action: str) -> str:
+    preferred = "deny" if action == "deny" else "approve"
+    body = f"""
+    <section class="auth-card" data-token="{escape(token)}" data-action="{escape(preferred)}">
+      <p><strong>{escape(name)}</strong> · {escape(email)}</p>
+      <p class="note">{escape(note).replace(chr(10), "<br>")}</p>
+      <p id="form-error" class="form-error"></p>
+      <p id="form-note" class="note"></p>
+      <div class="row-actions">
+        <button type="button" class="primary" id="approve">Approve</button>
+        <button type="button" class="secondary" id="deny">Deny</button>
+      </div>
+    </section>
+    """
+    return layout("Review request", body, "decide")
+
+
+def invalid_link(message: str) -> str:
+    body = f'<section class="auth-card"><p>{escape(message)}</p></section>'
+    return layout("Link expired", body, "invalid")
+
+
+def forbidden_page() -> str:
+    body = """
+    <section class="auth-card">
+      <p>This page is only for the owner account.</p>
+      <p class="note"><a href="/">Back to the dashboard</a></p>
+    </section>
+    """
+    return layout("Not available", body, "forbidden")
