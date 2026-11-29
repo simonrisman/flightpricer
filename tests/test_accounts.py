@@ -39,7 +39,7 @@ def test_invite_login_logout_and_reset(tmp_path):
     assert quiet.status_code == 200
     assert quiet.json()["message"] == forgot.json()["message"]
     assert mailer.outbox[-1]["to"] == "ada@example.com"
-    reset_token = grab(mailer.outbox[-1]["text"], "Reset-Token")
+    reset_token = grab(mailer.outbox[-1]["text"], "reset")
     reused = post(
         client,
         "/api/account/reset",
@@ -69,7 +69,7 @@ def test_reset_link_expires(tmp_path):
     post(client, "/api/logout", {}, token)
     token = csrf(client)
     assert post(client, "/api/account/forgot", {"email": "ada@example.com"}, token).status_code == 200
-    reset_token = grab(mailer.outbox[-1]["text"], "Reset-Token")
+    reset_token = grab(mailer.outbox[-1]["text"], "reset")
     app.state.clock.current += timedelta(hours=2)
     expired = post(
         client,
@@ -90,7 +90,7 @@ def test_decision_link_is_single_use_and_names_are_escaped(tmp_path):
         token,
     )
     assert response.status_code == 200
-    decision = grab(mailer.outbox[-1]["text"], "Decision-Token")
+    decision = grab(mailer.outbox[-1]["text"], "decision")
     page = client.get(f"/decide/{decision}")
     assert page.status_code == 200
     assert "<Ada>" not in page.text
@@ -105,9 +105,9 @@ def test_setup_link_is_single_use(tmp_path):
     client, mailer, _app = make_client(tmp_path)
     token = csrf(client)
     post(client, "/api/access-requests", {"name": "Ada", "email": "ada@example.com", "note": ""}, token)
-    decision = grab(mailer.outbox[-1]["text"], "Decision-Token")
+    decision = grab(mailer.outbox[-1]["text"], "decision")
     post(client, "/api/decide", {"token": decision, "action": "approve"}, token)
-    setup = grab(mailer.outbox[-1]["text"], "Setup-Token")
+    setup = grab(mailer.outbox[-1]["text"], "setup")
     body = {"token": setup, "password": "correct horse battery", "confirm": "correct horse battery"}
     assert post(client, "/api/account/setup", body, token).status_code == 200
     assert post(client, "/api/account/setup", body, token).status_code == 400
@@ -173,7 +173,7 @@ def test_admin_password_comes_from_the_environment_and_is_not_reset(tmp_path):
     post(client, "/api/account/forgot", {"email": "simon.risman@gmail.com"}, token)
     from tests.accounts_support import grab
 
-    reset_token = grab(app.state.mailer.outbox[-1]["text"], "Reset-Token")
+    reset_token = grab(app.state.mailer.outbox[-1]["text"], "reset")
     assert post(
         client,
         "/api/account/reset",
@@ -258,3 +258,116 @@ def test_public_dashboard_files_drop_the_token_panel_and_queue():
     assert "data/queue.json" not in script
     assert "emitYaml" not in helpers
     assert "rm -f site/data/queue.json" in pages
+
+
+def test_access_request_confirmation_and_duplicate_pending(tmp_path):
+    client, mailer, _app = make_client(tmp_path)
+    token = csrf(client)
+    first = post(
+        client,
+        "/api/access-requests",
+        {"name": "Ada", "email": "ada@example.com", "note": "please"},
+        token,
+    )
+    assert first.status_code == 200
+    assert first.json()["status"] == "created"
+    assert "Request sent" in first.json()["message"]
+    assert len(mailer.outbox) == 1
+    second = post(
+        client,
+        "/api/access-requests",
+        {"name": "Ada", "email": "ada@example.com", "note": "again"},
+        token,
+    )
+    assert second.status_code == 200
+    assert second.json()["status"] == "pending"
+    assert "already received" in second.json()["message"]
+    assert len(mailer.outbox) == 1
+    page = client.get("/request")
+    assert page.status_code == 200
+    assert 'id="request-card"' in page.text
+    assert "FareWatch" in page.text
+    assert "Flight Pricer" not in page.text
+
+
+def test_emails_are_branded_multipart_without_raw_tokens(tmp_path):
+    client, mailer, _app = make_client(tmp_path, app_base_url="https://farewatch.dev")
+    token = csrf(client)
+    post(client, "/api/access-requests", {"name": "Ada", "email": "ada@example.com", "note": "hello"}, token)
+    owner = mailer.outbox[-1]
+    assert owner["to"] == "simon.risman@gmail.com"
+    assert owner["reply_to"] == "simon.risman@gmail.com"
+    assert owner["subject"] == "Ada requested FareWatch access"
+    assert "Decision-Token" not in owner["text"]
+    assert "Decision-Token" not in owner["html"]
+    assert "https://farewatch.dev/decide/" in owner["text"]
+    assert 'href="https://farewatch.dev/decide/' in owner["html"]
+    assert "FareWatch" in owner["html"]
+    assert "<html" in owner["html"]
+    decision = grab(owner["text"], "decision")
+    assert grab(owner["html"], "decision") == decision
+    post(client, "/api/decide", {"token": decision, "action": "approve"}, token)
+    setup_mail = mailer.outbox[-1]
+    assert setup_mail["to"] == "ada@example.com"
+    assert setup_mail["subject"] == "Set up your FareWatch account"
+    assert "Setup-Token" not in setup_mail["text"]
+    assert "https://farewatch.dev/account/setup?token=" in setup_mail["text"]
+    assert "https://farewatch.dev/account/setup?token=" in setup_mail["html"]
+    assert "farewatch-tau.vercel.app" not in setup_mail["text"]
+    setup = grab(setup_mail["text"], "setup")
+    post(
+        client,
+        "/api/account/setup",
+        {"token": setup, "password": "correct horse battery", "confirm": "correct horse battery"},
+        token,
+    )
+    post(client, "/api/logout", {}, token)
+    token = csrf(client)
+    post(client, "/api/account/forgot", {"email": "ada@example.com"}, token)
+    reset_mail = mailer.outbox[-1]
+    assert reset_mail["subject"] == "Reset your FareWatch password"
+    assert "Reset-Token" not in reset_mail["text"]
+    assert "Reset-Token" not in reset_mail["html"]
+    assert "https://farewatch.dev/account/reset?token=" in reset_mail["text"]
+    assert reset_mail["reply_to"] == "simon.risman@gmail.com"
+
+
+def test_admin_can_resend_setup_email(tmp_path):
+    client, mailer, app = make_client(tmp_path, app_base_url="https://farewatch.dev")
+    token = csrf(client)
+    post(client, "/api/access-requests", {"name": "Ada", "email": "ada@example.com", "note": ""}, token)
+    decision = grab(mailer.outbox[-1]["text"], "decision")
+    post(client, "/api/decide", {"token": decision, "action": "approve"}, token)
+    first_setup = grab(mailer.outbox[-1]["text"], "setup")
+    owner = TestClient(app)
+    token = csrf(owner)
+    assert post(owner, "/api/login", {"email": "simon.risman@gmail.com", "password": "owner-password-12"}, token).status_code == 200
+    rows = owner.get("/api/admin/requests").json()["requests"]
+    row = next(item for item in rows if item["email"] == "ada@example.com")
+    assert row["needs_setup"] is True
+    resend = post(owner, f"/api/admin/requests/{row['id']}/resend", {}, token)
+    assert resend.status_code == 200
+    second = mailer.outbox[-1]
+    assert second["to"] == "ada@example.com"
+    assert second["subject"] == "Set up your FareWatch account"
+    second_setup = grab(second["text"], "setup")
+    assert second_setup != first_setup
+    stale = post(
+        client,
+        "/api/account/setup",
+        {"token": first_setup, "password": "correct horse battery", "confirm": "correct horse battery"},
+        csrf(client),
+    )
+    assert stale.status_code == 400
+    created = post(
+        client,
+        "/api/account/setup",
+        {"token": second_setup, "password": "correct horse battery", "confirm": "correct horse battery"},
+        csrf(client),
+    )
+    assert created.status_code == 200
+    again = post(owner, f"/api/admin/requests/{row['id']}/resend", {}, token)
+    assert again.status_code == 409
+    rows = owner.get("/api/admin/requests").json()["requests"]
+    row = next(item for item in rows if item["email"] == "ada@example.com")
+    assert row["needs_setup"] is False

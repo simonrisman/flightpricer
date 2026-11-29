@@ -107,8 +107,24 @@ document.addEventListener("DOMContentLoaded", async function () {
             showError(result.data.error || "Could not send the request.");
             return;
           }
-          form.reset();
-          showNote(result.data.message || "Request received.");
+          const card = document.getElementById("request-card") || form.closest(".auth-card");
+          const title = document.createElement("h2");
+          title.className = "auth-confirm-title";
+          title.textContent = result.data.status === "pending" ? "Access already requested" : "Request sent";
+          const message = document.createElement("p");
+          message.className = "note";
+          message.textContent = result.data.message || "You'll get an email once it's approved.";
+          const signin = document.createElement("p");
+          signin.className = "note";
+          const link = document.createElement("a");
+          link.href = "/login";
+          link.textContent = "Already have an account? Sign in";
+          signin.append(link);
+          if (card) {
+            card.replaceChildren(title, message, signin);
+          } else {
+            form.replaceWith(title, message);
+          }
           return;
         }
         if (page === "forgot") {
@@ -207,6 +223,25 @@ document.addEventListener("DOMContentLoaded", async function () {
         approve.addEventListener("click", function () { send("approve"); });
         deny.addEventListener("click", function () { send("deny"); });
         actions.append(approve, deny);
+        card.append(actions);
+      } else if (row.needs_setup) {
+        const actions = document.createElement("div");
+        actions.className = "row-actions";
+        const resend = document.createElement("button");
+        resend.type = "button";
+        resend.className = "secondary";
+        resend.textContent = "Resend setup email";
+        resend.addEventListener("click", async function () {
+          resend.disabled = true;
+          const result = await postJson("/api/admin/requests/" + encodeURIComponent(row.id) + "/resend", {}, session.csrf);
+          resend.disabled = false;
+          if (!result.ok) {
+            meta.textContent = result.data.error || "Could not send the email.";
+            return;
+          }
+          meta.textContent = "Setup email sent.";
+        });
+        actions.append(resend);
         card.append(actions);
       }
       host.append(card);

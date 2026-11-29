@@ -1,4 +1,4 @@
-"""Flight Pricer account app.
+"""FareWatch account app.
 
 The public dashboard remains the static site. This process adds invite-only
 accounts, personal routes, and the admin-only scrape queue.
@@ -42,7 +42,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
     dummy_hash = hasher.hash(secrets.token_urlsafe(24))
     with session_factory() as db:
         services.bootstrap_admin(db, settings, hasher)
-    app = FastAPI(title="Flight Pricer")
+    app = FastAPI(title="FareWatch")
     app.state.settings = settings
     app.state.SessionLocal = session_factory
     app.state.mailer = mailer or build_mailer(settings.email_backend, settings.resend_api_key, settings.email_from)
@@ -141,7 +141,7 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         check_csrf(request)
         database = db()
         try:
-            services.request_access(
+            status = services.request_access(
                 database,
                 settings,
                 app.state.mailer,
@@ -153,7 +153,11 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             )
         finally:
             database.close()
-        return {"ok": True, "message": "Request received. If it is new, the owner gets an email."}
+        if status == "pending":
+            message = "We've already received your request. You'll get an email once it's reviewed."
+        else:
+            message = "Request sent — you'll get an email once it's approved."
+        return {"ok": True, "status": status, "message": message}
 
     @app.post("/api/login")
     async def login_route(request: Request):
@@ -333,6 +337,17 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
         finally:
             database.close()
         return {"ok": True}
+
+    @app.post("/api/admin/requests/{request_id}/resend")
+    def admin_resend(request_id: str, request: Request):
+        check_csrf(request)
+        database = db()
+        try:
+            require_admin_api(request, database)
+            services.resend_setup_email(database, settings, app.state.mailer, request_id, now())
+        finally:
+            database.close()
+        return {"ok": True, "message": "Setup email sent."}
 
     @app.get("/api/admin/queue")
     def admin_queue(request: Request):

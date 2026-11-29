@@ -18,7 +18,7 @@ from scraper.config import AppConfig, ConfigError, load_config
 from scraper.coverage import DestinationPlan, plan_destination, reused_searches
 from server.db import AccessRequest, ResetToken, ScrapeJob, User, Watch, WatchDest
 from server.errors import ServiceError
-from server.mail import Mailer
+from server.mail import EmailMessage, Mailer, branded_email
 from server.security import (
     as_utc,
     check_password_rules,
@@ -187,9 +187,38 @@ def bootstrap_admin(db: Session, settings: Settings, hasher) -> None:
     logger.info("admin account is ready")
 
 
-def _send(mailer: Mailer, to: str, subject: str, text: str) -> None:
+def _compose_email(
+    settings: Settings,
+    *,
+    to: str,
+    subject: str,
+    heading: str,
+    body: str,
+    footer: str,
+    button_label: str | None = None,
+    button_url: str | None = None,
+    preview: str = "",
+) -> EmailMessage:
+    text, html = branded_email(
+        preview=preview or heading,
+        heading=heading,
+        body=body,
+        button_label=button_label,
+        button_url=button_url,
+        footer=footer,
+    )
+    return EmailMessage(
+        to=to,
+        subject=subject,
+        text=text,
+        html=html,
+        reply_to=settings.owner_email,
+    )
+
+
+def _send(mailer: Mailer, message: EmailMessage) -> None:
     try:
-        mailer.send(to, subject, text)
+        mailer.send(message)
     except Exception as exc:
         logger.error("email send failed")
         raise ServiceError("The email could not be sent. Try again later.", 503) from exc
@@ -205,7 +234,7 @@ def request_access(
     note: object,
     ip: str,
     now: datetime,
-) -> None:
+) -> str:
     enforce_rate(db, f"request:ip:{ip}", settings.request_ip_limit, settings.request_ip_window, now)
     clean_name = normalize_name(name)
     clean_email = normalize_email(email)
@@ -221,7 +250,7 @@ def request_access(
         select(AccessRequest).where(AccessRequest.email == clean_email, AccessRequest.status == "pending")
     )
     if pending is not None:
-        return
+        return "pending"
     token = new_token()
     row = AccessRequest(
         id=secrets.token_hex(16),
@@ -236,20 +265,28 @@ def request_access(
     db.add(row)
     db.commit()
     review = f"{settings.app_base_url}/decide/{token}"
-    text = (
-        f"{clean_name} <{clean_email}> asked for a Flight Pricer account.\n\n"
-        f"Note:\n{clean_note or '(none)'}\n\n"
-        f"Review, approve, or deny:\n{review}\n\n"
-        f"Decision-Token: {token}\n\n"
-        f"You can also review requests while signed in as the owner:\n"
-        f"{settings.app_base_url}/admin/requests\n"
-    )
+    admin = f"{settings.app_base_url}/admin/requests"
+    note_block = clean_note or "(none)"
     try:
-        _send(mailer, settings.owner_email, f"Flight Pricer access request from {clean_name}", text)
+        _send(
+            mailer,
+            _compose_email(
+                settings,
+                to=settings.owner_email,
+                subject=f"{clean_name} requested FareWatch access",
+                heading="New access request",
+                body=f"{clean_name} ({clean_email}) asked for a FareWatch account.\n\nNote:\n{note_block}\n\nYou can also review requests while signed in:\n{admin}",
+                button_label="Review request",
+                button_url=review,
+                footer="You received this because you are the FareWatch owner.",
+                preview=f"{clean_name} requested FareWatch access",
+            ),
+        )
     except ServiceError:
         db.delete(row)
         db.commit()
         raise
+    return "created"
 
 
 def _pending_by_decision_token(db: Session, settings: Settings, token: str, now: datetime) -> AccessRequest:
@@ -272,29 +309,69 @@ def _finish_approval(db: Session, settings: Settings, mailer: Mailer, row: Acces
         row.status = "approved"
         row.decided_at = now
         row.decision_token_hash = None
-        text = (
-            "You already have a Flight Pricer account.\n\n"
-            f"Sign in: {settings.app_base_url}/login\n"
-            f"Forgot password: {settings.app_base_url}/account/forgot\n"
-        )
-        _send(mailer, row.email, "Your Flight Pricer account is ready", text)
+        _send(mailer, _account_ready_email(settings, row.email))
         db.commit()
         return
+    _issue_setup_email(db, settings, mailer, row, now, mark_approved=True)
+
+
+def _account_ready_email(settings: Settings, email: str) -> EmailMessage:
+    login = f"{settings.app_base_url}/login"
+    return _compose_email(
+        settings,
+        to=email,
+        subject="Your FareWatch account is ready",
+        heading="Your FareWatch account is ready",
+        body="You already have a FareWatch account. Sign in with your existing password, or reset it if you need to.",
+        button_label="Sign in",
+        button_url=login,
+        footer="You received this because a FareWatch access request for this email was approved.",
+    )
+
+
+def _issue_setup_email(
+    db: Session,
+    settings: Settings,
+    mailer: Mailer,
+    row: AccessRequest,
+    now: datetime,
+    *,
+    mark_approved: bool,
+) -> None:
     setup = new_token()
     row.setup_token_hash = hash_token(settings.session_secret, setup)
     row.setup_expires_at = now + timedelta(seconds=settings.setup_ttl)
     link = f"{settings.app_base_url}/account/setup?token={setup}"
-    text = (
-        "Your Flight Pricer access request was approved.\n\n"
-        "Set a password with this one-time link. It expires in 7 days.\n\n"
-        f"{link}\n\n"
-        f"Setup-Token: {setup}\n"
+    _send(
+        mailer,
+        _compose_email(
+            settings,
+            to=row.email,
+            subject="Set up your FareWatch account",
+            heading="Set up your FareWatch account",
+            body="Your FareWatch access request was approved. Set a password with this one-time link. It expires in 7 days.",
+            button_label="Set your password",
+            button_url=link,
+            footer="You received this because your FareWatch access request was approved. If you did not request access, you can ignore this email.",
+        ),
     )
-    _send(mailer, row.email, "Set up your Flight Pricer account", text)
-    row.status = "approved"
-    row.decided_at = now
-    row.decision_token_hash = None
+    if mark_approved:
+        row.status = "approved"
+        row.decided_at = now
+        row.decision_token_hash = None
     db.commit()
+
+
+def resend_setup_email(db: Session, settings: Settings, mailer: Mailer, request_id: str, now: datetime) -> None:
+    row = db.get(AccessRequest, request_id)
+    if row is None:
+        raise ServiceError("Request not found.", 404)
+    if row.status != "approved":
+        raise ServiceError("Only approved requests can be sent a setup email.", 409)
+    existing = db.scalar(select(User).where(User.email == row.email))
+    if existing is not None and existing.password_hash:
+        raise ServiceError("This account is already set up.", 409)
+    _issue_setup_email(db, settings, mailer, row, now, mark_approved=False)
 
 
 def decide_with_token(
@@ -343,30 +420,44 @@ def _deny(db: Session, mailer: Mailer, settings: Settings, row: AccessRequest, n
     row.decision_token_hash = None
     row.setup_token_hash = None
     db.commit()
-    text = (
-        "Your Flight Pricer access request was not approved.\n\n"
-        "If you think this is a mistake, reply to the owner.\n"
-    )
     try:
-        mailer.send(row.email, "Flight Pricer access request", text)
+        mailer.send(
+            _compose_email(
+                settings,
+                to=row.email,
+                subject="Update on your FareWatch access request",
+                heading="Update on your FareWatch access request",
+                body="Your FareWatch access request was not approved. If you think this is a mistake, reply to this email.",
+                footer="You received this because you requested FareWatch access.",
+            )
+        )
     except Exception:
         logger.error("denial email failed")
 
 
 def list_requests(db: Session) -> list[dict]:
     rows = db.scalars(select(AccessRequest).order_by(AccessRequest.created_at.desc()).limit(50)).all()
-    return [
-        {
-            "id": row.id,
-            "name": row.name,
-            "email": row.email,
-            "note": row.note,
-            "status": row.status,
-            "created_at": iso(row.created_at),
-            "decided_at": iso(row.decided_at),
-        }
-        for row in rows
-    ]
+    emails = {row.email for row in rows}
+    users = {}
+    if emails:
+        users = {user.email: user for user in db.scalars(select(User).where(User.email.in_(emails))).all()}
+    result = []
+    for row in rows:
+        user = users.get(row.email)
+        needs_setup = row.status == "approved" and (user is None or not user.password_hash)
+        result.append(
+            {
+                "id": row.id,
+                "name": row.name,
+                "email": row.email,
+                "note": row.note,
+                "status": row.status,
+                "created_at": iso(row.created_at),
+                "decided_at": iso(row.decided_at),
+                "needs_setup": needs_setup,
+            }
+        )
+    return result
 
 
 def setup_account(
@@ -465,14 +556,20 @@ def forgot_password(
     db.add(reset)
     db.commit()
     link = f"{settings.app_base_url}/account/reset?token={token}"
-    text = (
-        "Reset your Flight Pricer password with this one-time link. It expires in 1 hour.\n\n"
-        f"{link}\n\n"
-        f"Reset-Token: {token}\n\n"
-        "If you did not ask for this, you can ignore the email.\n"
-    )
     try:
-        _send(mailer, user.email, "Reset your Flight Pricer password", text)
+        _send(
+            mailer,
+            _compose_email(
+                settings,
+                to=user.email,
+                subject="Reset your FareWatch password",
+                heading="Reset your FareWatch password",
+                body="Use this one-time link to choose a new password. It expires in 1 hour.",
+                button_label="Reset password",
+                button_url=link,
+                footer="You received this because a password reset was requested for this FareWatch account. If you did not ask for this, you can ignore the email.",
+            ),
+        )
     except ServiceError:
         db.delete(reset)
         db.commit()

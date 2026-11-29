@@ -206,7 +206,7 @@ function syncOriginToggle() {
 
 function renderHeader() {
   syncOriginToggle();
-  const title = (state.config && state.config.settings && state.config.settings.dashboard_title) || "Flight Pricer";
+  const title = (state.config && state.config.settings && state.config.settings.dashboard_title) || "FareWatch";
   document.getElementById("title").textContent = title;
   document.title = title;
   const status = state.status || {};
