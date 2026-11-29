@@ -1,24 +1,30 @@
 {
-  "last_run": "2026-11-29T22:24:51Z",
+  "last_run": "2026-11-29T22:33:06Z",
   "state": "degraded",
-  "searches_planned": 315,
-  "searches_attempted": 315,
-  "searches_succeeded": 311,
+  "searches_planned": 244,
+  "searches_attempted": 244,
+  "searches_succeeded": 151,
   "errors": [
-    "BOS->BCN 2027-05-27: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
-    "BOS->BCN 2027-05-29: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
-    "BOS->BCN 2027-06-07: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
-    "BOS->BCN 2027-06-07: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC"
+    "BOS->TBS 2027-08-28: empty result",
+    "BOS->TBS 2027-08-29: empty result",
+    "BOS->TBS 2027-08-30: empty result",
+    "BOS->TBS 2027-08-31: empty result",
+    "BOS->TBS 2027-09-03: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "BOS->TBS 2027-09-05: empty result",
+    "BOS->TBS 2027-09-07: empty result",
+    "BOS->TBS 2027-09-07: empty result",
+    "BOS->TBS 2027-09-08: empty result",
+    "BOS->TBS 2027-09-08: empty result"
   ],
-  "last_success": "2026-11-29T22:24:51Z",
+  "last_success": "2026-11-29T22:33:06Z",
   "coverage": {
-    "total": 315,
-    "scheduled": 315,
+    "total": 244,
+    "scheduled": 244,
     "offset": 0,
     "origin": "BOS",
     "mode": "price-pass",
-    "date_calls": 43,
-    "calendar_calls": 43,
+    "date_calls": 26,
+    "calendar_calls": 26,
     "detail_calls": 3,
     "origins": {
       "BOS": "merged"
