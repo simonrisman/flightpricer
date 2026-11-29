@@ -5,7 +5,7 @@ settings:
   max_requests_per_run: 3000
   delay_seconds: [3, 7]
   cooldown_minutes: 3
-  dashboard_title: "Flight Pricer"
+  dashboard_title: "FareWatch"
   source: fast_flights
   github_repo: simonrisman/flightpricer
 

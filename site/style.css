@@ -463,3 +463,10 @@ dialog p { color: var(--muted); }
   .table-wrap td::before { content: attr(data-label); color: var(--muted); font-weight: 600; }
   .links { justify-content: flex-end; }
 }
+
+.auth-confirm-title {
+  margin: 0 0 10px;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.4rem;
+  color: var(--ink, #1b1b1b);
+}

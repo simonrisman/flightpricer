@@ -25,7 +25,7 @@ def layout(title: str, body: str, page: str, extra_script: str = "") -> str:
   <header class="top">
     <div class="wrap top-row">
       <div>
-        <p class="eyebrow"><a href="/">Flight Pricer</a></p>
+        <p class="eyebrow"><a href="/">FareWatch</a></p>
         <h1>{escape(title)}</h1>
       </div>
       <div class="top-actions" id="account-nav"></div>
@@ -34,7 +34,7 @@ def layout(title: str, body: str, page: str, extra_script: str = "") -> str:
   <main class="wrap">
     {body}
   </main>
-  <script src="/account.js?v=2"></script>
+  <script src="/account.js?v=3"></script>
   {extra_script}
 </body>
 </html>
@@ -59,7 +59,7 @@ def login_page() -> str:
 
 def request_page() -> str:
     body = """
-    <section class="auth-card">
+    <section class="auth-card" id="request-card">
       <p class="note">Ask for an account. The request is emailed to the owner, who approves or denies it.</p>
       <form id="auth-form">
         <label>Name <input name="name" autocomplete="name" required></label>
@@ -149,7 +149,7 @@ def admin_home() -> str:
 def admin_requests_page() -> str:
     body = """
     <section class="auth-card">
-      <p class="note">Approve sends a one-time setup link. Deny closes the request.</p>
+      <p class="note">Approve sends a one-time setup link. Deny closes the request. You can resend the setup email if someone did not receive it.</p>
       <div id="request-list"></div>
     </section>
     """

@@ -87,8 +87,13 @@ class Clock:
         return self.current
 
 
-def grab(text: str, label: str) -> str:
-    match = re.search(rf"{label}: (\S+)", text)
+def grab(text: str, kind: str) -> str:
+    patterns = {
+        "decision": r"/decide/([A-Za-z0-9_-]+)",
+        "setup": r"/account/setup\?token=([A-Za-z0-9_-]+)",
+        "reset": r"/account/reset\?token=([A-Za-z0-9_-]+)",
+    }
+    match = re.search(patterns[kind], text)
     assert match, text
     return match.group(1)
 
@@ -145,14 +150,14 @@ def invite(client: TestClient, mailer: MemoryMailer, email: str = "ada@example.c
     response = post(client, "/api/access-requests", {"name": name, "email": email, "note": "please"}, token)
     assert response.status_code == 200, response.text
     assert mailer.outbox[-1]["to"] == "simon.risman@gmail.com"
-    decision = grab(mailer.outbox[-1]["text"], "Decision-Token")
+    decision = grab(mailer.outbox[-1]["text"], "decision")
     page = client.get(f"/decide/{decision}")
     assert page.status_code == 200
     assert name in page.text
     assert "&lt;" not in name
     approved = post(client, "/api/decide", {"token": decision, "action": "approve"}, token)
     assert approved.status_code == 200, approved.text
-    setup = grab(mailer.outbox[-1]["text"], "Setup-Token")
+    setup = grab(mailer.outbox[-1]["text"], "setup")
     created = post(
         client,
         "/api/account/setup",
