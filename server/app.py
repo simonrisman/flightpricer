@@ -25,6 +25,22 @@ SESSION_COOKIE = "fp_session"
 CSRF_COOKIE = "fp_csrf"
 
 
+def _exclude_ids(raw: object) -> set[str]:
+    if raw is None:
+        return set()
+    if not isinstance(raw, list) or len(raw) > 200:
+        raise ServiceError("exclude must be a list of job ids.", 400)
+    found: set[str] = set()
+    for item in raw:
+        text = str(item or "").strip()
+        if not text:
+            continue
+        if len(text) > 64:
+            raise ServiceError("exclude must be a list of job ids.", 400)
+        found.add(text)
+    return found
+
+
 class PublicFiles(StaticFiles):
     async def get_response(self, path: str, scope):
         normalized = path.replace("\\", "/").lstrip("/")
@@ -383,7 +399,13 @@ def create_app(settings: Settings | None = None, mailer: Mailer | None = None) -
             raise ServiceError("limit must be a number.", 400) from exc
         database = db()
         try:
-            jobs = services.claim_jobs(database, str(data.get("origin") or ""), limit, now())
+            jobs = services.claim_jobs(
+                database,
+                str(data.get("origin") or ""),
+                limit,
+                now(),
+                _exclude_ids(data.get("exclude")),
+            )
         finally:
             database.close()
         return {"jobs": jobs}

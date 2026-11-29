@@ -63,6 +63,9 @@ MAIN_ORIGINS = ("BOS", "JFK", "EWR")
 STALE_CLAIM = timedelta(hours=3)
 REFRESH_AFTER = timedelta(hours=20)
 MAX_ATTEMPTS = 3
+# One personal run can drain a small invite-only queue. Pending jobs sort
+# ahead of refreshes, so a full batch still picks up new watches first.
+CLAIM_CAP = 20
 
 
 def iso(value: datetime | None) -> str | None:
@@ -795,16 +798,27 @@ def _job_spec(job: ScrapeJob) -> dict:
     }
 
 
-def claim_jobs(db: Session, origin: str, limit: int, now: datetime) -> list[dict]:
+def claim_jobs(
+    db: Session,
+    origin: str,
+    limit: int,
+    now: datetime,
+    exclude: set[str] | None = None,
+) -> list[dict]:
     code = origin.strip().upper()
-    if code == "OTHER":
+    if code == "ALL":
+        rows = db.scalars(select(ScrapeJob)).all()
+    elif code == "OTHER":
         rows = db.scalars(select(ScrapeJob).where(ScrapeJob.origin.notin_(MAIN_ORIGINS))).all()
     elif AIRPORT.fullmatch(code):
         rows = db.scalars(select(ScrapeJob).where(ScrapeJob.origin == code)).all()
     else:
-        raise ServiceError("origin must be an airport code or OTHER.", 400)
+        raise ServiceError("origin must be an airport code, ALL, or OTHER.", 400)
+    skipped = exclude or set()
     eligible: list[tuple[int, datetime, ScrapeJob]] = []
     for job in rows:
+        if job.id in skipped:
+            continue
         if job.status == "running" and job.claimed_at and as_utc(job.claimed_at) <= now - STALE_CLAIM:
             if job.attempts >= MAX_ATTEMPTS:
                 job.status = "failed"
@@ -828,7 +842,7 @@ def claim_jobs(db: Session, origin: str, limit: int, now: datetime) -> list[dict
         if take:
             eligible.append((rank, job.created_at, job))
     eligible.sort(key=lambda item: (item[0], as_utc(item[1])))
-    chosen = [job for _rank, _created, job in eligible[: max(1, min(limit, 2))]]
+    chosen = [job for _rank, _created, job in eligible[: max(1, min(limit, CLAIM_CAP))]]
     for job in chosen:
         job.status = "running"
         job.claimed_at = now

@@ -2,69 +2,29 @@ name: scrape-personal
 
 on:
   schedule:
-    # Gaps after the main origin chains (BOS 13:00, JFK 19:00, EWR 03:00 UTC).
-    # Each job joins that origin's concurrency group, so it waits instead of
-    # calling Google Flights beside the main chain. One window per run.
-    - cron: "0 16 * * *" # BOS
-    - cron: "0 22 * * *" # JFK
-    - cron: "0 6 * * *" # EWR
-    - cron: "0 9 * * *" # origins other than BOS, JFK, and EWR
+    # Four times a day, in the gaps after the main chains (BOS 13:00, JFK 19:00,
+    # EWR 03:00 UTC). Minute 17 avoids the crowded start of the hour. Every run
+    # drains pending jobs for every origin and refreshes jobs older than the
+    # server's 20-hour window, so one missed or delayed slot does not leave a
+    # watch waiting on its own airport. GitHub may still start these late.
+    - cron: "17 6 * * *"
+    - cron: "17 9 * * *"
+    - cron: "17 16 * * *"
+    - cron: "17 22 * * *"
   workflow_dispatch:
-    inputs:
-      origin:
-        description: "BOS, JFK, EWR, or OTHER"
-        required: true
-        default: BOS
 
 permissions:
   contents: read
 
 jobs:
-  # The matrix context is not available in a job-level if, so one small job
-  # picks the origin for this trigger and the scrape job reads it from needs.
-  pick:
-    runs-on: ubuntu-latest
-    outputs:
-      matrix: ${{ steps.pick.outputs.matrix }}
-    steps:
-      - id: pick
-        env:
-          EVENT: ${{ github.event_name }}
-          SCHEDULE: ${{ github.event.schedule }}
-          INPUT_ORIGIN: ${{ github.event.inputs.origin }}
-        run: |
-          set -eu
-          if [ "$EVENT" = "workflow_dispatch" ]; then
-            origin="$INPUT_ORIGIN"
-          else
-            case "$SCHEDULE" in
-              "0 16 * * *") origin=BOS ;;
-              "0 22 * * *") origin=JFK ;;
-              "0 6 * * *") origin=EWR ;;
-              "0 9 * * *") origin=OTHER ;;
-              *) echo "Unknown schedule"; exit 1 ;;
-            esac
-          fi
-          case "$origin" in
-            BOS) group=scrape-BOS ;;
-            JFK) group=scrape-JFK ;;
-            EWR) group=scrape-EWR ;;
-            OTHER) group=scrape-personal ;;
-            *) echo "Origin must be BOS, JFK, EWR, or OTHER"; exit 1 ;;
-          esac
-          echo "matrix={\"include\":[{\"origin\":\"$origin\",\"group\":\"$group\"}]}" >> "$GITHUB_OUTPUT"
-
   personal:
-    name: ${{ matrix.origin }}
-    needs: pick
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    # Separate from scrape-BOS, scrape-JFK, and scrape-EWR. A personal run must
+    # not wait on a main chain, and must not hold one up.
     concurrency:
-      group: ${{ matrix.group }}
+      group: scrape-personal
       cancel-in-progress: false
-    strategy:
-      fail-fast: false
-      matrix: ${{ fromJSON(needs.pick.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
 
@@ -78,11 +38,10 @@ jobs:
       # Personal windows and fares are posted to the hosted app. Do not upload
       # artifacts, and do not echo APP_BASE_URL or SCRAPER_TOKEN. GitHub masks
       # those Actions secrets if they ever appear in the log.
-      - name: Scrape one personal window
+      - name: Scrape personal windows
         env:
           APP_BASE_URL: ${{ secrets.APP_BASE_URL }}
           SCRAPER_TOKEN: ${{ secrets.SCRAPER_TOKEN }}
-          ORIGIN: ${{ matrix.origin }}
         run: |
           set +x
-          python -m scraper.personal_job --origin "$ORIGIN"
+          python -m scraper.personal_job
