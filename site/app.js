@@ -1,16 +1,5 @@
-const TOKEN_KEY = "flightpricer.githubToken";
 const ORIGIN_KEY = "flightpricer.origin";
 const DEFAULT_REPO = "simonrisman/flightpricer";
-const DAY_OPTIONS = [
-  ["mon", "Mon"],
-  ["tue", "Tue"],
-  ["wed", "Wed"],
-  ["thu", "Thu"],
-  ["fri", "Fri"],
-  ["sat", "Sat"],
-  ["sun", "Sun"],
-];
-const ORIGIN_CHOICES = ["JFK", "EWR", "BOS"];
 const AIRPORTS = {
   JFK: "New York JFK",
   EWR: "Newark",
@@ -34,13 +23,9 @@ const state = {
   status: null,
   histories: {},
   sorts: {},
-  queries: {},
-  focus: null,
   open: {},
   openFares: {},
   originGroup: "nyc",
-  queue: null,
-  queueOpen: false,
 };
 
 function el(tag, attrs, children) {
@@ -59,19 +44,6 @@ function el(tag, attrs, children) {
   });
   return node;
 }
-
-function getToken() {
-  try {
-    return localStorage.getItem(TOKEN_KEY) || "";
-  } catch (err) {
-    return "";
-  }
-}
-
-function repoOf(config) {
-  return (config && config.settings && config.settings.github_repo) || DEFAULT_REPO;
-}
-
 function currencyOf() {
   return (state.latest && state.latest.currency) || (state.config && state.config.settings && state.config.settings.currency) || "USD";
 }
@@ -158,286 +130,6 @@ function relativeTime(when) {
 function place(code) {
   return AIRPORTS[code] ? AIRPORTS[code] + " (" + code + ")" : code;
 }
-
-const ORIGIN_SHORT = { JFK: "JFK", EWR: "Newark", BOS: "Boston" };
-
-function pairName(leg) {
-  const origin = ORIGIN_SHORT[leg.origin] || leg.origin;
-  const dest = AIRPORTS[leg.dest] || leg.dest;
-  return origin + "–" + dest;
-}
-
-function ageOf(iso) {
-  if (!iso) return "";
-  const when = new Date(iso);
-  if (Number.isNaN(when.getTime())) return "";
-  return relativeTime(when);
-}
-
-function legsForRoute(route, origins) {
-  const legs = (state.queue && state.queue.legs) || [];
-  const dests = route.destinations || [];
-  return legs.filter(function (leg) {
-    return leg.route === route.id && origins.indexOf(leg.origin) !== -1 && dests.indexOf(leg.dest) !== -1;
-  });
-}
-
-const DEST_SHORT = {};
-
-function legPhrase(leg) {
-  if (leg.state === "running") return "scraping now";
-  const age = ageOf(leg.finished_at);
-  if (leg.state === "failed") return age ? "failed " + age : "failed";
-  if (age) return "scraped " + age;
-  return "not scraped yet";
-}
-
-function cardScrapeLine(route) {
-  const grouped = {};
-  legsForRoute(route, originsForGroup()).forEach(function (leg) {
-    (grouped[leg.origin] = grouped[leg.origin] || []).push(leg);
-  });
-  return Object.keys(grouped).map(function (origin) {
-    const group = grouped[origin];
-    const label = ORIGIN_SHORT[origin] || origin;
-    const phrases = group.map(legPhrase);
-    const same = phrases.every(function (phrase) { return phrase === phrases[0]; });
-    if (same) return label + " " + phrases[0];
-    return group.map(function (leg) {
-      return label + " " + (DEST_SHORT[leg.dest] || AIRPORTS[leg.dest] || leg.dest) + " " + legPhrase(leg);
-    }).join(" · ");
-  }).join(" · ");
-}
-
-function legStatus(leg) {
-  if (leg.state === "running") {
-    const age = ageOf(leg.started_at);
-    return age ? "scraping now · started " + age : "scraping now";
-  }
-  if (leg.state === "done") return "scraped " + (ageOf(leg.finished_at) || "just now");
-  if (leg.state === "failed") return "failed " + (ageOf(leg.finished_at) || "just now");
-  const age = ageOf(leg.finished_at);
-  return age ? "waiting · last scraped " + age : "waiting";
-}
-
-function nowSummary(running) {
-  return running ? "Now: " + pairName(running) : "Nothing is scraping right now.";
-}
-
-function nextSummary(next) {
-  return next ? pairName(next) : "Nothing is waiting.";
-}
-
-function glance(kind, label, value, live) {
-  return el("p", { class: "queue-" + kind + (live ? " is-live" : "") }, [
-    el("span", { class: "queue-kicker" }, [label]),
-    el("span", { class: "queue-value" }, [value]),
-  ]);
-}
-
-function showRunningLeg(list) {
-  if (!list || list.clientHeight < 8) return;
-  const item = list.querySelector(".queue-leg.running");
-  if (!item) return;
-  const listRect = list.getBoundingClientRect();
-  const itemRect = item.getBoundingClientRect();
-  const delta = itemRect.top - listRect.top;
-  list.scrollTop += delta - (list.clientHeight - itemRect.height) / 2;
-}
-
-function renderQueue() {
-  const queue = state.queue;
-  const legs = (queue && queue.legs) || [];
-  const running = legs.filter(function (leg) { return leg.state === "running"; })[0];
-  const next = legs.filter(function (leg) { return leg.state === "pending"; })[0];
-  const box = el("div", { class: "queue-card" + (state.queueOpen ? " is-open" : "") });
-  const disclosure = el("button", {
-    type: "button",
-    class: "queue-disclosure",
-    "aria-expanded": state.queueOpen ? "true" : "false",
-    "aria-controls": "queue-panel",
-  }, [
-    el("span", { class: "queue-disclosure-name" }, ["Scrape queue"]),
-    el("span", { class: "queue-disclosure-now" }, [
-      legs.length ? nowSummary(running) : "Waiting for a scrape",
-    ]),
-    el("span", { class: "queue-chevron", "aria-hidden": "true" }),
-  ]);
-  disclosure.addEventListener("click", function () {
-    state.queueOpen = !state.queueOpen;
-    box.classList.toggle("is-open", state.queueOpen);
-    disclosure.setAttribute("aria-expanded", state.queueOpen ? "true" : "false");
-    if (state.queueOpen) showRunningLeg(box.querySelector(".queue-list"));
-  });
-  const head = el("div", { class: "queue-head" }, [el("h2", {}, ["Scrape queue"])]);
-  if (queue && queue.run_url) {
-    head.append(el("a", { href: queue.run_url }, ["Open the run"]));
-  }
-  const panel = el("div", { id: "queue-panel", class: "queue-panel" }, [head]);
-  if (!legs.length) {
-    panel.append(el("p", { class: "queue-empty" }, ["The queue shows up here once a scrape starts."]));
-  } else {
-    panel.append(glance("now", "Now", running ? pairName(running) : "Nothing is scraping right now.", !!running));
-    panel.append(glance("next", "Up next", nextSummary(next), false));
-    const list = el("ol", { class: "queue-list" });
-    legs.forEach(function (leg) {
-      list.append(el("li", { class: "queue-leg " + (leg.state || "pending") }, [
-        el("span", { class: "queue-pair" }, [pairName(leg)]),
-        el("span", { class: "queue-age" }, [legStatus(leg)]),
-      ]));
-    });
-    panel.append(list);
-  }
-  box.append(disclosure, panel);
-  return box;
-}
-
-function paintQueue() {
-  const host = document.getElementById("queue");
-  if (host) {
-    const card = renderQueue();
-    host.replaceChildren(card);
-    showRunningLeg(card.querySelector(".queue-list"));
-  }
-  document.querySelectorAll(".fare-age").forEach(function (node) {
-    const route = (state.config ? state.config.routes : []).filter(function (item) {
-      return item.id === node.dataset.route;
-    })[0];
-    if (route) node.textContent = cardScrapeLine(route);
-  });
-}
-
-let cachedRuns = null;
-let nextRunCheck = 0;
-
-function pairJobName(job) {
-  return /^[A-Z]{3}-[A-Z]{3}$/.test(job.name);
-}
-
-function legFromJob(job) {
-  const parts = job.name.split("-");
-  return {
-    route: "",
-    label: "",
-    origin: parts[0],
-    dest: parts[1],
-    state: "pending",
-    started_at: null,
-    finished_at: null,
-  };
-}
-
-function applyLiveJobs(queue, run, jobs) {
-  const source = queue && queue.legs && queue.legs.length
-    ? queue.legs
-    : jobs.filter(pairJobName).map(legFromJob);
-  const byName = {};
-  jobs.forEach(function (job) {
-    if (pairJobName(job)) byName[job.name] = job;
-  });
-  const sameRun = String((queue && queue.run_id) || "") === String(run.id);
-  const legs = source.map(function (leg) {
-    const job = byName[leg.origin + "-" + leg.dest];
-    if (!job) return leg;
-    if (job.status === "in_progress") {
-      return Object.assign({}, leg, { state: "running", started_at: job.started_at || leg.started_at });
-    }
-    if (job.status === "queued" || job.status === "waiting" || job.status === "pending") {
-      return Object.assign({}, leg, { state: "pending", started_at: null });
-    }
-    if (job.status !== "completed") return leg;
-    if (sameRun && (leg.state === "done" || leg.state === "failed")) return leg;
-    if (job.conclusion === "failure") {
-      return Object.assign({}, leg, { state: "failed", finished_at: job.completed_at || leg.finished_at });
-    }
-    if (job.conclusion === "success") {
-      return Object.assign({}, leg, { state: "done", finished_at: job.completed_at || leg.finished_at });
-    }
-    return Object.assign({}, leg, { state: "pending", started_at: null });
-  });
-  return {
-    updated_at: run.updated_at || (queue && queue.updated_at) || null,
-    run_id: run.id,
-    run_url: run.html_url,
-    legs: legs,
-  };
-}
-
-async function githubJson(path) {
-  const response = await fetch("https://api.github.com/repos/" + DEFAULT_REPO + path, {
-    headers: { Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" },
-    cache: "no-store",
-  });
-  if (!response.ok) return null;
-  return response.json();
-}
-
-async function liveScrapeRuns() {
-  const data = await githubJson("/actions/workflows/scrape.yml/runs?per_page=8&t=" + Date.now());
-  const runs = (data && data.workflow_runs) || [];
-  return runs.filter(function (run) { return run.status !== "completed"; });
-}
-
-async function runJobs(runId) {
-  const jobs = [];
-  let page = 1;
-  while (page < 6) {
-    const data = await githubJson(
-      "/actions/runs/" + runId + "/jobs?per_page=100&page=" + page + "&t=" + Date.now()
-    );
-    if (!data) return null;
-    const batch = data.jobs || [];
-    jobs.push.apply(jobs, batch);
-    if (batch.length < 100) return jobs;
-    page += 1;
-  }
-  return jobs;
-}
-
-function jobsStillGoing(jobs) {
-  return jobs.some(function (job) {
-    return pairJobName(job) && (job.status === "in_progress" || job.status === "queued" || job.status === "waiting" || job.status === "pending");
-  });
-}
-
-async function withLiveJobs(fileQueue) {
-  try {
-    const now = Date.now();
-    if (cachedRuns === null || now >= nextRunCheck) {
-      cachedRuns = await liveScrapeRuns();
-      nextRunCheck = now + (cachedRuns.length ? 60000 : 180000);
-    }
-    if (!cachedRuns.length) return fileQueue;
-    const jobs = [];
-    let primary = cachedRuns[0];
-    for (let i = cachedRuns.length - 1; i >= 0; i -= 1) {
-      const batch = await runJobs(cachedRuns[i].id);
-      if (!batch) continue;
-      jobs.push.apply(jobs, batch);
-      if (jobsStillGoing(batch)) primary = cachedRuns[i];
-    }
-    if (!jobs.length) return fileQueue;
-    jobs.sort(function (a, b) {
-      return (a.status === "in_progress" ? 1 : 0) - (b.status === "in_progress" ? 1 : 0);
-    });
-    if (!jobsStillGoing(jobs)) {
-      cachedRuns = [];
-      nextRunCheck = Date.now() + 180000;
-    }
-    return applyLiveJobs(fileQueue || { legs: [] }, primary, jobs);
-  } catch (err) {
-    return fileQueue;
-  }
-}
-
-async function refreshQueue() {
-  const fileQueue = await loadJson("data/queue.json");
-  const queue = await withLiveJobs(fileQueue);
-  if (!queue) return;
-  state.queue = queue;
-  paintQueue();
-}
-
 function stopsLabel(stops) {
   if (stops == null) return "—";
   if (stops === 0) return "Nonstop";
@@ -448,18 +140,6 @@ function stopsLabel(stops) {
 function rowId(key) {
   return "row-" + String(key).replaceAll("|", "--");
 }
-
-function findRow(latest, key) {
-  const routes = (latest && latest.routes) || [];
-  for (let i = 0; i < routes.length; i += 1) {
-    const searches = routes[i].searches || [];
-    for (let j = 0; j < searches.length; j += 1) {
-      if (searches[j].key === key) return searches[j];
-    }
-  }
-  return null;
-}
-
 function latestRoute(id) {
   return ((state.latest && state.latest.routes) || []).find(function (route) {
     return route.id === id;
@@ -514,269 +194,9 @@ async function loadConfig() {
   if (!fallback) throw new Error("config.json is missing");
   return normalizeConfig(fallback);
 }
-
-function toBase64(text) {
-  const bytes = new TextEncoder().encode(text);
-  let binary = "";
-  bytes.forEach(function (byte) {
-    binary += String.fromCharCode(byte);
-  });
-  return btoa(binary);
-}
-
-function fromBase64(text) {
-  const binary = atob(text.replace(/\n/g, ""));
-  const bytes = Uint8Array.from(binary, function (char) {
-    return char.charCodeAt(0);
-  });
-  return new TextDecoder().decode(bytes);
-}
-
-async function gh(path, token, options) {
-  const response = await fetch("https://api.github.com" + path, {
-    method: (options && options.method) || "GET",
-    body: options && options.body,
-    headers: {
-      Accept: "application/vnd.github+json",
-      Authorization: "Bearer " + token,
-      "X-GitHub-Api-Version": "2022-11-28",
-      "Content-Type": "application/json",
-    },
-  });
-  if (response.status === 204) return null;
-  const text = await response.text();
-  if (!response.ok) throw new Error(response.status + " " + text.slice(0, 280));
-  return text ? JSON.parse(text) : null;
-}
-
-async function saveFile(token, repo, path, contents, message) {
-  let sha;
-  try {
-    const current = await gh("/repos/" + repo + "/contents/" + path + "?ref=main", token);
-    sha = current.sha;
-  } catch (err) {
-    if (!String(err.message).startsWith("404")) throw err;
-  }
-  const body = { message: message, content: toBase64(contents), branch: "main" };
-  if (sha) body.sha = sha;
-  await gh("/repos/" + repo + "/contents/" + path, token, { method: "PUT", body: JSON.stringify(body) });
-}
-
-async function saveConfig(message) {
-  const token = getToken();
-  if (!token) {
-    openTokenDialog();
-    throw new Error("Add a GitHub token to save changes.");
-  }
-  const config = normalizeConfig(state.config);
-  state.config = config;
-  const repo = repoOf(config);
-  const yaml = emitYaml(config);
-  await saveFile(token, repo, "config.yaml", yaml, message);
-  await saveFile(token, repo, "site/data/config.json", JSON.stringify(config, null, 2) + "\n", message);
-}
-
-async function fetchPublishedJson(token, repo, path) {
-  try {
-    const payload = await gh("/repos/" + repo + "/contents/" + path + "?ref=main", token);
-    return JSON.parse(fromBase64(payload.content));
-  } catch (err) {
-    const response = await fetch(
-      "https://raw.githubusercontent.com/" + repo + "/main/" + path + "?t=" + Date.now(),
-      { cache: "no-store" }
-    );
-    if (!response.ok) throw err;
-    return response.json();
-  }
-}
-
-function sleep(ms) {
-  return new Promise(function (resolve) {
-    setTimeout(resolve, ms);
-  });
-}
-
-function isNewer(next, previous) {
-  if (!next) return false;
-  if (!previous) return true;
-  return Date.parse(next) > Date.parse(previous);
-}
-
-async function pollForKey(repo, token, key, before) {
-  const deadline = Date.now() + 12 * 60 * 1000;
-  while (Date.now() < deadline) {
-    await sleep(12000);
-    try {
-      const latest = await fetchPublishedJson(token, repo, "site/data/latest.json");
-      const status = await fetchPublishedJson(token, repo, "site/data/status.json");
-      const row = findRow(latest, key);
-      if (row && !row.stale && isNewer(row.fetched_at, before && before.fetched_at)) {
-        return { latest: latest, status: status, row: row };
-      }
-      if (row && row.stale && isNewer(row.last_attempt_at, before && before.last_attempt_at)) {
-        return {
-          latest: latest,
-          status: status,
-          row: row,
-          error: row.error || "The last attempt failed. The price shown is the previous one.",
-        };
-      }
-      const errors = (status && status.errors) || [];
-      const mentioned = errors.some(function (item) {
-        return String(item).indexOf(key) !== -1;
-      });
-      if (mentioned && status && isNewer(status.last_run, before && before.seen_run)) {
-        return { latest: latest, status: status, row: row, error: errors.join("\n") };
-      }
-    } catch (err) {
-      /* the commit may not be visible yet */
-    }
-  }
-  return { error: "Timed out waiting for the scraper. It may still be queued behind another run." };
-}
-
 function setAction(message) {
   document.getElementById("action-msg").textContent = message || "";
 }
-
-function openTokenDialog() {
-  const input = document.getElementById("token-input");
-  input.value = "";
-  document.getElementById("token-state").textContent = getToken()
-    ? "A token is already saved in this browser. Paste a new one to replace it."
-    : "No token saved in this browser yet.";
-  document.getElementById("token-dialog").showModal();
-}
-
-function syncTokenUi() {
-  document.getElementById("run-full").hidden = !getToken();
-}
-
-function readRouteForm(form, route) {
-  const next = Object.assign({}, route);
-  next.depart_window = {
-    start: form.elements.start.value,
-    end: form.elements.end.value,
-  };
-  const days = Array.from(form.querySelectorAll('input[name="day"]:checked')).map(function (box) {
-    return box.value;
-  });
-  next.depart_days = days.length === DAY_OPTIONS.length ? null : days;
-  next.origins = Array.from(form.querySelectorAll('input[name="origin"]:checked')).map(function (box) {
-    return box.value;
-  });
-  next.destinations = form.elements.destinations.value
-    .split(/[^A-Za-z]+/)
-    .map(function (code) {
-      return code.toUpperCase();
-    })
-    .filter(function (code, index, all) {
-      return /^[A-Z]{3}$/.test(code) && all.indexOf(code) === index;
-    });
-  const lengths = form.elements.lengths.value.match(/\d+/g) || [];
-  next.trip_length_days = lengths
-    .map(Number)
-    .filter(function (length, index, all) {
-      return length >= 1 && length <= 60 && all.indexOf(length) === index;
-    });
-  next.target_price = null;
-  next.active = form.elements.active.checked;
-  return next;
-}
-
-function validateRoute(route) {
-  if (!route.depart_window.start || !route.depart_window.end) return "Choose a start and end date.";
-  if (route.depart_window.start > route.depart_window.end) return "The window start is after the end.";
-  if (route.depart_days && !route.depart_days.length) return "Pick at least one weekday.";
-  if (!route.origins.length) return "Pick at least one origin airport.";
-  if (!route.destinations.length) return "Enter at least one destination airport.";
-  if (route.trip === "round_trip" && !route.trip_length_days.length) return "Enter at least one trip length.";
-  return "";
-}
-
-function applyAllForms() {
-  if (!state.config) return "";
-  for (let i = 0; i < state.config.routes.length; i += 1) {
-    const route = state.config.routes[i];
-    const form = document.getElementById("form-" + route.id);
-    if (!form) continue;
-    const next = readRouteForm(form, route);
-    const error = validateRoute(next);
-    if (error) return route.label + ": " + error;
-    next.extra_dates = route.extra_dates || [];
-    state.config.routes[i] = next;
-  }
-  return "";
-}
-
-function queryFromForm(route) {
-  const form = document.getElementById("query-" + route.id);
-  const saved = state.queries[route.id];
-  const depart = (form && form.elements.depart.value) || (saved && saved.depart) || route.depart_window.start;
-  const length = Number((form && form.elements.nights.value) || (saved && saved.length) || (route.trip_length_days || [7])[0]);
-  let ret = form && form.elements["return"].value;
-  if (!ret) ret = saved && saved.ret;
-  if (!ret) ret = addDays(depart, length || 7);
-  return {
-    origin: (form && form.elements.origin.value) || (saved && saved.origin) || route.origins[0],
-    dest: (form && form.elements.dest.value) || (saved && saved.dest) || route.destinations[0],
-    depart: depart,
-    ret: ret,
-    length: String(length || daysBetween(depart, ret)),
-    keep: form ? form.elements.keep.checked : saved ? saved.keep : true,
-  };
-}
-
-function paintPreview(route) {
-  const box = document.getElementById("preview-" + route.id);
-  if (!box) return;
-  const query = queryFromForm(route);
-  state.queries[route.id] = query;
-  box.replaceChildren();
-  if (!query.depart || !query.ret) {
-    box.append(el("p", { class: "query-msg" }, ["Choose a departure and a return date."]));
-    return;
-  }
-  if (query.ret <= query.depart) {
-    box.append(el("p", { class: "query-msg" }, ["Return has to be after departure."]));
-    return;
-  }
-  const key = searchKey(route.id, query.origin, query.dest, query.depart, query.ret);
-  const row = findRow(state.latest, key);
-  const watched = inWindow(route, query.depart, query.ret);
-  if (!row) {
-    box.append(
-      el("p", { class: "query-msg" }, [
-        watched
-          ? "This date is inside the watched window, but it has not succeeded yet."
-          : "This date is outside the watched window.",
-      ]),
-      el("p", { class: "when" }, ["Last successful update: never"])
-    );
-    return;
-  }
-  box.append(
-    el("p", { class: "query-price" }, [money(row.price)]),
-    el("p", { class: "query-msg" }, [
-      (row.airline || "—") + " · " + stopsLabel(row.stops) + " · " + (row.duration || "—"),
-    ]),
-    el("p", { class: "when" }, ["Last successful update: " + formatWhen(row.fetched_at)])
-  );
-  if (row.stale) {
-    box.append(el("p", { class: "query-msg" }, ["The last attempt failed. This is the previous price."]));
-  }
-}
-
-function successRange(rows) {
-  const stamps = rows
-    .map(function (row) {
-      return row.fetched_at;
-    })
-    .filter(Boolean)
-    .sort();
-  return { oldest: stamps[0] || null, newest: stamps[stamps.length - 1] || null };
-}
-
 function syncOriginToggle() {
   document.querySelectorAll(".origin-toggle button").forEach(function (button) {
     const on = button.dataset.origin === (state.originGroup === "bos" ? "bos" : "nyc");
@@ -981,312 +401,6 @@ function drawSparkline(canvas, points) {
   ctx.fillText(money(min), 4, height - 2);
   ctx.fillText(money(max), width - 72, 12);
 }
-
-function dayChecks(route) {
-  const selected = new Set(route.depart_days && route.depart_days.length ? route.depart_days : DAY_OPTIONS.map(function (day) { return day[0]; }));
-  return el(
-    "div",
-    { class: "checks" },
-    DAY_OPTIONS.map(function (day) {
-      return el("label", {}, [
-        el("input", { type: "checkbox", name: "day", value: day[0], checked: selected.has(day[0]) ? "checked" : null }),
-        day[1],
-      ]);
-    })
-  );
-}
-
-function originChecks(route) {
-  const choices = ORIGIN_CHOICES.slice();
-  (route.origins || []).forEach(function (code) {
-    if (choices.indexOf(code) === -1) choices.push(code);
-  });
-  return el(
-    "div",
-    { class: "checks" },
-    choices.map(function (code) {
-      return el("label", { title: place(code) }, [
-        el("input", {
-          type: "checkbox",
-          name: "origin",
-          value: code,
-          checked: route.origins.indexOf(code) !== -1 ? "checked" : null,
-        }),
-        code,
-      ]);
-    })
-  );
-}
-
-function renderEditor(route) {
-  const form = el("form", { id: "form-" + route.id, class: "panel" });
-  form.addEventListener("submit", function (event) {
-    event.preventDefault();
-  });
-  const error = el("p", { class: "form-error", id: "error-" + route.id });
-  const extras = el("ul", { class: "extra-list" });
-  (route.extra_dates || []).forEach(function (extra, index) {
-    extras.append(
-      el("li", {}, [
-        el("span", {}, [
-          (extra.origin || "any origin") +
-            " " +
-            (extra.dest || "any dest") +
-            " · " +
-            prettyDate(extra.depart) +
-            (extra["return"] ? " – " + prettyDate(extra["return"]) : ""),
-        ]),
-        el("button", { type: "button", class: "secondary" }, ["Remove"]),
-      ])
-    );
-    extras.lastChild.querySelector("button").addEventListener("click", function () {
-      route.extra_dates.splice(index, 1);
-      render();
-    });
-  });
-  form.append(
-    el("h3", {}, ["Watched window"]),
-    el("div", { class: "fields" }, [
-      el("label", {}, ["Start", el("input", { type: "date", name: "start", value: route.depart_window.start, required: "required" })]),
-      el("label", {}, ["End", el("input", { type: "date", name: "end", value: route.depart_window.end, required: "required" })]),
-      el("label", {}, ["Trip lengths (days)", el("input", { name: "lengths", value: (route.trip_length_days || []).join(", ") })]),
-      el("label", { class: "span-2" }, ["Destination airports", el("input", { name: "destinations", value: (route.destinations || []).join(", ") })]),
-    ]),
-    el("p", { class: "meta" }, ["Departure days"]),
-    dayChecks(route),
-    el("p", { class: "meta" }, ["Origins"]),
-    originChecks(route),
-    el("label", { class: "inline-check" }, [
-      el("input", { type: "checkbox", name: "active", checked: route.active !== false ? "checked" : null }),
-      "Keep this route active",
-    ]),
-    error
-  );
-  if (extras.childNodes.length) {
-    form.append(el("p", { class: "meta" }, ["Extra dates outside the window"]), extras);
-  }
-  form.append(
-    el("div", { class: "row-actions" }, [
-      el("button", { type: "button", class: "primary", id: "save-" + route.id }, ["Save window"]),
-      el("button", { type: "button", class: "secondary", id: "download-" + route.id }, ["Download YAML"]),
-    ])
-  );
-  form.querySelector("#save-" + route.id).addEventListener("click", async function () {
-    error.textContent = "";
-    const problem = applyAllForms();
-    if (problem) {
-      error.textContent = problem;
-      return;
-    }
-    const button = form.querySelector("#save-" + route.id);
-    button.disabled = true;
-    try {
-      await saveConfig("config: update search windows");
-      setAction("Saved. The next scrape uses these windows.");
-      render();
-    } catch (err) {
-      error.textContent = err.message;
-    } finally {
-      button.disabled = false;
-    }
-  });
-  form.querySelector("#download-" + route.id).addEventListener("click", function () {
-    const problem = applyAllForms();
-    if (problem) {
-      error.textContent = problem;
-      return;
-    }
-    const blob = new Blob([emitYaml(state.config)], { type: "text/yaml" });
-    const link = el("a", { href: URL.createObjectURL(blob), download: "config.yaml" });
-    document.body.append(link);
-    link.click();
-    link.remove();
-  });
-  return form;
-}
-
-function renderQuery(route) {
-  const saved = state.queries[route.id];
-  const defaultLength = (route.trip_length_days || [7])[0];
-  const depart = (saved && saved.depart) || route.depart_window.start;
-  const ret = (saved && saved.ret) || addDays(depart, defaultLength);
-  const form = el("form", { id: "query-" + route.id, class: "panel" });
-  form.addEventListener("submit", function (event) {
-    event.preventDefault();
-  });
-  const lengths = route.trip_length_days || [defaultLength];
-  const preview = el("div", { class: "query-result", id: "preview-" + route.id });
-  const message = el("p", { class: "form-error", id: "query-msg-" + route.id });
-  form.append(
-    el("h3", {}, ["Look up a date"]),
-    el("div", { class: "fields" }, [
-      el(
-        "label",
-        {},
-        [
-          "From",
-          el(
-            "select",
-            { name: "origin" },
-            (route.origins || []).filter(function (code) {
-              return originsForGroup().indexOf(code) !== -1;
-            }).map(function (code) {
-              return el("option", { value: code, selected: saved && saved.origin === code ? "selected" : null }, [code]);
-            })
-          ),
-        ]
-      ),
-      el(
-        "label",
-        {},
-        [
-          "To",
-          el(
-            "select",
-            { name: "dest" },
-            route.destinations.map(function (code) {
-              return el("option", { value: code, selected: saved && saved.dest === code ? "selected" : null }, [code]);
-            })
-          ),
-        ]
-      ),
-      el("label", {}, ["Depart", el("input", { type: "date", name: "depart", value: depart, required: "required" })]),
-      el("label", {}, ["Return", el("input", { type: "date", name: "return", value: ret, required: "required" })]),
-      el(
-        "label",
-        {},
-        [
-          "Trip length",
-          el(
-            "select",
-            { name: "nights" },
-            lengths.map(function (length) {
-              return el(
-                "option",
-                { value: String(length), selected: String(length) === String(daysBetween(depart, ret)) ? "selected" : null },
-                [length + " days"]
-              );
-            })
-          ),
-        ]
-      ),
-    ]),
-    preview,
-    el("label", { class: "inline-check" }, [
-      el("input", { type: "checkbox", name: "keep", checked: !saved || saved.keep ? "checked" : null }),
-      "Keep watching this date if it is outside the window",
-    ]),
-    message,
-    el("div", { class: "query-actions" }, [
-      el("button", { type: "button", class: "primary", id: "fetch-" + route.id }, ["Fetch this date"]),
-    ])
-  );
-  const departInput = form.elements.depart;
-  const returnInput = form.elements["return"];
-  const lengthInput = form.elements.nights;
-  lengthInput.addEventListener("change", function () {
-    if (departInput.value) returnInput.value = addDays(departInput.value, Number(lengthInput.value));
-    paintPreview(route);
-  });
-  departInput.addEventListener("input", function () {
-    if (departInput.value && lengthInput.value) returnInput.value = addDays(departInput.value, Number(lengthInput.value));
-  });
-  returnInput.addEventListener("input", function () {
-    const length = daysBetween(departInput.value, returnInput.value);
-    const match = Array.from(lengthInput.options).find(function (option) {
-      return Number(option.value) === length;
-    });
-    if (match) lengthInput.value = match.value;
-    paintPreview(route);
-  });
-  form.querySelectorAll("input, select").forEach(function (control) {
-    control.addEventListener("input", function () {
-      paintPreview(route);
-    });
-  });
-  form.querySelector("#fetch-" + route.id).addEventListener("click", function () {
-    fetchDate(route, message);
-  });
-  return form;
-}
-
-async function fetchDate(route, message) {
-  message.textContent = "";
-  const problem = applyAllForms();
-  if (problem) {
-    message.textContent = problem;
-    return;
-  }
-  const current = state.config.routes.find(function (item) {
-    return item.id === route.id;
-  });
-  const query = queryFromForm(current);
-  if (!query.depart || !query.ret || query.ret <= query.depart) {
-    message.textContent = "Choose a departure and a later return date.";
-    return;
-  }
-  const key = searchKey(current.id, query.origin, query.dest, query.depart, query.ret);
-  const button = document.getElementById("fetch-" + current.id);
-  button.disabled = true;
-  try {
-    if (query.keep && !inWindow(current, query.depart, query.ret)) {
-      current.extra_dates = current.extra_dates || [];
-      const entry = { depart: query.depart, return: query.ret, origin: query.origin, dest: query.dest };
-      const exists = current.extra_dates.some(function (extra) {
-        return extra.depart === entry.depart && extra["return"] === entry["return"] && extra.origin === entry.origin && extra.dest === entry.dest;
-      });
-      if (!exists) current.extra_dates.push(entry);
-      message.textContent = "Saving this date onto the route…";
-      await saveConfig("config: watch " + current.id + " " + query.depart);
-    }
-    const token = getToken();
-    if (!token) {
-      openTokenDialog();
-      message.textContent = "A GitHub token is required to fetch a date.";
-      return;
-    }
-    const before = findRow(state.latest, key);
-    const seenRun = state.status && state.status.last_run;
-    message.textContent = "Queued on GitHub Actions. A date query usually finishes in a few minutes unless a full scrape is already running.";
-    await gh("/repos/" + repoOf(state.config) + "/actions/workflows/scrape.yml/dispatches", token, {
-      method: "POST",
-      body: JSON.stringify({
-        ref: "main",
-        inputs: {
-          mode: "adhoc",
-          route_id: current.id,
-          origin: query.origin,
-          dest: query.dest,
-          depart: query.depart,
-          return_date: query.ret,
-        },
-      }),
-    });
-    const result = await pollForKey(repoOf(state.config), token, key, {
-      fetched_at: before && before.fetched_at,
-      last_attempt_at: before && before.last_attempt_at,
-      seen_run: seenRun,
-    });
-    if (result.latest) state.latest = result.latest;
-    if (result.status) state.status = result.status;
-    state.queries[current.id] = query;
-    state.focus = { routeId: current.id, key: key };
-    render();
-    if (result.error) {
-      const box = document.getElementById("query-msg-" + current.id);
-      if (box) box.textContent = result.error;
-    }
-    const target = document.getElementById(rowId(key));
-    if (target) target.scrollIntoView({ block: "center" });
-  } catch (err) {
-    message.textContent = err.message;
-  } finally {
-    const liveButton = document.getElementById("fetch-" + current.id);
-    if (liveButton) liveButton.disabled = false;
-  }
-}
-
-
 function parseISODate(value) {
   if (!value) return null;
   const parts = String(value).split("-").map(Number);
@@ -1416,11 +530,12 @@ function renderRoute(route) {
   const dates = fare
     ? tripWhen(fare) + " · " + fare.origin + " → " + fare.dest + " · " + formatWhen(fare.fetched_at)
     : "No fare saved yet";
+  const nights = typeof nightsLabel === "function" ? nightsLabel(route) : "";
   const toggle = el("button", { type: "button", class: "route-summary", "aria-expanded": open ? "true" : "false" }, [
     el("span", { class: "route-name" }, [route.label + (route.active === false ? " · paused" : "")]),
     el("strong", { class: "route-price" }, [fare ? money(fare.price) : "—"]),
     el("span", { class: "fare-dates" }, [dates]),
-    el("span", { class: "fare-age", "data-route": route.id }, [cardScrapeLine(route)]),
+    nights ? el("span", { class: "fare-age" }, [nights]) : null,
   ]);
   let windowBar = null;
   try {
@@ -1433,9 +548,8 @@ function renderRoute(route) {
   if (!open) edit.hidden = true;
   edit.append(
     el("p", { class: "how" }, [
-      "Every day from the start date through the end date is checked, including weekends, unless you uncheck a weekday. Each departure is paired with each listed trip length" + (typeof nightsLabel === "function" && nightsLabel(route) ? " (" + nightsLabel(route) + ")" : "") + ". Each airport-to-city pair, such as Boston–Bogotá, is its own job. The chain starts at 6:17am Eastern, and the next pair starts when the previous one has saved.",
+      "Every departure in this window is paired with each trip length" + (nights ? " (" + nights + ")" : "") + ". The scheduled scrape saves these fares.",
     ]),
-    el("div", { class: "tools" }, [renderEditor(route), renderQuery(route)]),
     el("div", { class: "chart-wrap", id: "chart-" + route.id })
   );
   if (rows.length) edit.append(renderFareList(route, rows));
@@ -1453,12 +567,7 @@ function renderRoute(route) {
 
 function render() {
   renderHeader();
-  paintQueue();
   const host = document.getElementById("routes");
-  if (state.focus) {
-    state.open[state.focus.routeId] = true;
-    state.openFares[state.focus.key] = true;
-  }
   const routes = (state.config ? state.config.routes : (state.latest.routes || [])).filter(function (route) {
     const allowed = originsForGroup();
     return (route.origins || []).some(function (code) {
@@ -1466,14 +575,6 @@ function render() {
     });
   });
   host.replaceChildren(el("div", { class: "route-list" }, routes.map(renderRoute)));
-  routes.forEach(function (route) {
-    if (route.origins && route.depart_window) paintPreview(route);
-  });
-  if (state.focus) {
-    const node = document.getElementById(rowId(state.focus.key));
-    state.focus = null;
-    if (node) node.scrollIntoView({ block: "center" });
-  }
 }
 
 document.querySelectorAll(".origin-toggle button").forEach(function (button) {
@@ -1495,17 +596,15 @@ async function boot() {
   } catch (err) {
     state.originGroup = "nyc";
   }
-  syncTokenUi();
+  paintAccountNav();
   try {
     const configPromise = loadConfig();
     const latestPromise = loadJson("data/latest.json");
     const statusPromise = loadJson("data/status.json");
-    const queuePromise = loadJson("data/queue.json");
-    const loaded = await Promise.all([configPromise, latestPromise, statusPromise, queuePromise]);
+    const loaded = await Promise.all([configPromise, latestPromise, statusPromise]);
     state.config = loaded[0];
     state.latest = loaded[1] || { routes: [], currency: "USD" };
     state.status = loaded[2];
-    state.queue = await withLiveJobs(loaded[3]);
     const ids = state.config.routes.map(function (route) { return route.id; });
     await Promise.all(
       ids.map(async function (id) {
@@ -1513,43 +612,55 @@ async function boot() {
       })
     );
     render();
-    setInterval(refreshQueue, 60000);
   } catch (err) {
     setAction("Could not load the dashboard." + (err && err.message ? " " + err.message : ""));
   }
 }
 
-document.getElementById("token-open").addEventListener("click", openTokenDialog);
-document.getElementById("token-form").addEventListener("submit", function (event) {
-  event.preventDefault();
-  const value = document.getElementById("token-input").value.trim();
-  if (value) localStorage.setItem(TOKEN_KEY, value);
-  document.getElementById("token-dialog").close();
-  syncTokenUi();
-  setAction(value ? "Token saved in this browser." : "");
-});
-document.getElementById("token-clear").addEventListener("click", function () {
-  localStorage.removeItem(TOKEN_KEY);
-  document.getElementById("token-dialog").close();
-  syncTokenUi();
-  setAction("Token removed from this browser.");
-});
-document.getElementById("run-full").addEventListener("click", async function () {
-  const token = getToken();
-  if (!token) return openTokenDialog();
-  const button = document.getElementById("run-full");
-  button.disabled = true;
+async function paintAccountNav() {
+  const host = document.getElementById("account-nav");
+  if (!host) return;
+  host.replaceChildren();
+  let session = null;
   try {
-    await gh("/repos/" + repoOf(state.config) + "/actions/workflows/scrape.yml/dispatches", token, {
-      method: "POST",
-      body: JSON.stringify({ ref: "main", inputs: { mode: "full", route_id: "", origin: "", dest: "", depart: "", return_date: "" } }),
-    });
-    setAction("Full scrape started. Refresh this page after the Actions run finishes.");
+    const response = await fetch("/api/session", { headers: { Accept: "application/json" }, cache: "no-store", credentials: "same-origin" });
+    if (response.ok) session = await response.json();
   } catch (err) {
-    setAction(err.message);
-  } finally {
-    button.disabled = false;
+    session = null;
   }
-});
+  function link(href, text) {
+    return el("a", { href: href }, [text]);
+  }
+  if (session && session.user) {
+    host.append(link("/me", "My routes"));
+    if (session.user.role === "admin") host.append(link("/admin", "Admin"));
+    const button = el("button", { type: "button" }, ["Log out"]);
+    button.addEventListener("click", async function () {
+      await fetch("/api/logout", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json", "X-CSRF-Token": session.csrf || "" },
+        body: "{}",
+      });
+      location.href = "/";
+    });
+    host.append(button);
+    return;
+  }
+  if (session) {
+    host.append(link("/login", "Sign in"), link("/request", "Request access"));
+    return;
+  }
+  try {
+    const response = await fetch("account.json", { cache: "no-store" });
+    if (!response.ok) return;
+    const data = await response.json();
+    if (!data.url) return;
+    const base = String(data.url).replace(/\/$/, "");
+    host.append(link(base + "/login", "Sign in"), link(base + "/request", "Request access"));
+  } catch (err) {
+    /* the public dashboard still works without accounts */
+  }
+}
 
 boot();
