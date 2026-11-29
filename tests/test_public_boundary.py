@@ -34,7 +34,7 @@ def test_personal_workflow_does_not_publish_user_data():
     assert "upload-artifact" not in text
     assert "secrets.APP_BASE_URL" in text
     assert "secrets.SCRAPER_TOKEN" in text
-    run = text.split("run: |", 1)[1]
+    run = text.split("name: Scrape one personal window", 1)[1].split("run: |", 1)[1]
     assert "echo" not in run
     assert "python -m scraper.personal_job --origin" in run
     pages = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
