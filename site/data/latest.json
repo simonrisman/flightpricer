@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:33:24Z",
+  "generated_at": "2026-11-30T13:39:17Z",
   "currency": "USD",
   "routes": [
     {
@@ -55258,13 +55258,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 663,
           "delta": 0,
           "best_ever": 663,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-17|2027-05-24",
@@ -55327,13 +55328,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 663,
           "delta": 0,
           "best_ever": 663,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-17|2027-05-25",
@@ -55397,13 +55399,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:18:43Z",
           "stale": true,
-          "error": "Priced 0 of 2 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 666,
           "delta": 0,
           "best_ever": 666,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-17|2027-05-26",
@@ -55882,13 +55884,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 663,
           "delta": 0,
           "best_ever": 663,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-18|2027-05-25",
@@ -55951,13 +55954,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 663,
           "delta": 0,
           "best_ever": 663,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-18|2027-05-26",
@@ -56021,13 +56025,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:11:09Z",
           "stale": true,
-          "error": "Priced 0 of 2 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 785,
           "delta": 0,
           "best_ever": 785,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-18|2027-05-27",
@@ -56506,13 +56510,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 666,
           "delta": 0,
           "best_ever": 666,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-19|2027-05-26",
@@ -56575,13 +56580,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 785,
           "delta": 0,
           "best_ever": 785,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-19|2027-05-27",
@@ -56644,13 +56650,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 792,
           "delta": 0,
           "best_ever": 792,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-19|2027-05-28",
@@ -57133,13 +57140,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:09:49Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 815,
           "delta": 0,
           "best_ever": 815,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-20|2027-05-27",
@@ -57202,13 +57209,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 835,
           "delta": 0,
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-20|2027-05-28",
@@ -57272,13 +57280,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:18:48Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 835,
           "delta": 0,
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-20|2027-05-29",
@@ -57761,13 +57769,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:09:49Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 835,
           "delta": 0,
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-21|2027-05-28",
@@ -57830,13 +57838,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 835,
           "delta": 0,
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-21|2027-05-29",
@@ -57899,13 +57908,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 835,
           "delta": 0,
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-21|2027-05-30",
@@ -58386,13 +58396,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:43:41Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 835,
           "delta": 0,
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-22|2027-05-29",
@@ -58456,13 +58467,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:46:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 835,
           "delta": 0,
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-22|2027-05-30",
@@ -58526,13 +58538,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:18:48Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 891,
           "delta": 0,
           "best_ever": 891,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-22|2027-05-31",
@@ -59012,13 +59024,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:24:04Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 879,
           "delta": 0,
           "best_ever": 879,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-23|2027-05-30",
@@ -59081,13 +59093,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 871,
           "delta": 0,
           "best_ever": 871,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-23|2027-05-31",
@@ -59150,13 +59163,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:37:21Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 871,
           "delta": 0,
           "best_ever": 871,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-23|2027-06-01",
@@ -59637,13 +59651,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 871,
           "delta": 0,
           "best_ever": 871,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-24|2027-05-31",
@@ -59706,13 +59721,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 871,
           "delta": 0,
           "best_ever": 871,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-24|2027-06-01",
@@ -59775,13 +59791,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 923,
           "delta": 0,
           "best_ever": 912,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-24|2027-06-02",
@@ -60261,13 +60278,13 @@
           "google_url": "",
           "fetched_at": "2026-11-24T22:57:38Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-25|2027-06-01",
@@ -60330,13 +60347,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:46:23Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 923,
           "delta": 0,
           "best_ever": 912,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-25|2027-06-02",
@@ -60400,13 +60418,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:11:09Z",
           "stale": true,
-          "error": "Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 879,
           "delta": 0,
           "best_ever": 879,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-25|2027-06-03",
@@ -60885,13 +60903,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:43:51Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 924,
           "delta": 0,
           "best_ever": 913,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-26|2027-06-02",
@@ -60955,13 +60974,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:21:45Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 879,
           "delta": 0,
           "best_ever": 879,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-26|2027-06-03",
@@ -61024,13 +61043,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 912,
           "delta": 0,
           "best_ever": 881,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-26|2027-06-04",
@@ -61510,13 +61530,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 926,
           "delta": 0,
           "best_ever": 926,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-27|2027-06-03",
@@ -61579,13 +61600,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:46:23Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 962,
           "delta": 0,
           "best_ever": 926,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-27|2027-06-04",
@@ -61648,13 +61670,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 835,
           "delta": 0,
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-27|2027-06-05",
@@ -62134,13 +62157,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:09:49Z",
           "stale": true,
-          "error": "Priced 0 of 3 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 926,
           "delta": 0,
           "best_ever": 926,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-28|2027-06-04",
@@ -62203,13 +62226,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 835,
           "delta": 0,
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-28|2027-06-05",
@@ -62272,13 +62296,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:37:36Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 964,
           "delta": 0,
           "best_ever": 964,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-28|2027-06-06",
@@ -62760,13 +62785,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:09:49Z",
           "stale": true,
-          "error": "Priced 0 of 3 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 835,
           "delta": 0,
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-29|2027-06-05",
@@ -62830,13 +62855,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:10:24Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 964,
           "delta": 0,
           "best_ever": 964,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-29|2027-06-06",
@@ -62900,13 +62925,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:19:02Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 964,
           "delta": 0,
           "best_ever": 964,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-29|2027-06-07",
@@ -63388,13 +63413,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:09:49Z",
           "stale": true,
-          "error": "Priced 0 of 3 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 913,
           "delta": 0,
           "best_ever": 913,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-30|2027-06-06",
@@ -63458,13 +63483,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:21:54Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 913,
           "delta": 0,
           "best_ever": 913,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-30|2027-06-07",
@@ -63527,13 +63552,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 913,
           "delta": 0,
           "best_ever": 913,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-30|2027-06-08",
@@ -64013,13 +64039,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 913,
           "delta": 0,
           "best_ever": 913,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-31|2027-06-07",
@@ -64083,13 +64110,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:21:54Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 913,
           "delta": 0,
           "best_ever": 913,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-31|2027-06-08",
@@ -64152,13 +64179,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-31|2027-06-09",
@@ -64637,13 +64665,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:44:09Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 913,
           "delta": 0,
           "best_ever": 913,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-01|2027-06-08",
@@ -64707,13 +64736,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:10:24Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-01|2027-06-09",
@@ -64776,13 +64805,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:37:44Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-01|2027-06-10",
@@ -65260,13 +65290,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 873,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-02|2027-06-09",
@@ -65329,13 +65360,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:46:32Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 873,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-02|2027-06-10",
@@ -65398,13 +65430,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 880,
           "delta": 0,
           "best_ever": 879,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-02|2027-06-11",
@@ -65885,13 +65918,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 923,
           "delta": 0,
           "best_ever": 923,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-03|2027-06-10",
@@ -65955,13 +65989,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:21:59Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-03|2027-06-11",
@@ -66024,13 +66058,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-03|2027-06-12",
@@ -66510,13 +66545,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-04|2027-06-11",
@@ -66579,13 +66615,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:46:32Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-04|2027-06-12",
@@ -66648,13 +66685,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-04|2027-06-13",
@@ -67133,13 +67171,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:24:25Z",
           "stale": true,
-          "error": "Priced 0 of 2 dates — 1 of the 2 dates tried failed to load, so \"no flights\" cannot be concluded from the 1 that did. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-05|2027-06-12",
@@ -67202,13 +67240,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-05|2027-06-13",
@@ -67271,13 +67310,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-05|2027-06-14",
@@ -67757,13 +67797,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:09:49Z",
           "stale": true,
-          "error": "Priced 0 of 2 dates — 1 of the 2 dates tried failed to load, so \"no flights\" cannot be concluded from the 1 that did. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 879,
           "delta": 0,
           "best_ever": 879,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-06|2027-06-13",
@@ -67827,13 +67867,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:22:07Z",
           "stale": true,
-          "error": "Priced 0 of 3 dates — 2 of the 3 dates tried failed to load, so \"no flights\" cannot be concluded from the 1 that did. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 879,
           "delta": 0,
           "best_ever": 879,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-06|2027-06-14",
@@ -67898,13 +67938,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:11:09Z",
           "stale": true,
-          "error": "Priced 0 of 2 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 923,
           "delta": 0,
           "best_ever": 923,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-06|2027-06-15",
@@ -68383,13 +68423,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 879,
           "delta": 0,
           "best_ever": 879,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-07|2027-06-14",
@@ -68453,13 +68494,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:10:24Z",
           "stale": true,
-          "error": "Priced 0 of 3 dates — 2 of the 3 dates tried failed to load, so \"no flights\" cannot be concluded from the 1 that did. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 923,
           "delta": 0,
           "best_ever": 923,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-07|2027-06-15",
@@ -68523,13 +68564,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:19:20Z",
           "stale": true,
-          "error": "Priced 0 of 2 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-07|2027-06-16",
@@ -69008,13 +69049,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:44:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 923,
           "delta": 0,
           "best_ever": 923,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-08|2027-06-15",
@@ -69078,13 +69120,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:10:24Z",
           "stale": true,
-          "error": "Priced 0 of 3 dates — 2 of the 3 dates tried failed to load, so \"no flights\" cannot be concluded from the 1 that did. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-08|2027-06-16",
@@ -69147,13 +69189,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-08|2027-06-17",
@@ -69635,13 +69678,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-09|2027-06-16",
@@ -69704,13 +69748,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-09|2027-06-17",
@@ -69774,13 +69819,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:11:09Z",
           "stale": true,
-          "error": "Priced 0 of 2 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 879,
           "delta": 0,
           "best_ever": 879,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-09|2027-06-18",
@@ -70260,13 +70305,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:44:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 923,
           "delta": 0,
           "best_ever": 923,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-10|2027-06-17",
@@ -70329,13 +70375,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-10|2027-06-18",
@@ -70399,13 +70446,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:19:24Z",
           "stale": true,
-          "error": "Priced 0 of 2 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-10|2027-06-19",
@@ -70887,13 +70934,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-11|2027-06-18",
@@ -70956,13 +71004,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:46:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-11|2027-06-19",
@@ -71026,13 +71075,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-11|2027-06-20",
@@ -71513,13 +71563,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:44:35Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-12|2027-06-19",
@@ -71582,13 +71633,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-12|2027-06-20",
@@ -71652,13 +71704,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 923,
           "delta": 0,
           "best_ever": 923,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-12|2027-06-21",
@@ -72138,13 +72191,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:09:49Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 879,
           "delta": 0,
           "best_ever": 879,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-13|2027-06-20",
@@ -72207,13 +72260,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-13|2027-06-21",
@@ -72276,13 +72330,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:38:05Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-13|2027-06-22",
@@ -72761,13 +72816,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-14|2027-06-21",
@@ -72830,13 +72886,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-14|2027-06-22",
@@ -72899,13 +72956,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 871,
           "delta": 0,
           "best_ever": 871,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-14|2027-06-23",
@@ -73388,13 +73446,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:44:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-15|2027-06-22",
@@ -73457,13 +73516,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 871,
           "delta": 0,
           "best_ever": 871,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-15|2027-06-23",
@@ -73527,13 +73587,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:11:09Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-15|2027-06-24",
@@ -74014,13 +74074,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:44:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 872,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-16|2027-06-23",
@@ -74083,13 +74144,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:47:00Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 873,
           "delta": 0,
           "best_ever": 872,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-16|2027-06-24",
@@ -74152,13 +74214,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:38:13Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 31 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 31 dates (25 skipped): a sweep that has not loaded a single page is failing for the same reas",
           "prev_price": 880,
           "delta": 0,
           "best_ever": 879,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-16|2027-06-25",
@@ -74637,13 +74700,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 923,
           "delta": 0,
           "best_ever": 923,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-17|2027-06-24",
@@ -74706,13 +74770,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-17|2027-06-25",
@@ -75260,13 +75325,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:44:50Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 930,
           "delta": 0,
           "best_ever": 930,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-18|2027-06-25",
@@ -75329,13 +75395,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 985,
           "delta": 0,
           "best_ever": 962,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-18|2027-06-26",
@@ -75886,13 +75953,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 985,
           "delta": 0,
           "best_ever": 962,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-19|2027-06-26",
@@ -75956,13 +76024,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:47:05Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 985,
           "delta": 0,
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-19|2027-06-27",
@@ -76512,13 +76581,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:44:57Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 985,
           "delta": 0,
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-20|2027-06-27",
@@ -76581,13 +76651,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 962,
           "delta": 0,
           "best_ever": 962,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-20|2027-06-28",
@@ -77137,13 +77208,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 962,
           "delta": 0,
           "best_ever": 962,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-21|2027-06-28",
@@ -77206,13 +77278,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 985,
           "delta": 0,
           "best_ever": 985,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-21|2027-06-29",
@@ -77762,13 +77835,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:45:03Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 991,
           "delta": 0,
           "best_ever": 991,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-22|2027-06-29",
@@ -77831,13 +77905,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:47:13Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 991,
           "delta": 0,
           "best_ever": 991,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-22|2027-06-30",
@@ -78389,13 +78464,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:24:40Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 962,
           "delta": 0,
           "best_ever": 962,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-23|2027-06-30",
@@ -78459,13 +78534,13 @@
           "google_url": "",
           "fetched_at": "2026-11-28T12:10:57Z",
           "stale": true,
-          "error": "empty result",
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 991,
           "delta": 0,
           "best_ever": 991,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-11-29T12:27:22Z"
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-23|2027-07-01",
@@ -79014,13 +79089,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 985,
           "delta": 0,
           "best_ever": 985,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-24|2027-07-01",
@@ -79083,13 +79159,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:47:13Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 985,
           "delta": 0,
           "best_ever": 985,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-24|2027-07-02",
@@ -79641,13 +79718,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:27:54Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 985,
           "delta": 0,
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-25|2027-07-02",
@@ -79710,13 +79788,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-11-29T12:28:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "Priced 0 of 9 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. Gave up after 6 of 9 dates (3 skipped): a sweep that has not loaded a single page is failing for the same reason",
           "prev_price": 985,
           "delta": 0,
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-11-30T13:34:01Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-25|2027-07-03",
