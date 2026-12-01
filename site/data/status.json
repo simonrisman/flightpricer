@@ -1,27 +1,19 @@
 {
-  "last_run": "2026-12-01T21:08:01Z",
-  "state": "degraded",
-  "searches_planned": 405,
-  "searches_attempted": 405,
-  "searches_succeeded": 398,
-  "errors": [
-    "EWR->EZE 2027-04-06: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
-    "EWR->EZE 2027-04-06: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
-    "EWR->EZE 2027-04-09: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
-    "EWR->EZE 2027-04-14: empty result",
-    "EWR->EZE 2027-04-16: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
-    "EWR->EZE 2027-04-29: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
-    "EWR->EZE 2027-05-06: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC"
-  ],
-  "last_success": "2026-12-01T21:08:01Z",
+  "last_run": "2026-12-01T21:17:17Z",
+  "state": "ok",
+  "searches_planned": 360,
+  "searches_attempted": 360,
+  "searches_succeeded": 360,
+  "errors": [],
+  "last_success": "2026-12-01T21:17:17Z",
   "coverage": {
-    "total": 405,
-    "scheduled": 405,
+    "total": 360,
+    "scheduled": 360,
     "offset": 0,
     "origin": "EWR",
     "mode": "price-pass",
-    "date_calls": 45,
-    "calendar_calls": 45,
+    "date_calls": 31,
+    "calendar_calls": 31,
     "detail_calls": 3,
     "origins": {
       "EWR": "merged"
