@@ -1,23 +1,30 @@
 {
-  "last_run": "2026-12-01T21:39:42Z",
+  "last_run": "2026-12-01T21:53:44Z",
   "state": "degraded",
-  "searches_planned": 244,
-  "searches_attempted": 244,
-  "searches_succeeded": 242,
+  "searches_planned": 360,
+  "searches_attempted": 360,
+  "searches_succeeded": 337,
   "errors": [
-    "EWR->TBS 2027-08-17: empty result",
-    "EWR->TBS 2027-09-29: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
-    "tbs|EWR|TBS|2027-08-25|2027-09-08: itinerary empty result"
+    "EWR->PDL 2027-06-03: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->PDL 2027-06-06: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->PDL 2027-06-08: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->PDL 2027-06-11: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->PDL 2027-06-12: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->PDL 2027-06-15: Priced 0 of 2 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->PDL 2027-06-16: Priced 0 of 2 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->PDL 2027-06-18: empty result",
+    "EWR->PDL 2027-06-18: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->PDL 2027-06-20: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC"
   ],
-  "last_success": "2026-12-01T21:39:42Z",
+  "last_success": "2026-12-01T21:53:44Z",
   "coverage": {
-    "total": 244,
-    "scheduled": 244,
+    "total": 360,
+    "scheduled": 360,
     "offset": 0,
     "origin": "EWR",
     "mode": "price-pass",
-    "date_calls": 31,
-    "calendar_calls": 31,
+    "date_calls": 58,
+    "calendar_calls": 58,
     "detail_calls": 3,
     "origins": {
       "EWR": "merged"
