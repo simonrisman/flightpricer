@@ -1,28 +1,23 @@
 {
-  "last_run": "2026-12-01T04:12:37Z",
-  "state": "degraded",
-  "searches_planned": 450,
-  "searches_attempted": 150,
-  "searches_succeeded": 149,
-  "errors": [
-    "BOS->MAD 2027-04-12: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
-    "mad|BOS|MAD|2027-04-25|2027-05-03: itinerary empty result",
-    "mad|BOS|MAD|2027-04-19|2027-04-27: itinerary empty result",
-    "mad|BOS|MAD|2027-04-19|2027-04-28: itinerary empty result"
-  ],
-  "last_success": "2026-12-01T04:12:37Z",
+  "last_run": "2026-12-01T04:22:33Z",
+  "state": "ok",
+  "searches_planned": 315,
+  "searches_attempted": 315,
+  "searches_succeeded": 315,
+  "errors": [],
+  "last_success": "2026-12-01T04:22:33Z",
   "coverage": {
-    "total": 450,
-    "scheduled": 450,
+    "total": 315,
+    "scheduled": 315,
     "offset": 0,
     "origin": "BOS",
     "mode": "price-pass",
-    "date_calls": 13,
-    "calendar_calls": 13,
+    "date_calls": 37,
+    "calendar_calls": 37,
     "detail_calls": 3,
     "origins": {
       "BOS": "merged"
     }
   },
-  "stopped_early": true
+  "stopped_early": false
 }
