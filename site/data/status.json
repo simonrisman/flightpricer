@@ -1,21 +1,23 @@
 {
-  "last_run": "2026-12-01T21:30:19Z",
-  "state": "ok",
-  "searches_planned": 315,
-  "searches_attempted": 315,
-  "searches_succeeded": 315,
+  "last_run": "2026-12-01T21:39:42Z",
+  "state": "degraded",
+  "searches_planned": 244,
+  "searches_attempted": 244,
+  "searches_succeeded": 242,
   "errors": [
-    "bcn|EWR|BCN|2027-05-17|2027-05-25: itinerary empty result"
+    "EWR->TBS 2027-08-17: empty result",
+    "EWR->TBS 2027-09-29: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "tbs|EWR|TBS|2027-08-25|2027-09-08: itinerary empty result"
   ],
-  "last_success": "2026-12-01T21:30:19Z",
+  "last_success": "2026-12-01T21:39:42Z",
   "coverage": {
-    "total": 315,
-    "scheduled": 315,
+    "total": 244,
+    "scheduled": 244,
     "offset": 0,
     "origin": "EWR",
     "mode": "price-pass",
-    "date_calls": 23,
-    "calendar_calls": 23,
+    "date_calls": 31,
+    "calendar_calls": 31,
     "detail_calls": 3,
     "origins": {
       "EWR": "merged"
