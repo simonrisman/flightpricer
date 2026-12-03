@@ -1,19 +1,22 @@
 {
-  "last_run": "2026-12-03T20:14:05Z",
+  "last_run": "2026-12-03T20:22:09Z",
   "state": "ok",
-  "searches_planned": 405,
-  "searches_attempted": 405,
-  "searches_succeeded": 405,
-  "errors": [],
-  "last_success": "2026-12-03T20:14:05Z",
+  "searches_planned": 360,
+  "searches_attempted": 360,
+  "searches_succeeded": 360,
+  "errors": [
+    "par|JFK|CDG|2027-05-17|2027-05-26: itinerary empty result",
+    "par|JFK|CDG|2027-05-18|2027-05-25: itinerary empty result"
+  ],
+  "last_success": "2026-12-03T20:22:09Z",
   "coverage": {
-    "total": 405,
-    "scheduled": 405,
+    "total": 360,
+    "scheduled": 360,
     "offset": 0,
     "origin": "JFK",
     "mode": "price-pass",
-    "date_calls": 18,
-    "calendar_calls": 18,
+    "date_calls": 22,
+    "calendar_calls": 22,
     "detail_calls": 3,
     "origins": {
       "JFK": "merged"
