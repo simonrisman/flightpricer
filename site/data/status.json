@@ -1,22 +1,29 @@
 {
-  "last_run": "2026-12-04T05:07:18Z",
-  "state": "ok",
-  "searches_planned": 360,
-  "searches_attempted": 360,
-  "searches_succeeded": 360,
+  "last_run": "2026-12-04T05:20:54Z",
+  "state": "degraded",
+  "searches_planned": 540,
+  "searches_attempted": 540,
+  "searches_succeeded": 534,
   "errors": [
-    "pdl|EWR|PDL|2027-06-01|2027-06-08: itinerary empty result",
-    "pdl|EWR|PDL|2027-06-01|2027-06-09: itinerary empty result"
+    "EWR->FNC 2027-04-15: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->FNC 2027-04-26: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->FNC 2027-04-28: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->FNC 2027-05-26: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->FNC 2027-06-05: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->FNC 2027-06-06: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "fnc|EWR|FNC|2027-04-12|2027-04-19: itinerary empty result",
+    "fnc|EWR|FNC|2027-04-12|2027-04-20: itinerary empty result",
+    "fnc|EWR|FNC|2027-04-12|2027-04-21: itinerary empty result"
   ],
-  "last_success": "2026-12-04T05:07:18Z",
+  "last_success": "2026-12-04T05:20:54Z",
   "coverage": {
-    "total": 360,
-    "scheduled": 360,
+    "total": 540,
+    "scheduled": 540,
     "offset": 0,
     "origin": "EWR",
     "mode": "price-pass",
-    "date_calls": 25,
-    "calendar_calls": 25,
+    "date_calls": 52,
+    "calendar_calls": 52,
     "detail_calls": 3,
     "origins": {
       "EWR": "merged"
