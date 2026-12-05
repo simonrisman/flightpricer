@@ -1,24 +1,22 @@
 {
-  "last_run": "2026-12-05T02:57:26Z",
-  "state": "degraded",
-  "searches_planned": 540,
-  "searches_attempted": 540,
-  "searches_succeeded": 539,
-  "errors": [
-    "JFK->FNC 2027-05-23: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC"
-  ],
-  "last_success": "2026-12-05T02:57:26Z",
+  "last_run": "2026-12-05T11:40:16Z",
+  "state": "ok",
+  "searches_planned": 189,
+  "searches_attempted": 189,
+  "searches_succeeded": 189,
+  "errors": [],
+  "last_success": "2026-12-05T11:40:16Z",
   "coverage": {
-    "total": 540,
-    "scheduled": 540,
+    "total": 189,
+    "scheduled": 189,
     "offset": 0,
-    "origin": "JFK",
+    "origin": "EWR",
     "mode": "price-pass",
-    "date_calls": 26,
-    "calendar_calls": 26,
+    "date_calls": 10,
+    "calendar_calls": 10,
     "detail_calls": 3,
     "origins": {
-      "JFK": "merged"
+      "EWR": "merged"
     }
   },
   "stopped_early": false
