@@ -1,19 +1,21 @@
 {
-  "last_run": "2026-12-05T12:25:58Z",
+  "last_run": "2026-12-05T12:34:51Z",
   "state": "ok",
-  "searches_planned": 360,
-  "searches_attempted": 360,
-  "searches_succeeded": 360,
-  "errors": [],
-  "last_success": "2026-12-05T12:25:58Z",
+  "searches_planned": 540,
+  "searches_attempted": 540,
+  "searches_succeeded": 540,
+  "errors": [
+    "fnc|EWR|FNC|2027-04-12|2027-04-19: itinerary empty result"
+  ],
+  "last_success": "2026-12-05T12:34:51Z",
   "coverage": {
-    "total": 360,
-    "scheduled": 360,
+    "total": 540,
+    "scheduled": 540,
     "offset": 0,
     "origin": "EWR",
     "mode": "price-pass",
-    "date_calls": 18,
-    "calendar_calls": 18,
+    "date_calls": 23,
+    "calendar_calls": 23,
     "detail_calls": 3,
     "origins": {
       "EWR": "merged"
