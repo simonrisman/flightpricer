@@ -16,17 +16,19 @@ def layout(title: str, body: str, page: str, extra_script: str = "") -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)}</title>
-  <link rel="stylesheet" href="/style.css?v=21">
+  <link rel="stylesheet" href="/style.css?v=22">
 </head>
 <body data-page="{escape(page)}">
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <div class="wrap board-bar">
-      <div class="board-id">
-        <p class="board-code" id="board-code"></p>
-        <p class="board-city"><a href="/">FareWatch</a></p>
+      <div class="board-sign">
+        <div class="board-id">
+          <p class="board-code" id="board-code"></p>
+          <p class="board-city"><a href="/">FareWatch</a></p>
+        </div>
+        <h1 id="title">{escape(title)}</h1>
       </div>
-      <h1 id="title">{escape(title)}</h1>
       <p class="board-clock">
         <span id="clock-time">--:--</span>
         <span class="clock-zone">ET</span>

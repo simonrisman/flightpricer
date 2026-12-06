@@ -243,7 +243,7 @@ function drawSparkline(canvas, points) {
   ctx.lineWidth = 1.5;
   ctx.stroke();
   ctx.fillStyle = "#ffffff";
-  ctx.font = "13px Barlow Condensed, Arial Narrow, sans-serif";
+  ctx.font = "600 13px Helvetica Neue, Helvetica, Arial, sans-serif";
   ctx.fillText(FB.money(min, currencyOf()), 4, height - 2);
   ctx.fillText(FB.money(max, currencyOf()), Math.max(4, width - 72), 12);
 }
