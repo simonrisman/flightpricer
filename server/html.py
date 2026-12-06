@@ -41,7 +41,8 @@ def layout(title: str, body: str, page: str, extra_script: str = "") -> str:
   <main class="wrap" id="main">
     {body}
   </main>
-  <script src="/account.js?v=4"></script>
+  <script src="/clock.js?v=1"></script>
+  <script src="/account.js?v=5"></script>
   {extra_script}
 </body>
 </html>

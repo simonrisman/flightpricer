@@ -163,17 +163,6 @@ function bindOriginPicker() {
   });
 }
 
-function paintClock() {
-  const node = document.getElementById("clock-time");
-  if (!node) return;
-  node.textContent = new Intl.DateTimeFormat("en-GB", {
-    timeZone: "America/New_York",
-    hour: "2-digit",
-    minute: "2-digit",
-    hourCycle: "h23",
-  }).format(new Date());
-}
-
 function routeLevel(route, fare) {
   const history = state.histories[route.id];
   return FB.priceLevel({
@@ -405,8 +394,6 @@ async function boot() {
   state.origin = readOrigin();
   const coverage = document.getElementById("coverage");
   if (coverage) coverage.textContent = "Loading saved fares…";
-  paintClock();
-  setInterval(paintClock, 30000);
   bindOriginPicker();
   paintAccountNav();
   try {
