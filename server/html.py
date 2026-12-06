@@ -16,25 +16,32 @@ def layout(title: str, body: str, page: str, extra_script: str = "") -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)}</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css?v=19">
+  <link rel="stylesheet" href="/style.css?v=22">
 </head>
 <body data-page="{escape(page)}">
+  <a class="skip" href="#main">Skip to content</a>
   <header class="top">
-    <div class="wrap top-row">
-      <div>
-        <p class="eyebrow"><a href="/">FareWatch</a></p>
-        <h1>{escape(title)}</h1>
+    <div class="wrap board-bar">
+      <div class="board-sign">
+        <div class="board-id">
+          <p class="board-code" id="board-code"></p>
+          <p class="board-city"><a href="/">FareWatch</a></p>
+        </div>
+        <h1 id="title">{escape(title)}</h1>
       </div>
-      <div class="top-actions" id="account-nav"></div>
+      <p class="board-clock">
+        <span id="clock-time">--:--</span>
+        <span class="clock-zone">ET</span>
+        <span class="visually-hidden">Eastern Time</span>
+      </p>
+      <div id="origin-picker" class="origin-picker"></div>
+      <div class="top-actions account-nav" id="account-nav"></div>
     </div>
   </header>
-  <main class="wrap">
+  <main class="wrap" id="main">
     {body}
   </main>
-  <script src="/account.js?v=3"></script>
+  <script src="/account.js?v=4"></script>
   {extra_script}
 </body>
 </html>
@@ -121,8 +128,12 @@ def reset_page() -> str:
 
 def me_page() -> str:
     body = """
-    <p class="note">One origin airport and up to five destinations. Each departure window is at most 31 days. Dates the main scrape already covers are reused. Anything outside that is scheduled on its own, and identical requests are fetched once.</p>
+    <p id="coverage" class="note" aria-live="polite"></p>
+    <p id="action-msg" class="note" aria-live="polite"></p>
+    <div id="routes"></div>
     <section class="auth-card" id="watch-form-card">
+      <h2>Edit watch</h2>
+      <p class="note">One origin airport and up to five destinations. Each departure window is at most 31 days. Dates the main scrape already covers are reused. Anything outside that is scheduled on its own, and identical requests are fetched once. The board above lists the origin saved here.</p>
       <form id="watch-form">
         <label>Origin airport <input name="origin" maxlength="3" autocapitalize="characters" placeholder="BOS" required></label>
         <div id="destinations"></div>
@@ -131,9 +142,13 @@ def me_page() -> str:
         <button class="primary" type="submit">Save routes</button>
       </form>
     </section>
-    <div id="routes" class="route-list"></div>
     """
-    return layout("My routes", body, "me", '<script src="/me.js?v=1"></script>')
+    return layout(
+        "My routes",
+        body,
+        "me",
+        '<script src="/board.js?v=2"></script>\n<script src="/me.js?v=3"></script>',
+    )
 
 
 def admin_home() -> str:

@@ -1,160 +1,31 @@
 const ORIGIN_KEY = "flightpricer.origin";
 const DEFAULT_REPO = "simonrisman/flightpricer";
-const AIRPORTS = {
-  JFK: "New York JFK",
-  EWR: "Newark",
-  LGA: "New York LGA",
-  BOS: "Boston",
-  BOG: "Bogotá",
-  MDE: "Medellín",
-  EZE: "Buenos Aires",
-  CDG: "Paris",
-  MAD: "Madrid",
-  BCN: "Barcelona",
-  SIN: "Singapore",
-  TBS: "Tbilisi",
-  PDL: "Ponta Delgada",
-  FNC: "Funchal",
-};
+const MAIN_ORIGINS = ["BOS", "EWR", "JFK"];
+const FB = window.FareBoard;
 
 const state = {
   config: null,
   latest: { routes: [], currency: "USD" },
   status: null,
   histories: {},
-  sorts: {},
   open: {},
-  openFares: {},
-  originGroup: "nyc",
+  origin: "JFK",
 };
 
-function el(tag, attrs, children) {
-  const node = document.createElement(tag);
-  Object.entries(attrs || {}).forEach(function (pair) {
-    const key = pair[0];
-    const value = pair[1];
-    if (value == null || value === false) return;
-    if (key === "class") node.className = value;
-    else if (key === "text") node.textContent = value;
-    else node.setAttribute(key, value);
-  });
-  (children || []).forEach(function (child) {
-    if (child == null || child === false) return;
-    node.append(child.nodeType ? child : document.createTextNode(String(child)));
-  });
-  return node;
-}
 function currencyOf() {
   return (state.latest && state.latest.currency) || (state.config && state.config.settings && state.config.settings.currency) || "USD";
 }
 
-function money(amount) {
-  if (amount == null || Number.isNaN(Number(amount))) return "—";
-  return new Intl.NumberFormat("en-US", {
-    style: "currency",
-    currency: currencyOf(),
-    maximumFractionDigits: 0,
-  }).format(amount);
-}
-
-function dateParts(iso) {
-  const parts = String(iso || "").slice(0, 10).split("-").map(Number);
-  if (parts.length < 3 || !parts[0]) return null;
-  return new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
-}
-
-function prettyDate(iso) {
-  const when = dateParts(iso);
-  if (!when) return iso ? String(iso) : "—";
-  return new Intl.DateTimeFormat("en-US", {
-    month: "short",
-    day: "numeric",
-    year: "numeric",
-    timeZone: "UTC",
-  }).format(when);
-}
-
-function weekdayLabel(iso, style) {
-  const when = dateParts(iso);
-  if (!when) return "";
-  return new Intl.DateTimeFormat("en-US", { weekday: style || "long", timeZone: "UTC" }).format(when);
-}
-
-function clock(value) {
-  const match = String(value || "").match(/^(\d{1,2}):(\d{2})/);
-  if (!match) return "";
-  let hour = Number(match[1]);
-  const suffix = hour >= 12 ? "PM" : "AM";
-  hour = hour % 12 || 12;
-  return hour + ":" + match[2] + " " + suffix;
-}
-
-function formatWhen(iso) {
-  if (!iso) return "No successful update yet";
-  const when = new Date(iso);
-  if (Number.isNaN(when.getTime())) return "No successful update yet";
-  const absolute = new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/New_York",
-    month: "short",
-    day: "numeric",
-    year: "numeric",
-    hour: "numeric",
-    minute: "2-digit",
-    timeZoneName: "short",
-  }).format(when);
-  return absolute + " (" + relativeTime(when) + ")";
-}
-
-function formatWhenShort(iso) {
-  if (!iso) return "Never";
-  const when = new Date(iso);
-  if (Number.isNaN(when.getTime())) return "Never";
-  return new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/New_York",
-    month: "short",
-    day: "numeric",
-    hour: "numeric",
-    minute: "2-digit",
-  }).format(when);
-}
-
-function relativeTime(when) {
-  const minutes = Math.round((Date.now() - when.getTime()) / 60000);
-  if (minutes < 1) return "just now";
-  if (minutes < 60) return minutes + " min ago";
-  const hours = Math.round(minutes / 60);
-  if (hours < 36) return hours + " hr ago";
-  return Math.round(hours / 24) + " days ago";
-}
-
-function place(code) {
-  return AIRPORTS[code] ? AIRPORTS[code] + " (" + code + ")" : code;
-}
-function stopsLabel(stops) {
-  if (stops == null) return "—";
-  if (stops === 0) return "Nonstop";
-  if (stops === 1) return "1 stop";
-  return stops + " stops";
-}
-
-function rowId(key) {
-  return "row-" + String(key).replaceAll("|", "--");
-}
 function latestRoute(id) {
   return ((state.latest && state.latest.routes) || []).find(function (route) {
     return route.id === id;
   });
 }
 
-function originsForGroup() {
-  return state.originGroup === "bos" ? ["BOS"] : ["JFK", "EWR"];
-}
-
 function routeRows(route) {
   const saved = latestRoute(route.id);
-  const allowed = originsForGroup();
   return ((saved && saved.searches) || []).filter(function (row) {
-    return allowed.indexOf(row.origin) !== -1;
+    return row.origin === state.origin;
   });
 }
 
@@ -194,174 +65,151 @@ async function loadConfig() {
   if (!fallback) throw new Error("config.json is missing");
   return normalizeConfig(fallback);
 }
+
 function setAction(message) {
-  document.getElementById("action-msg").textContent = message || "";
+  const node = document.getElementById("action-msg");
+  if (node) node.textContent = message || "";
 }
-function syncOriginToggle() {
-  document.querySelectorAll(".origin-toggle button").forEach(function (button) {
-    const on = button.dataset.origin === (state.originGroup === "bos" ? "bos" : "nyc");
-    button.setAttribute("aria-pressed", on ? "true" : "false");
+
+function readOrigin() {
+  try {
+    const saved = localStorage.getItem(ORIGIN_KEY);
+    if (saved === "bos") return "BOS";
+    if (saved === "nyc") return "JFK";
+    if (MAIN_ORIGINS.indexOf(saved) !== -1) return saved;
+  } catch (err) {
+    /* keep the default airport */
+  }
+  return "JFK";
+}
+
+function headlineFare(route) {
+  const rows = routeRows(route).filter(function (row) {
+    return typeof row.price === "number";
+  });
+  if (!rows.length) return null;
+  return rows.slice().sort(function (a, b) {
+    return a.price - b.price || String(a.depart).localeCompare(String(b.depart));
+  })[0];
+}
+
+function datesNote(fare, count) {
+  const bits = [];
+  const nights = FB.nightsBetween(fare.depart, fare["return"]);
+  if (nights) bits.push(nights + (nights === 1 ? " night" : " nights"));
+  if (count) bits.push(count + (count === 1 ? " fare" : " fares"));
+  const stamp = FB.boardStamp(fare.fetched_at);
+  if (stamp) bits.push("upd " + stamp);
+  return bits.join(" · ");
+}
+
+function windowText(route) {
+  const start = route.depart_window && route.depart_window.start;
+  const end = route.depart_window && route.depart_window.end;
+  if (!start || !end) return "No dates";
+  return "Window " + FB.boardRange(start, end);
+}
+
+function destCode(route, fare) {
+  if (fare && fare.dest) return fare.dest;
+  return (route.destinations && route.destinations[0]) || "";
+}
+
+function toBoardRow(route) {
+  const rows = routeRows(route);
+  const fare = headlineFare(route);
+  const code = destCode(route, fare);
+  const origin = (fare && fare.origin) || state.origin;
+  const nights = typeof nightsLabel === "function" ? nightsLabel(route) : "";
+  return {
+    id: route.id,
+    destination: route.label,
+    code: code,
+    flight: origin + "-" + (code || "-"),
+    flightNote: fare && fare.airline ? fare.airline : "Any carrier",
+    dates: fare ? FB.boardRange(fare.depart, fare["return"]) : windowText(route),
+    datesNote: fare ? datesNote(fare, rows.length) : nights || "No fare saved yet",
+    price: fare ? FB.money(fare.price, currencyOf()) : "-",
+    priceNote: fare ? FB.priceNote(fare, currencyOf()) : "",
+    priceTone: fare && typeof fare.delta === "number" && fare.delta < 0 ? "delta-down" : fare && fare.delta > 0 ? "delta-up" : "",
+    status: FB.statusOf(fare, { paused: route.active === false }),
+    level: routeLevel(route, fare),
+    paused: route.active === false,
+    open: !!state.open[route.id],
+    renderPanel: function (panel) { fillPanel(route, panel); },
+    onToggle: function (open) { state.open[route.id] = open; },
+  };
+}
+
+function bindOriginPicker() {
+  const host = document.getElementById("origin-picker");
+  if (!host || !FB) return;
+  FB.originPicker(host, {
+    id: "origin",
+    label: "From",
+    value: state.origin,
+    options: MAIN_ORIGINS.map(function (code) {
+      return { value: code, label: code + "   " + FB.cityName(code) };
+    }),
+    onChange: function (code) {
+      state.origin = code;
+      try {
+        localStorage.setItem(ORIGIN_KEY, state.origin);
+      } catch (err) {
+        /* the board still switches for this view */
+      }
+      render();
+    },
+  });
+}
+
+function paintClock() {
+  const node = document.getElementById("clock-time");
+  if (!node) return;
+  node.textContent = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "America/New_York",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23",
+  }).format(new Date());
+}
+
+function routeLevel(route, fare) {
+  const history = state.histories[route.id];
+  return FB.priceLevel({
+    points: (history && history.points) || [],
+    origin: state.origin,
+    window: route.depart_window,
+    price: fare ? fare.price : null,
+    currency: currencyOf(),
   });
 }
 
 function renderHeader() {
-  syncOriginToggle();
   const title = (state.config && state.config.settings && state.config.settings.dashboard_title) || "FareWatch";
-  document.getElementById("title").textContent = title;
-  document.title = title;
-  const status = state.status || {};
+  const brand = document.getElementById("brand");
+  if (brand) brand.textContent = title;
+  document.title = title + " · " + state.origin;
+  const codeNode = document.getElementById("board-code");
+  if (codeNode) codeNode.textContent = state.origin;
+  const eyebrow = document.getElementById("eyebrow");
+  if (eyebrow) eyebrow.textContent = FB.cityName(state.origin);
   const coverage = document.getElementById("coverage");
-  const cov = status.coverage;
-  const cap = state.config && state.config.settings && state.config.settings.max_requests_per_run;
-  let note = "Each city shows its cheapest saved fare, the trip dates for that fare, and when that price was fetched.";
-  if (cap) {
-    note += " Each airport-to-city pair, such as Boston–Bogotá, is its own job. The next pair starts when the previous one finishes.";
-  } else if (cov && cov.total > cov.scheduled) {
-    note += " A daily run refreshes " + cov.scheduled + " of " + cov.total + " searches, then continues through the rest.";
-  }
+  if (!coverage) return;
+  let note = "Cheapest saved round trip from " + FB.cityName(state.origin) + " (" + state.origin + "). Open a row for every saved fare.";
+  const generated = state.latest && state.latest.generated_at;
+  if (generated) note += " Updated " + FB.formatWhenShort(generated) + " ET.";
+  const run = state.status || {};
+  if (run.state === "degraded") note += " Some dates failed on the last scrape.";
+  else if (run.state === "failed") note += " The last scrape failed.";
   coverage.textContent = note;
 }
 
-function compareRows(a, b, key, dir) {
-  const left = a[key];
-  const right = b[key];
-  const leftMissing = left == null || left === "";
-  const rightMissing = right == null || right === "";
-  if (leftMissing && rightMissing) return 0;
-  if (leftMissing) return 1;
-  if (rightMissing) return -1;
-  let order = 0;
-  if (typeof left === "number" && typeof right === "number") order = left - right;
-  else order = String(left).localeCompare(String(right));
-  return dir === "desc" ? -order : order;
-}
-
-function tripWhen(row) {
-  const depart = weekdayLabel(row.depart, "short") + ", " + prettyDate(row.depart);
-  if (!row["return"]) return depart;
-  return depart + " – " + weekdayLabel(row["return"], "short") + ", " + prettyDate(row["return"]);
-}
-
-function detailRows(row) {
-  const deltaText =
-    row.delta == null
-      ? "—"
-      : (row.delta < 0 ? "↓ " : row.delta > 0 ? "↑ " : "") + money(Math.abs(row.delta)).replace("US", "");
-  const best = row.best_ever == null ? "—" : money(row.best_ever) + (row.best_ever_date ? " · " + prettyDate(row.best_ever_date) : "");
-  return [
-    ["Price", money(row.price) + (row.stale ? " · last attempt failed" : "")],
-    ["Departure", weekdayLabel(row.depart) + ", " + prettyDate(row.depart)],
-    ["Departs", clock(row.depart_time) || "Time not saved yet"],
-    ["Arrives", clock(row.arrive_time) || "—"],
-    ["Return", row["return"] ? weekdayLabel(row["return"]) + ", " + prettyDate(row["return"]) : "—"],
-    ["From", place(row.origin)],
-    ["To", place(row.dest)],
-    ["Airline", row.airline || "—"],
-    ["Stops", stopsLabel(row.stops)],
-    ["Duration", row.duration || "—"],
-    ["Change", deltaText],
-    ["Best", best],
-    ["Updated", formatWhen(row.fetched_at)],
-  ];
-}
-
-function skyscannerUrl(row) {
-  if (!row.origin || !row.dest || !row.depart) return "";
-  const params = new URLSearchParams({
-    origin: row.origin,
-    destination: row.dest,
-    outboundDate: row.depart,
-    cabinclass: "economy",
-    adultsv2: "1",
-    market: "US",
-    locale: "en-US",
-    currency: "USD",
-  });
-  if (row["return"]) params.set("inboundDate", row["return"]);
-  return "https://skyscanner.net/g/referrals/v1/flights/day-view/?" + params.toString();
-}
-
-function renderFareCard(row) {
-  const open = !!state.openFares[row.key];
-  const card = el("article", { class: "fare" + (row.stale ? " stale" : ""), id: rowId(row.key) });
-  const toggle = el(
-    "button",
-    { type: "button", class: "fare-toggle", "aria-expanded": open ? "true" : "false" },
-    [
-      el("strong", { class: "fare-price" }, [money(row.price)]),
-      el("span", { class: "fare-when" }, [tripWhen(row)]),
-      el("span", { class: "fare-meta" }, [
-        row.origin + " → " + row.dest + " · Departs " + (clock(row.depart_time) || "time unavailable"),
-      ]),
-    ]
-  );
-  const detail = el("div", { class: "fare-body" });
-  if (!open) detail.hidden = true;
-  const facts = el("dl", { class: "fare-detail" });
-  detailRows(row).forEach(function (pair) {
-    facts.append(el("dt", {}, [pair[0]]), el("dd", {}, [pair[1]]));
-  });
-  const links = el("div", { class: "links fare-links" }, [
-    row.google_url
-      ? el("a", { href: row.google_url, target: "_blank", rel: "noopener noreferrer" }, ["Google Flights"])
-      : null,
-    el("a", { href: "https://travel.capitalone.com/", target: "_blank", rel: "noopener noreferrer" }, ["Capital One"]),
-    skyscannerUrl(row)
-      ? el("a", { href: skyscannerUrl(row), target: "_blank", rel: "noopener noreferrer" }, ["Skyscanner"])
-      : null,
-  ]);
-  detail.append(facts, links);
-  toggle.addEventListener("click", function () {
-    const willOpen = detail.hidden;
-    detail.hidden = !willOpen;
-    state.openFares[row.key] = willOpen;
-    toggle.setAttribute("aria-expanded", willOpen ? "true" : "false");
-  });
-  card.append(toggle, detail);
-  return card;
-}
-
-function renderFareList(route, rows) {
-  const sort = state.sorts[route.id] || { key: "price", dir: "asc" };
-  const sorted = rows.slice().sort(function (a, b) {
-    return compareRows(a, b, sort.key, sort.dir);
-  });
-  const columns = [
-    ["price", "Price"],
-    ["depart", "Date"],
-    ["depart_time", "Departure time"],
-  ];
-  const bar = el(
-    "div",
-    { class: "fare-sort" },
-    columns.map(function (column) {
-      const active = sort.key === column[0];
-      const arrow = active ? (sort.dir === "asc" ? " ↑" : " ↓") : "";
-      return el("button", { type: "button", class: "secondary" + (active ? " active" : "") }, [column[1] + arrow]);
-    })
-  );
-  const list = el("div", { class: "fare-list", id: "fares-" + route.id }, [bar].concat(sorted.map(renderFareCard)));
-  bar.querySelectorAll("button").forEach(function (button, index) {
-    button.addEventListener("click", function () {
-      const key = columns[index][0];
-      const current = state.sorts[route.id] || { key: "price", dir: "asc" };
-      state.sorts[route.id] = {
-        key: key,
-        dir: current.key === key && current.dir === "asc" ? "desc" : "asc",
-      };
-      const holder = document.getElementById("fares-" + route.id);
-      holder.replaceWith(renderFareList(route, rows));
-    });
-  });
-  return list;
-}
-
 function cheapestByDay(history) {
-  const allowed = originsForGroup();
   const map = new Map();
   ((history && history.points) || []).forEach(function (point) {
     const origin = String(point.key || "").split("|")[1];
-    if (allowed.indexOf(origin) === -1) return;
+    if (origin !== state.origin) return;
     const previous = map.get(point.date);
     if (previous == null || point.price < previous) map.set(point.date, point.price);
   });
@@ -380,9 +228,7 @@ function drawSparkline(canvas, points) {
   ctx.scale(ratio, ratio);
   ctx.clearRect(0, 0, width, height);
   if (!points.length) return;
-  const prices = points.map(function (point) {
-    return point[1];
-  });
+  const prices = points.map(function (point) { return point[1]; });
   const min = Math.min.apply(null, prices);
   const max = Math.max.apply(null, prices);
   const span = max - min || 1;
@@ -393,14 +239,26 @@ function drawSparkline(canvas, points) {
     if (index === 0) ctx.moveTo(x, y);
     else ctx.lineTo(x, y);
   });
-  ctx.strokeStyle = "#1f4d40";
-  ctx.lineWidth = 2;
+  ctx.strokeStyle = "#7eb6ff";
+  ctx.lineWidth = 1.5;
   ctx.stroke();
-  ctx.fillStyle = "#5c675f";
-  ctx.font = "12px Outfit, sans-serif";
-  ctx.fillText(money(min), 4, height - 2);
-  ctx.fillText(money(max), width - 72, 12);
+  ctx.fillStyle = "#ffffff";
+  ctx.font = "600 13px Helvetica Neue, Helvetica, Arial, sans-serif";
+  ctx.fillText(FB.money(min, currencyOf()), 4, height - 2);
+  ctx.fillText(FB.money(max, currencyOf()), Math.max(4, width - 72), 12);
 }
+
+function drawWhenReady(canvas, series, attempt) {
+  requestAnimationFrame(function () {
+    if (!canvas.isConnected) return;
+    if ((canvas.clientWidth || 0) < 20 && attempt < 6) {
+      drawWhenReady(canvas, series, attempt + 1);
+      return;
+    }
+    drawSparkline(canvas, series);
+  });
+}
+
 function parseISODate(value) {
   if (!value) return null;
   const parts = String(value).split("-").map(Number);
@@ -444,15 +302,13 @@ function prettyRange(start, end) {
   const sameYear = start.getFullYear() === end.getFullYear();
   const left = start.toLocaleDateString("en-US", { month: "short", day: "numeric", year: sameYear ? undefined : "numeric" });
   const right = end.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-  return left + " – " + right;
+  return left + " - " + right;
 }
 
 function clamp(value, low, high) {
   return Math.min(high, Math.max(low, value));
 }
 
-// Rolling 12 months starting on the first of this month, so the today marker
-// and every currently configured 2027 window can sit on the same bar.
 function renderWindowBar(route, today) {
   const now = startOfDay(today || new Date());
   const rangeStart = startOfMonth(now);
@@ -460,15 +316,15 @@ function renderWindowBar(route, today) {
   const total = daysBetween(rangeStart, rangeEnd);
   const windowStart = parseISODate(route.depart_window && route.depart_window.start);
   const windowEnd = parseISODate(route.depart_window && route.depart_window.end);
-  const bar = el("div", { class: "year-bar" });
-  const caption = el("div", { class: "year-bar-label" });
-  const title = "Next 12 months, " + monthLabel(rangeStart) + " " + rangeStart.getFullYear() + " – " + monthLabel(new Date(rangeEnd - 86400000)) + " " + (rangeEnd.getFullYear() === rangeStart.getFullYear() ? rangeEnd.getFullYear() : new Date(rangeEnd - 86400000).getFullYear());
-  caption.append(el("span", {}, [title]));
+  const bar = FB.el("div", { class: "year-bar" });
+  const caption = FB.el("div", { class: "year-bar-label" });
+  const title = "Next 12 months, " + monthLabel(rangeStart) + " " + rangeStart.getFullYear() + " - " + monthLabel(new Date(rangeEnd - 86400000)) + " " + (rangeEnd.getFullYear() === rangeStart.getFullYear() ? rangeEnd.getFullYear() : new Date(rangeEnd - 86400000).getFullYear());
+  caption.append(FB.el("span", {}, [title]));
   const nights = typeof nightsLabel === "function" ? nightsLabel(route) : "";
   if (windowStart && windowEnd) {
-    caption.append(el("span", {}, ["Window " + prettyRange(windowStart, windowEnd) + (nights ? " · " + nights : "")]));
+    caption.append(FB.el("span", {}, ["Window " + prettyRange(windowStart, windowEnd) + (nights ? " · " + nights : "")]));
   }
-  const track = el("div", {
+  const track = FB.el("div", {
     class: "year-bar-track",
     role: "img",
     "aria-label": route.label + " watched window " + (windowStart && windowEnd ? prettyRange(windowStart, windowEnd) : "not set") + (nights ? ", " + nights : "") + " on the next 12 months. Today is " + now.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) + ".",
@@ -477,33 +333,23 @@ function renderWindowBar(route, today) {
     const leftDays = clamp(daysBetween(rangeStart, windowStart), 0, total);
     const rightDays = clamp(daysBetween(rangeStart, new Date(windowEnd.getFullYear(), windowEnd.getMonth(), windowEnd.getDate() + 1)), 0, total);
     if (rightDays > leftDays) {
-      const mark = el("div", { class: "year-bar-window" });
+      const mark = FB.el("div", { class: "year-bar-window" });
       mark.style.left = ((leftDays / total) * 100).toFixed(3) + "%";
       mark.style.width = (((rightDays - leftDays) / total) * 100).toFixed(3) + "%";
       track.append(mark);
     }
   }
   if (now >= rangeStart && now < rangeEnd && total > 0) {
-    const todayMark = el("div", { class: "year-bar-today", title: "Today" });
+    const todayMark = FB.el("div", { class: "year-bar-today", title: "Today" });
     todayMark.style.left = ((clamp(daysBetween(rangeStart, now), 0, total) / total) * 100).toFixed(3) + "%";
     track.append(todayMark);
   }
-  const months = el("div", { class: "year-bar-months" });
+  const months = FB.el("div", { class: "year-bar-months" });
   for (let index = 0; index < 12; index += 1) {
-    months.append(el("span", {}, [monthLabel(addMonths(rangeStart, index))]));
+    months.append(FB.el("span", {}, [monthLabel(addMonths(rangeStart, index))]));
   }
   bar.append(caption, track, months);
   return bar;
-}
-
-function headlineFare(route) {
-  const rows = routeRows(route).filter(function (row) {
-    return typeof row.price === "number";
-  });
-  if (!rows.length) return null;
-  return rows.slice().sort(function (a, b) {
-    return a.price - b.price || String(a.depart).localeCompare(String(b.depart));
-  })[0];
 }
 
 function fillChart(route) {
@@ -512,96 +358,59 @@ function fillChart(route) {
   chartHost.dataset.drawn = "1";
   const series = cheapestByDay(state.histories[route.id]);
   if (!series.length) {
-    chartHost.append(el("p", { class: "chart-empty" }, ["History starts after the first successful scrape."]));
+    chartHost.append(FB.el("p", { class: "chart-empty" }, ["History starts after the first successful scrape."]));
     return;
   }
-  const canvas = el("canvas", { class: "spark", "aria-label": "Cheapest saved fare by day for " + route.label });
-  chartHost.append(el("p", { class: "meta" }, ["Cheapest saved fare by day"]), canvas);
-  requestAnimationFrame(function () {
-    drawSparkline(canvas, series);
-  });
+  const canvas = FB.el("canvas", { class: "spark", "aria-label": "Cheapest saved fare by day for " + route.label + " from " + state.origin });
+  chartHost.append(FB.el("p", { class: "meta" }, ["Cheapest saved fare by day"]), canvas);
+  drawWhenReady(canvas, series, 0);
 }
 
-function renderRoute(route) {
+function fillPanel(route, panel) {
   const rows = routeRows(route);
-  const fare = headlineFare(route);
-  const open = !!state.open[route.id];
-  const card = el("article", { class: "route" + (route.active === false ? " paused" : ""), id: "route-" + route.id });
-  const dates = fare
-    ? tripWhen(fare) + " · " + fare.origin + " → " + fare.dest + " · " + formatWhen(fare.fetched_at)
-    : "No fare saved yet";
   const nights = typeof nightsLabel === "function" ? nightsLabel(route) : "";
-  const toggle = el("button", { type: "button", class: "route-summary", "aria-expanded": open ? "true" : "false" }, [
-    el("span", { class: "route-name" }, [route.label + (route.active === false ? " · paused" : "")]),
-    el("strong", { class: "route-price" }, [fare ? money(fare.price) : "—"]),
-    el("span", { class: "fare-dates" }, [dates]),
-    nights ? el("span", { class: "fare-age" }, [nights]) : null,
+  const level = routeLevel(route, headlineFare(route));
+  const levelNote = FB.el("p", { class: "level-note" }, [level.text]);
+  const intro = FB.el("p", { class: "how" }, [
+    "Every departure in this window is paired with each trip length" + (nights ? " (" + nights + ")" : "") + ". These are the prices saved from " + state.origin + ".",
   ]);
   let windowBar = null;
   try {
     windowBar = renderWindowBar(route);
   } catch (err) {
-    windowBar = el("p", { class: "year-bar-label" }, ["Could not draw the date window."]);
-    if (typeof console !== "undefined") console.error(err);
+    windowBar = FB.el("p", { class: "how" }, ["Could not draw the date window."]);
   }
-  const edit = el("div", { class: "route-edit", id: "edit-" + route.id });
-  if (!open) edit.hidden = true;
-  edit.append(
-    el("p", { class: "how" }, [
-      "Every departure in this window is paired with each trip length" + (nights ? " (" + nights + ")" : "") + ". The scheduled scrape saves these fares.",
-    ]),
-    el("div", { class: "chart-wrap", id: "chart-" + route.id })
-  );
-  if (rows.length) edit.append(renderFareList(route, rows));
-  toggle.addEventListener("click", function () {
-    const willOpen = edit.hidden;
-    edit.hidden = !willOpen;
-    state.open[route.id] = willOpen;
-    toggle.setAttribute("aria-expanded", willOpen ? "true" : "false");
-    if (willOpen) fillChart(route);
-  });
-  card.append(toggle, windowBar, edit);
-  if (open) requestAnimationFrame(function () { fillChart(route); });
-  return card;
+  const chart = FB.el("div", { class: "chart-wrap", id: "chart-" + route.id });
+  const prices = FB.renderPrices(rows, currencyOf(), { routeLabel: route.label });
+  panel.replaceChildren(levelNote, intro, windowBar, chart, prices);
+  fillChart(route);
 }
 
 function render() {
   renderHeader();
   const host = document.getElementById("routes");
   const routes = (state.config ? state.config.routes : (state.latest.routes || [])).filter(function (route) {
-    const allowed = originsForGroup();
-    return (route.origins || []).some(function (code) {
-      return allowed.indexOf(code) !== -1;
-    });
+    return (route.origins || []).indexOf(state.origin) !== -1;
   });
-  host.replaceChildren(el("div", { class: "route-list" }, routes.map(renderRoute)));
+  FB.mount(host, {
+    label: "Departures from " + FB.cityName(state.origin),
+    banner: "",
+    sub: "Round trip · " + currencyOf(),
+    empty: "No departures from " + state.origin + ".",
+    rows: routes.map(toBoardRow),
+  });
 }
 
-document.querySelectorAll(".origin-toggle button").forEach(function (button) {
-  button.addEventListener("click", function () {
-    state.originGroup = button.dataset.origin === "bos" ? "bos" : "nyc";
-    try {
-      localStorage.setItem(ORIGIN_KEY, state.originGroup);
-    } catch (err) {
-      /* the toggle still works for this page view */
-    }
-    render();
-  });
-});
-
 async function boot() {
-  try {
-    const savedOrigin = localStorage.getItem(ORIGIN_KEY);
-    if (savedOrigin === "bos" || savedOrigin === "nyc") state.originGroup = savedOrigin;
-  } catch (err) {
-    state.originGroup = "nyc";
-  }
+  state.origin = readOrigin();
+  const coverage = document.getElementById("coverage");
+  if (coverage) coverage.textContent = "Loading saved fares…";
+  paintClock();
+  setInterval(paintClock, 30000);
+  bindOriginPicker();
   paintAccountNav();
   try {
-    const configPromise = loadConfig();
-    const latestPromise = loadJson("data/latest.json");
-    const statusPromise = loadJson("data/status.json");
-    const loaded = await Promise.all([configPromise, latestPromise, statusPromise]);
+    const loaded = await Promise.all([loadConfig(), loadJson("data/latest.json"), loadJson("data/status.json")]);
     state.config = loaded[0];
     state.latest = loaded[1] || { routes: [], currency: "USD" };
     state.status = loaded[2];
@@ -629,12 +438,12 @@ async function paintAccountNav() {
     session = null;
   }
   function link(href, text) {
-    return el("a", { href: href }, [text]);
+    return FB.el("a", { href: href }, [text]);
   }
   if (session && session.user) {
     host.append(link("/me", "My routes"));
     if (session.user.role === "admin") host.append(link("/admin", "Admin"));
-    const button = el("button", { type: "button" }, ["Log out"]);
+    const button = FB.el("button", { type: "button" }, ["Log out"]);
     button.addEventListener("click", async function () {
       await fetch("/api/logout", {
         method: "POST",
