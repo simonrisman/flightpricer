@@ -125,14 +125,15 @@ function toBoardRow(route) {
     id: route.id,
     destination: route.label,
     code: code,
-    flight: origin + "–" + (code || "—"),
+    flight: origin + "-" + (code || "-"),
     flightNote: fare && fare.airline ? fare.airline : "Any carrier",
     dates: fare ? FB.boardRange(fare.depart, fare["return"]) : windowText(route),
     datesNote: fare ? datesNote(fare, rows.length) : nights || "No fare saved yet",
-    price: fare ? FB.money(fare.price, currencyOf()) : "—",
+    price: fare ? FB.money(fare.price, currencyOf()) : "-",
     priceNote: fare ? FB.priceNote(fare, currencyOf()) : "",
     priceTone: fare && typeof fare.delta === "number" && fare.delta < 0 ? "delta-down" : fare && fare.delta > 0 ? "delta-up" : "",
     status: FB.statusOf(fare, { paused: route.active === false }),
+    level: routeLevel(route, fare),
     paused: route.active === false,
     open: !!state.open[route.id],
     renderPanel: function (panel) { fillPanel(route, panel); },
@@ -173,16 +174,29 @@ function paintClock() {
   }).format(new Date());
 }
 
+function routeLevel(route, fare) {
+  const history = state.histories[route.id];
+  return FB.priceLevel({
+    points: (history && history.points) || [],
+    origin: state.origin,
+    window: route.depart_window,
+    price: fare ? fare.price : null,
+    currency: currencyOf(),
+  });
+}
+
 function renderHeader() {
   const title = (state.config && state.config.settings && state.config.settings.dashboard_title) || "FareWatch";
-  const titleNode = document.getElementById("title");
-  if (titleNode) titleNode.textContent = title;
+  const brand = document.getElementById("brand");
+  if (brand) brand.textContent = title;
   document.title = title + " · " + state.origin;
+  const codeNode = document.getElementById("board-code");
+  if (codeNode) codeNode.textContent = state.origin;
   const eyebrow = document.getElementById("eyebrow");
-  if (eyebrow) eyebrow.textContent = "Departures · " + FB.cityName(state.origin);
+  if (eyebrow) eyebrow.textContent = FB.cityName(state.origin);
   const coverage = document.getElementById("coverage");
   if (!coverage) return;
-  let note = "Cheapest saved round trip from " + FB.cityName(state.origin) + " (" + state.origin + "). Open a row for every date, airline, and scrape time.";
+  let note = "Cheapest saved round trip from " + FB.cityName(state.origin) + " (" + state.origin + "). Open a row for every saved fare.";
   const generated = state.latest && state.latest.generated_at;
   if (generated) note += " Updated " + FB.formatWhenShort(generated) + " ET.";
   const run = state.status || {};
@@ -225,11 +239,11 @@ function drawSparkline(canvas, points) {
     if (index === 0) ctx.moveTo(x, y);
     else ctx.lineTo(x, y);
   });
-  ctx.strokeStyle = "#ffc44d";
-  ctx.lineWidth = 2;
+  ctx.strokeStyle = "#7eb6ff";
+  ctx.lineWidth = 1.5;
   ctx.stroke();
-  ctx.fillStyle = "#f0e2b6";
-  ctx.font = "12px Share Tech Mono, ui-monospace, monospace";
+  ctx.fillStyle = "#ffffff";
+  ctx.font = "13px Barlow Condensed, Arial Narrow, sans-serif";
   ctx.fillText(FB.money(min, currencyOf()), 4, height - 2);
   ctx.fillText(FB.money(max, currencyOf()), Math.max(4, width - 72), 12);
 }
@@ -288,7 +302,7 @@ function prettyRange(start, end) {
   const sameYear = start.getFullYear() === end.getFullYear();
   const left = start.toLocaleDateString("en-US", { month: "short", day: "numeric", year: sameYear ? undefined : "numeric" });
   const right = end.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-  return left + " – " + right;
+  return left + " - " + right;
 }
 
 function clamp(value, low, high) {
@@ -304,7 +318,7 @@ function renderWindowBar(route, today) {
   const windowEnd = parseISODate(route.depart_window && route.depart_window.end);
   const bar = FB.el("div", { class: "year-bar" });
   const caption = FB.el("div", { class: "year-bar-label" });
-  const title = "Next 12 months, " + monthLabel(rangeStart) + " " + rangeStart.getFullYear() + " – " + monthLabel(new Date(rangeEnd - 86400000)) + " " + (rangeEnd.getFullYear() === rangeStart.getFullYear() ? rangeEnd.getFullYear() : new Date(rangeEnd - 86400000).getFullYear());
+  const title = "Next 12 months, " + monthLabel(rangeStart) + " " + rangeStart.getFullYear() + " - " + monthLabel(new Date(rangeEnd - 86400000)) + " " + (rangeEnd.getFullYear() === rangeStart.getFullYear() ? rangeEnd.getFullYear() : new Date(rangeEnd - 86400000).getFullYear());
   caption.append(FB.el("span", {}, [title]));
   const nights = typeof nightsLabel === "function" ? nightsLabel(route) : "";
   if (windowStart && windowEnd) {
@@ -355,6 +369,8 @@ function fillChart(route) {
 function fillPanel(route, panel) {
   const rows = routeRows(route);
   const nights = typeof nightsLabel === "function" ? nightsLabel(route) : "";
+  const level = routeLevel(route, headlineFare(route));
+  const levelNote = FB.el("p", { class: "level-note" }, [level.text]);
   const intro = FB.el("p", { class: "how" }, [
     "Every departure in this window is paired with each trip length" + (nights ? " (" + nights + ")" : "") + ". These are the prices saved from " + state.origin + ".",
   ]);
@@ -366,7 +382,7 @@ function fillPanel(route, panel) {
   }
   const chart = FB.el("div", { class: "chart-wrap", id: "chart-" + route.id });
   const prices = FB.renderPrices(rows, currencyOf(), { routeLabel: route.label });
-  panel.replaceChildren(intro, windowBar, chart, prices);
+  panel.replaceChildren(levelNote, intro, windowBar, chart, prices);
   fillChart(route);
 }
 
@@ -378,8 +394,8 @@ function render() {
   });
   FB.mount(host, {
     label: "Departures from " + FB.cityName(state.origin),
-    banner: "Departures",
-    sub: state.origin + " · " + FB.cityName(state.origin) + " · Round trip · " + currencyOf(),
+    banner: "",
+    sub: "Round trip · " + currencyOf(),
     empty: "No departures from " + state.origin + ".",
     rows: routes.map(toBoardRow),
   });

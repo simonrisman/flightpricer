@@ -58,7 +58,7 @@
 
   function prettyDate(iso) {
     const when = dateParts(iso);
-    if (!when) return iso ? String(iso) : "—";
+    if (!when) return iso ? String(iso) : "-";
     return MONTHS[when.getUTCMonth()] + " " + when.getUTCDate() + ", " + when.getUTCFullYear();
   }
 
@@ -76,7 +76,7 @@
     if (!ret || !start) return left;
     const end = dateParts(ret);
     const year = end ? String(end.getUTCFullYear()).slice(2) : String(start.getUTCFullYear()).slice(2);
-    return left + " – " + boardDay(ret) + " " + year;
+    return left + " - " + boardDay(ret) + " " + year;
   }
 
   function nightsBetween(depart, ret) {
@@ -140,7 +140,7 @@
   }
 
   function money(amount, currency) {
-    if (amount == null || Number.isNaN(Number(amount))) return "—";
+    if (amount == null || Number.isNaN(Number(amount))) return "-";
     return new Intl.NumberFormat("en-US", {
       style: "currency",
       currency: currency || "USD",
@@ -150,7 +150,7 @@
 
   function priceNote(fare, currency) {
     if (!fare || typeof fare.delta !== "number" || fare.delta === 0) return "";
-    const sign = fare.delta < 0 ? "−" : "+";
+    const sign = fare.delta < 0 ? "-" : "+";
     return sign + money(Math.abs(fare.delta), currency);
   }
 
@@ -161,7 +161,7 @@
   }
 
   function place(code) {
-    return AIRPORTS[code] ? AIRPORTS[code] + " (" + code + ")" : code || "—";
+    return AIRPORTS[code] ? AIRPORTS[code] + " (" + code + ")" : code || "-";
   }
 
   function stopsLabel(stops) {
@@ -178,27 +178,131 @@
     return detailed ? "Itinerary" : "Date";
   }
 
+  // Low fare uses one price per scrape day: the cheapest fare that day for this
+  // route, origin, and a departure inside the date window. Same-day date pairs
+  // count once, so a single scrape cannot invent a history.
+  // A row is "Low fare" only when that series has at least 20 days, the first
+  // and last of those days are at least 14 days apart, and the current price
+  // is at or below the nearest-rank 20th percentile (index ceil(0.2 * n) - 1
+  // of the daily prices sorted ascending). Otherwise there is no level tag.
+  const LOW_FARE_MIN_POINTS = 20;
+  const LOW_FARE_MIN_SPAN_DAYS = 14;
+
+  function isoDay(value) {
+    const text = String(value || "").slice(0, 10);
+    return /^\d{4}-\d{2}-\d{2}$/.test(text) ? text : "";
+  }
+
+  function daysApart(start, end) {
+    const left = dateParts(start);
+    const right = dateParts(end);
+    if (!left || !right) return 0;
+    return Math.round((right.getTime() - left.getTime()) / 86400000);
+  }
+
+  function shortDay(iso) {
+    const when = dateParts(iso);
+    if (!when) return iso || "";
+    return MONTHS[when.getUTCMonth()] + " " + when.getUTCDate();
+  }
+
+  function pointOrigin(point) {
+    if (point.origin) return String(point.origin).toUpperCase();
+    const parts = String(point.key || "").split("|");
+    return parts.length > 1 ? parts[1].toUpperCase() : "";
+  }
+
+  function pointDepart(point) {
+    const direct = isoDay(point.depart);
+    if (direct) return direct;
+    const parts = String(point.key || "").split("|");
+    return parts.length > 3 ? isoDay(parts[3]) : "";
+  }
+
+  function percentileThreshold(prices) {
+    const sorted = prices.slice().sort(function (a, b) { return a - b; });
+    const index = Math.ceil(0.2 * sorted.length) - 1;
+    return sorted[Math.max(0, index)];
+  }
+
+  function judgePriceLevel(spec) {
+    const count = spec && spec.count ? spec.count : 0;
+    const spanDays = spec && typeof spec.spanDays === "number" ? spec.spanDays : 0;
+    const since = spec && spec.since ? spec.since : "";
+    const prices = (spec && spec.prices) || [];
+    const current = spec && spec.price;
+    const currency = (spec && spec.currency) || "USD";
+    const sinceLabel = since ? shortDay(since) : "";
+    if (!count) {
+      return { tag: null, text: "Not enough history to judge (no price history for this route)." };
+    }
+    const countLabel = count + (count === 1 ? " price" : " prices") + (sinceLabel ? " since " + sinceLabel : "");
+    if (count < LOW_FARE_MIN_POINTS || spanDays < LOW_FARE_MIN_SPAN_DAYS || typeof current !== "number") {
+      let text = "Not enough history to judge (" + countLabel;
+      if (count >= LOW_FARE_MIN_POINTS && spanDays < LOW_FARE_MIN_SPAN_DAYS) {
+        text += ", spanning " + spanDays + " days";
+      }
+      return { tag: null, text: text + ")." };
+    }
+    const threshold = percentileThreshold(prices);
+    if (current <= threshold) {
+      return {
+        tag: "Low fare",
+        text: "Low fare: " + money(current, currency) + " is at or below 80% of " + count + " prices saved for this route since " + sinceLabel + ".",
+      };
+    }
+    return {
+      tag: null,
+      text: money(current, currency) + " is above the cheapest 20% of " + count + " prices saved for this route since " + sinceLabel + ".",
+    };
+  }
+
+  function priceLevel(spec) {
+    const origin = spec && spec.origin ? String(spec.origin).toUpperCase() : "";
+    const windowStart = spec && spec.window && isoDay(spec.window.start);
+    const windowEnd = spec && spec.window && isoDay(spec.window.end);
+    const byDay = {};
+    ((spec && spec.points) || []).forEach(function (point) {
+      if (!point || typeof point.price !== "number" || Number.isNaN(point.price)) return;
+      const day = isoDay(point.date);
+      if (!day) return;
+      if (origin && pointOrigin(point) !== origin) return;
+      if (windowStart && windowEnd) {
+        const depart = pointDepart(point);
+        if (!depart || depart < windowStart || depart > windowEnd) return;
+      }
+      if (byDay[day] == null || point.price < byDay[day]) byDay[day] = point.price;
+    });
+    const days = Object.keys(byDay).sort();
+    const prices = days.map(function (day) { return byDay[day]; });
+    const judged = judgePriceLevel({
+      count: prices.length,
+      spanDays: prices.length ? daysApart(days[0], days[prices.length - 1]) : 0,
+      since: days[0] || "",
+      prices: prices,
+      price: spec && spec.price,
+      currency: spec && spec.currency,
+    });
+    judged.count = prices.length;
+    judged.spanDays = prices.length ? daysApart(days[0], days[prices.length - 1]) : 0;
+    judged.since = days[0] || "";
+    return judged;
+  }
+
   function statusOf(fare, extra) {
     const flags = extra || {};
     if (flags.paused) return { code: "Paused", tone: "muted" };
     if (!fare || typeof fare.price !== "number") {
-      if (flags.jobStatus === "failed") return { code: "Delayed", tone: "bad" };
-      if (flags.jobStatus === "running") return { code: "Live", tone: "info" };
-      if (flags.jobStatus === "pending") return { code: "Wait", tone: "warn" };
+      if (flags.jobStatus === "failed") return { code: "Delayed", tone: "outline" };
+      if (flags.jobStatus === "running") return { code: "Live", tone: "mark" };
+      if (flags.jobStatus === "pending") return { code: "Wait", tone: "outline" };
       return { code: "No fare", tone: "muted" };
     }
-    if (fare.stale) return { code: "Stale", tone: "warn" };
-    const drop = typeof fare.delta === "number" && fare.delta < 0;
-    const rise = typeof fare.delta === "number" && fare.delta > 0;
-    const atBest = typeof fare.best_ever === "number" && fare.price <= fare.best_ever;
-    if (fare.hit_target && !rise) return { code: "On sale", tone: "good" };
-    if (drop && atBest) return { code: "On sale", tone: "good" };
-    if (drop) return { code: "Price drop", tone: "good" };
-    if (rise) return { code: "Price up", tone: "bad" };
-    if (fare.hit_target) return { code: "On sale", tone: "good" };
-    if (fare.delta == null) return { code: "New", tone: "info" };
-    if (atBest) return { code: "Best", tone: "good" };
-    return { code: "Steady", tone: "steady" };
+    if (fare.stale) return { code: "Stale", tone: "outline" };
+    if (typeof fare.delta === "number" && fare.delta < 0) return { code: "Price drop", tone: "solid" };
+    if (typeof fare.delta === "number" && fare.delta > 0) return { code: "Price up", tone: "outline" };
+    if (fare.delta == null) return { code: "New", tone: "mark" };
+    return { code: "", tone: "none" };
   }
 
   function domId(value) {
@@ -251,9 +355,9 @@
     if (updated) meta.push("Updated " + updated);
     if (typeof row.prev_price === "number") meta.push("Was " + money(row.prev_price, currency));
     if (typeof row.best_ever === "number") {
-      let best = "Best " + money(row.best_ever, currency);
-      if (row.best_ever_date) best += " on " + prettyDate(row.best_ever_date);
-      meta.push(best);
+      let lowest = "Lowest saved " + money(row.best_ever, currency);
+      if (row.best_ever_date) lowest += " on " + prettyDate(row.best_ever_date);
+      meta.push(lowest);
     }
     if (row.hit_target) meta.push("Under target");
     if (row.last_attempt_at) meta.push("Last try " + (formatWhen(row.last_attempt_at) || row.last_attempt_at));
@@ -268,14 +372,14 @@
     const bits = [el("span", { class: "fare-when" }, [boardRange(row.depart, row["return"])])];
     if (nights) bits.push(el("span", { class: "fare-nights" }, [nights + (nights === 1 ? " night" : " nights")]));
     bits.push(el("span", { class: "fare-price" }, [money(row.price, currency)]));
-    bits.push(el("span", { class: "status status-" + status.tone }, [status.code]));
+    if (status.code) bits.push(el("span", { class: "status status-" + status.tone }, [status.code]));
     replaceChildren(main, bits);
     article.append(main);
     const lines = fareLines(row, currency);
     if (lines.trip) article.append(el("p", { class: "fare-line" }, [lines.trip]));
     if (lines.meta) article.append(el("p", { class: "fare-line" }, [lines.meta]));
     if (typeof row.delta === "number" && row.delta !== 0) {
-      const sign = row.delta < 0 ? "−" : "+";
+      const sign = row.delta < 0 ? "-" : "+";
       article.append(el("p", { class: "fare-line " + (row.delta < 0 ? "delta-down" : "delta-up") }, [
         "Change " + sign + money(Math.abs(row.delta), currency) + " since the previous saved price",
       ]));
@@ -390,30 +494,38 @@
       "aria-expanded": open ? "true" : "false",
       "aria-controls": panelId,
     });
-    const status = row.status || { code: "—", tone: "muted" };
+    const badges = [];
+    if (row.status && row.status.code) badges.push(row.status);
+    if (row.level && row.level.tag) badges.push({ code: row.level.tag, tone: "mark" });
+    const statusCell = el("span", { class: "status-row" });
+    if (badges.length) {
+      badges.forEach(function (badge) {
+        statusCell.append(el("span", { class: "status status-" + badge.tone }, [badge.code]));
+      });
+    } else {
+      statusCell.append(el("span", { class: "visually-hidden" }, ["None"]));
+    }
     button.append(
       cell("Destination", "cell-dest", [
         el("span", { class: "dest-line" }, [
-          el("span", { class: "dest-name" }, [row.destination || row.code || "—"]),
+          el("span", { class: "dest-name" }, [row.destination || row.code || "-"]),
           row.code ? el("span", { class: "dest-code" }, [row.code]) : null,
         ]),
         el("span", { class: "chevron", "aria-hidden": "true" }),
       ]),
       cell("Flight", "cell-flight", [
-        el("span", { class: "flight-pair" }, [row.flight || "—"]),
+        el("span", { class: "flight-pair" }, [row.flight || "-"]),
         row.flightNote ? el("span", { class: "flight-note" }, [row.flightNote]) : null,
       ]),
       cell("Dates", "cell-dates", [
-        el("span", { class: "dates-main" }, [row.dates || "—"]),
+        el("span", { class: "dates-main" }, [row.dates || "-"]),
         row.datesNote ? el("span", { class: "dates-note" }, [row.datesNote]) : null,
       ]),
       cell("Price", "cell-price", [
-        el("span", { class: "price-main" }, [row.price || "—"]),
+        el("span", { class: "price-main" }, [row.price || "-"]),
         row.priceNote ? el("span", { class: "price-note " + (row.priceTone || "") }, [row.priceNote]) : null,
       ]),
-      cell("Status", "cell-status", [
-        el("span", { class: "status status-" + status.tone }, [status.code]),
-      ])
+      cell("Status", "cell-status", [statusCell])
     );
     const panel = el("div", {
       class: "departure-panel",
@@ -452,9 +564,11 @@
     const frame = el("section", { class: "departures" });
     const heading = el("h2", { class: "visually-hidden", id: "departures-title" }, [(spec && spec.label) || "Departures"]);
     frame.setAttribute("aria-labelledby", "departures-title");
-    const banner = el("div", { class: "departures-banner" });
-    banner.append(el("p", { class: "departures-banner-title" }, [(spec && spec.banner) || "Departures"]));
-    if (spec && spec.sub) banner.append(el("p", { class: "departures-banner-sub" }, [spec.sub]));
+    const bannerText = spec && spec.banner;
+    const subText = spec && spec.sub;
+    const banner = bannerText || subText ? el("div", { class: "departures-banner" }) : null;
+    if (banner && bannerText) banner.append(el("p", { class: "departures-banner-title" }, [bannerText]));
+    if (banner && subText) banner.append(el("p", { class: "departures-banner-sub" }, [subText]));
     const head = el("div", { class: "departures-head", "aria-hidden": "true" });
     replaceChildren(head, [
       el("span", {}, ["Destination"]),
@@ -468,7 +582,9 @@
     ]);
     const list = el("div", { class: "departures-list" });
     rows.forEach(function (row) { list.append(renderDeparture(row)); });
-    frame.append(heading, hint, banner, head, list);
+    frame.append(heading, hint);
+    if (banner) frame.append(banner);
+    frame.append(head, list);
     host.replaceChildren(frame);
   }
 
@@ -501,7 +617,7 @@
       "aria-controls": listId,
     });
     const valueNode = el("span", { class: "origin-picker-value", id: valueId }, [labelFor(value)]);
-    button.append(valueNode, el("span", { class: "origin-picker-caret", "aria-hidden": "true" }, ["▾"]));
+    button.append(valueNode, el("span", { class: "origin-picker-caret", "aria-hidden": "true" }));
     button.setAttribute("aria-labelledby", labelId + " " + valueId);
     const list = el("ul", {
       class: "origin-picker-list",
@@ -617,6 +733,8 @@
     cityName: cityName,
     place: place,
     statusOf: statusOf,
+    priceLevel: priceLevel,
+    judgePriceLevel: judgePriceLevel,
     originPicker: originPicker,
     mount: mount,
     renderPrices: renderPrices,

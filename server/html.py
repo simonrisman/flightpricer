@@ -16,26 +16,30 @@ def layout(title: str, body: str, page: str, extra_script: str = "") -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)}</title>
-  <link rel="stylesheet" href="/style.css?v=20">
+  <link rel="stylesheet" href="/style.css?v=21">
 </head>
 <body data-page="{escape(page)}">
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
-    <div class="wrap top-row">
-      <div class="brand">
-        <p class="eyebrow"><a href="/">FareWatch</a></p>
-        <h1>{escape(title)}</h1>
+    <div class="wrap board-bar">
+      <div class="board-id">
+        <p class="board-code" id="board-code"></p>
+        <p class="board-city"><a href="/">FareWatch</a></p>
       </div>
-      <div class="top-cluster">
-        <div id="origin-picker" class="origin-picker"></div>
-        <div class="top-actions account-nav" id="account-nav"></div>
-      </div>
+      <h1 id="title">{escape(title)}</h1>
+      <p class="board-clock">
+        <span id="clock-time">--:--</span>
+        <span class="clock-zone">ET</span>
+        <span class="visually-hidden">Eastern Time</span>
+      </p>
+      <div id="origin-picker" class="origin-picker"></div>
+      <div class="top-actions account-nav" id="account-nav"></div>
     </div>
   </header>
   <main class="wrap" id="main">
     {body}
   </main>
-  <script src="/account.js?v=3"></script>
+  <script src="/account.js?v=4"></script>
   {extra_script}
 </body>
 </html>
@@ -141,7 +145,7 @@ def me_page() -> str:
         "My routes",
         body,
         "me",
-        '<script src="/board.js?v=1"></script>\n<script src="/me.js?v=2"></script>',
+        '<script src="/board.js?v=2"></script>\n<script src="/me.js?v=3"></script>',
     )
 
 

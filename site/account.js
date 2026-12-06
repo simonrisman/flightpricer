@@ -248,3 +248,16 @@ document.addEventListener("DOMContentLoaded", async function () {
     });
   }
 });
+
+function paintBoardClock() {
+  const node = document.getElementById("clock-time");
+  if (!node) return;
+  node.textContent = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "America/New_York",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23",
+  }).format(new Date());
+}
+paintBoardClock();
+setInterval(paintBoardClock, 30000);

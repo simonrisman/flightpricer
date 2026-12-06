@@ -17,7 +17,7 @@ const ORIGIN_SHORT = { JFK: "JFK", EWR: "Newark", BOS: "Boston" };
 function pairName(leg) {
   const origin = ORIGIN_SHORT[leg.origin] || leg.origin;
   const dest = AIRPORTS[leg.dest] || leg.dest;
-  return origin + "–" + dest;
+  return origin + "-" + dest;
 }
 
 function ageOf(iso) {

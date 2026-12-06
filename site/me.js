@@ -75,7 +75,7 @@ document.addEventListener("DOMContentLoaded", async function () {
     const lengths = item.trip_length_days || [];
     if (!lengths.length) return "";
     if (lengths.length === 1) return lengths[0] + " nights";
-    return lengths[0] + "–" + lengths[lengths.length - 1] + " nights";
+    return lengths[0] + "-" + lengths[lengths.length - 1] + " nights";
   }
 
   function jobStatus(uncovered) {
@@ -128,10 +128,15 @@ document.addEventListener("DOMContentLoaded", async function () {
     if (uncovered.length) {
       coverageText = "Outside the main window: " + uncovered.map(function (job) { return job.status; }).join(", ") + ".";
     }
+    const level = FB.priceLevel({ points: [], price: headline(searches) ? headline(searches).price : null, currency: "USD" });
     const how = FB.el("p", { class: "how" }, [
       "Window " + FB.boardRange(item.start, item.end) + (nights ? " · " + nights : "") + ". " + coverageText,
     ]);
-    panel.replaceChildren(how, FB.renderPrices(searches, "USD", { routeLabel: item.label || item.dest }));
+    panel.replaceChildren(
+      FB.el("p", { class: "level-note" }, [level.text]),
+      how,
+      FB.renderPrices(searches, "USD", { routeLabel: item.label || item.dest })
+    );
   }
 
   function boardRows() {
@@ -141,19 +146,20 @@ document.addEventListener("DOMContentLoaded", async function () {
       });
       const fare = headline(searches);
       const code = item.dest;
-      const origin = (fare && fare.origin) || selectedOrigin || saved.origin || "—";
+      const origin = (fare && fare.origin) || selectedOrigin || saved.origin || "-";
       return {
         id: code,
         destination: item.label || code,
         code: item.label && String(item.label).toUpperCase() === String(code).toUpperCase() ? "" : code,
-        flight: origin + "–" + code,
+        flight: origin + "-" + code,
         flightNote: fare && fare.airline ? fare.airline : "Any carrier",
         dates: fare ? FB.boardRange(fare.depart, fare["return"]) : "Window " + FB.boardRange(item.start, item.end),
         datesNote: fare ? datesNote(fare, searches.length) : nightText(item) || "No fare saved yet",
-        price: fare ? FB.money(fare.price, "USD") : "—",
+        price: fare ? FB.money(fare.price, "USD") : "-",
         priceNote: fare ? FB.priceNote(fare, "USD") : "",
         priceTone: fare && typeof fare.delta === "number" && fare.delta < 0 ? "delta-down" : fare && fare.delta > 0 ? "delta-up" : "",
         status: FB.statusOf(fare, { jobStatus: fare ? "" : jobStatus(item.uncovered) }),
+        level: FB.priceLevel({ points: [], price: fare ? fare.price : null, currency: "USD" }),
         open: !!openRows[code],
         renderPanel: function (panel) { fillPersonal(item, searches, panel); },
         onToggle: function (isOpen) { openRows[code] = isOpen; },
@@ -163,6 +169,8 @@ document.addEventListener("DOMContentLoaded", async function () {
 
   function paintBoard() {
     const city = selectedOrigin ? FB.cityName(selectedOrigin) : "";
+    const codeNode = document.getElementById("board-code");
+    if (codeNode) codeNode.textContent = selectedOrigin || "";
     if (coverage) {
       coverage.textContent = selectedOrigin
         ? "Your saved airport is " + selectedOrigin + (city && city !== selectedOrigin ? " (" + city + ")" : "") + ". Open a row for every date and price."
