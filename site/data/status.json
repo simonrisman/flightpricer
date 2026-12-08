@@ -1,23 +1,24 @@
 {
-  "last_run": "2026-12-08T15:34:29Z",
+  "last_run": "2026-12-08T15:44:52Z",
   "state": "degraded",
-  "searches_planned": 244,
-  "searches_attempted": 244,
-  "searches_succeeded": 243,
+  "searches_planned": 360,
+  "searches_attempted": 360,
+  "searches_succeeded": 358,
   "errors": [
-    "EWR->TBS 2027-09-20: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
-    "tbs|EWR|TBS|2027-08-09|2027-08-24: itinerary empty result",
-    "tbs|EWR|TBS|2027-08-09|2027-08-25: itinerary empty result"
+    "EWR->PDL 2027-06-04: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "EWR->PDL 2027-06-09: Priced 0 of 1 dates — every date in the range failed. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead. If you are on an EU/EEA IP, Google's consent interstitial serves no results — the client sends a pre-accepted SOC",
+    "pdl|EWR|PDL|2027-06-01|2027-06-08: itinerary empty result",
+    "pdl|EWR|PDL|2027-06-01|2027-06-14: itinerary empty result"
   ],
-  "last_success": "2026-12-08T15:34:29Z",
+  "last_success": "2026-12-08T15:44:52Z",
   "coverage": {
-    "total": 244,
-    "scheduled": 244,
+    "total": 360,
+    "scheduled": 360,
     "offset": 0,
     "origin": "EWR",
     "mode": "price-pass",
-    "date_calls": 21,
-    "calendar_calls": 21,
+    "date_calls": 33,
+    "calendar_calls": 33,
     "detail_calls": 3,
     "origins": {
       "EWR": "merged"
