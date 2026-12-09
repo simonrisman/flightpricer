@@ -1,19 +1,22 @@
 {
-  "last_run": "2026-12-09T16:59:31Z",
+  "last_run": "2026-12-09T17:09:51Z",
   "state": "ok",
-  "searches_planned": 244,
-  "searches_attempted": 244,
-  "searches_succeeded": 244,
-  "errors": [],
-  "last_success": "2026-12-09T16:59:31Z",
+  "searches_planned": 360,
+  "searches_attempted": 360,
+  "searches_succeeded": 360,
+  "errors": [
+    "pdl|EWR|PDL|2027-06-01|2027-06-08: itinerary empty result",
+    "pdl|EWR|PDL|2027-06-01|2027-06-15: itinerary empty result"
+  ],
+  "last_success": "2026-12-09T17:09:51Z",
   "coverage": {
-    "total": 244,
-    "scheduled": 244,
+    "total": 360,
+    "scheduled": 360,
     "offset": 0,
     "origin": "EWR",
     "mode": "price-pass",
-    "date_calls": 8,
-    "calendar_calls": 8,
+    "date_calls": 33,
+    "calendar_calls": 33,
     "detail_calls": 3,
     "origins": {
       "EWR": "merged"
