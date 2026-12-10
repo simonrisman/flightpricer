@@ -1,21 +1,19 @@
 {
-  "last_run": "2026-12-10T08:31:39Z",
+  "last_run": "2026-12-10T08:39:15Z",
   "state": "ok",
-  "searches_planned": 405,
-  "searches_attempted": 405,
-  "searches_succeeded": 405,
-  "errors": [
-    "eze|JFK|EZE|2027-04-02|2027-04-09: itinerary empty result"
-  ],
-  "last_success": "2026-12-10T08:31:39Z",
+  "searches_planned": 360,
+  "searches_attempted": 360,
+  "searches_succeeded": 360,
+  "errors": [],
+  "last_success": "2026-12-10T08:39:15Z",
   "coverage": {
-    "total": 405,
-    "scheduled": 405,
+    "total": 360,
+    "scheduled": 360,
     "offset": 0,
     "origin": "JFK",
     "mode": "price-pass",
-    "date_calls": 23,
-    "calendar_calls": 23,
+    "date_calls": 21,
+    "calendar_calls": 21,
     "detail_calls": 3,
     "origins": {
       "JFK": "merged"
