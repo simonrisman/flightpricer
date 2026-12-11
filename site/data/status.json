@@ -1,22 +1,24 @@
 {
-  "last_run": "2026-12-10T18:48:06Z",
+  "last_run": "2026-12-11T06:27:52Z",
   "state": "ok",
-  "searches_planned": 540,
-  "searches_attempted": 540,
-  "searches_succeeded": 540,
-  "errors": [],
-  "last_success": "2026-12-10T18:48:06Z",
+  "searches_planned": 189,
+  "searches_attempted": 189,
+  "searches_succeeded": 189,
+  "errors": [
+    "bog|BOS|BOG|2027-03-01|2027-03-10: itinerary AttributeError: 'NoneType' object has no attribute 'text'"
+  ],
+  "last_success": "2026-12-11T06:27:52Z",
   "coverage": {
-    "total": 540,
-    "scheduled": 540,
+    "total": 189,
+    "scheduled": 189,
     "offset": 0,
-    "origin": "EWR",
+    "origin": "BOS",
     "mode": "price-pass",
-    "date_calls": 21,
-    "calendar_calls": 21,
+    "date_calls": 9,
+    "calendar_calls": 9,
     "detail_calls": 3,
     "origins": {
-      "EWR": "merged"
+      "BOS": "merged"
     }
   },
   "stopped_early": false
