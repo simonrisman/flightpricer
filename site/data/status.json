@@ -1,19 +1,21 @@
 {
-  "last_run": "2026-12-14T04:15:12Z",
+  "last_run": "2026-12-14T04:18:14Z",
   "state": "ok",
   "searches_planned": 189,
   "searches_attempted": 189,
   "searches_succeeded": 189,
-  "errors": [],
-  "last_success": "2026-12-14T04:15:12Z",
+  "errors": [
+    "mde|BOS|MDE|2027-03-02|2027-03-09: itinerary empty result"
+  ],
+  "last_success": "2026-12-14T04:18:14Z",
   "coverage": {
     "total": 189,
     "scheduled": 189,
     "offset": 0,
     "origin": "BOS",
     "mode": "price-pass",
-    "date_calls": 16,
-    "calendar_calls": 16,
+    "date_calls": 9,
+    "calendar_calls": 9,
     "detail_calls": 3,
     "origins": {
       "BOS": "merged"
