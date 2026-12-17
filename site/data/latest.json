@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:19:07Z",
+  "generated_at": "2026-12-17T10:27:48Z",
   "currency": "USD",
   "routes": [
     {
@@ -136790,7 +136790,7 @@
         16,
         17
       ],
-      "last_success": "2026-12-17T01:46:35Z",
+      "last_success": "2026-12-17T10:27:07Z",
       "target_hits": 0,
       "searches": [
         {
@@ -149995,7 +149995,7 @@
           "best_ever": 1029,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-01|2027-08-15",
@@ -150060,13 +150060,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1028,
           "delta": 0,
           "best_ever": 999,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-01|2027-08-16",
@@ -150130,7 +150131,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:13:40Z",
+          "fetched_at": "2026-12-17T10:26:22Z",
           "stale": false,
           "error": null,
           "prev_price": 984,
@@ -150201,13 +150202,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 978,
           "delta": 0,
           "best_ever": 978,
           "best_ever_date": "2026-12-15",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-01|2027-08-18",
@@ -150586,22 +150588,21 @@
           "dest": "TBS",
           "depart": "2027-08-02",
           "return": "2027-08-16",
-          "price": 1029,
+          "price": 1013,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:47:09Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:20:06Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1029,
-          "delta": 0,
+          "delta": -16,
           "best_ever": 998,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-02|2027-08-16",
@@ -150672,7 +150673,7 @@
           "best_ever": 950,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-02|2027-08-17",
@@ -150744,7 +150745,7 @@
           "best_ever": 950,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-02|2027-08-18",
@@ -150806,7 +150807,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:24Z",
+          "fetched_at": "2026-12-17T10:26:54Z",
           "stale": false,
           "error": null,
           "prev_price": 1011,
@@ -151207,7 +151208,7 @@
           "best_ever": 950,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-03|2027-08-17",
@@ -151270,7 +151271,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:13:01Z",
+          "fetched_at": "2026-12-17T10:25:57Z",
           "stale": false,
           "error": null,
           "prev_price": 963,
@@ -151348,7 +151349,7 @@
           "best_ever": 975,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-03|2027-08-19",
@@ -151412,13 +151413,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 918,
           "delta": 0,
           "best_ever": 909,
           "best_ever_date": "2026-12-06",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-03|2027-08-20",
@@ -151811,7 +151813,7 @@
           "best_ever": 949,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-04|2027-08-18",
@@ -151882,7 +151884,7 @@
           "best_ever": 975,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-04|2027-08-19",
@@ -151953,7 +151955,7 @@
           "best_ever": 909,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-04|2027-08-20",
@@ -152024,7 +152026,7 @@
           "best_ever": 944,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-04|2027-08-21",
@@ -152408,15 +152410,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:47:09Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:20:06Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1058,
           "delta": 0,
           "best_ever": 1022,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-05|2027-08-19",
@@ -152480,13 +152481,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 965,
           "delta": 0,
           "best_ever": 956,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-05|2027-08-20",
@@ -152557,7 +152559,7 @@
           "best_ever": 991,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-05|2027-08-21",
@@ -152621,15 +152623,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:54Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:54Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1006,
           "delta": 0,
           "best_ever": 1000,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-05|2027-08-22",
@@ -153008,22 +153009,21 @@
           "dest": "TBS",
           "depart": "2027-08-06",
           "return": "2027-08-20",
-          "price": 1012,
+          "price": 1011,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:47:09Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:20:06Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1012,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 1002,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-06|2027-08-20",
@@ -153087,13 +153087,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1046,
           "delta": 0,
           "best_ever": 1037,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-06|2027-08-21",
@@ -153157,7 +153158,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:13:40Z",
+          "fetched_at": "2026-12-17T10:26:22Z",
           "stale": false,
           "error": null,
           "prev_price": 1052,
@@ -153227,15 +153228,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:54Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:54Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1175,
           "delta": 0,
           "best_ever": 1038,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-06|2027-08-23",
@@ -153629,7 +153629,7 @@
           "best_ever": 1119,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-07|2027-08-21",
@@ -153693,13 +153693,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1142,
           "delta": 0,
           "best_ever": 1132,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-07|2027-08-22",
@@ -153762,15 +153763,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:27Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:22Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1129,
           "delta": 0,
           "best_ever": 1046,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-07|2027-08-23",
@@ -153835,13 +153835,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1052,
           "delta": 0,
           "best_ever": 1033,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-07|2027-08-24",
@@ -154226,15 +154227,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:47:09Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:20:06Z",
+          "stale": false,
+          "error": null,
           "prev_price": 959,
           "delta": 0,
           "best_ever": 959,
           "best_ever_date": "2026-12-14",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-08|2027-08-22",
@@ -154305,7 +154305,7 @@
           "best_ever": 953,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-08|2027-08-23",
@@ -154368,15 +154368,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:27Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:22Z",
+          "stale": false,
+          "error": null,
           "prev_price": 903,
           "delta": 0,
           "best_ever": 903,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-08|2027-08-24",
@@ -154441,13 +154440,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1025,
           "delta": 0,
           "best_ever": 985,
           "best_ever_date": "2026-12-08",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-08|2027-08-25",
@@ -154841,7 +154841,7 @@
           "best_ever": 944,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-09|2027-08-23",
@@ -154912,7 +154912,7 @@
           "best_ever": 894,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-09|2027-08-24",
@@ -154983,7 +154983,7 @@
           "best_ever": 894,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-09|2027-08-25",
@@ -155047,13 +155047,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 938,
           "delta": 0,
           "best_ever": 929,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-09|2027-08-26",
@@ -155439,15 +155440,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:47:09Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:25:25Z",
+          "stale": false,
+          "error": null,
           "prev_price": 903,
           "delta": 0,
           "best_ever": 903,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-10|2027-08-24",
@@ -155511,13 +155511,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 903,
           "delta": 0,
           "best_ever": 895,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-10|2027-08-25",
@@ -155581,13 +155582,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 909,
           "delta": 0,
           "best_ever": 909,
           "best_ever_date": "2026-12-14",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-10|2027-08-26",
@@ -155649,7 +155651,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:24Z",
+          "fetched_at": "2026-12-17T10:26:54Z",
           "stale": false,
           "error": null,
           "prev_price": 1083,
@@ -156049,7 +156051,7 @@
           "best_ever": 903,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-11|2027-08-25",
@@ -156113,13 +156115,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 909,
           "delta": 0,
           "best_ever": 909,
           "best_ever_date": "2026-12-14",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-11|2027-08-26",
@@ -156183,13 +156186,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 963,
           "delta": 0,
           "best_ever": 963,
           "best_ever_date": "2026-12-15",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-11|2027-08-27",
@@ -156252,13 +156256,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1043,
           "delta": 0,
           "best_ever": 998,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-11|2027-08-28",
@@ -156644,13 +156649,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:07:29Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 956,
           "delta": 0,
           "best_ever": 956,
           "best_ever_date": "2026-12-14",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-12|2027-08-26",
@@ -156721,7 +156727,7 @@
           "best_ever": 1010,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-12|2027-08-27",
@@ -156784,7 +156790,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:13:40Z",
+          "fetched_at": "2026-12-17T10:26:22Z",
           "stale": false,
           "error": null,
           "prev_price": 1070,
@@ -156855,13 +156861,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1152,
           "delta": 0,
           "best_ever": 1079,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-12|2027-08-29",
@@ -157248,13 +157255,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:12:32Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1018,
           "delta": 0,
           "best_ever": 999,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-13|2027-08-27",
@@ -157318,13 +157326,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1078,
           "delta": 0,
           "best_ever": 1048,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-13|2027-08-28",
@@ -157395,7 +157404,7 @@
           "best_ever": 1059,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-13|2027-08-29",
@@ -157457,7 +157466,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:24Z",
+          "fetched_at": "2026-12-17T10:26:54Z",
           "stale": false,
           "error": null,
           "prev_price": 1093,
@@ -157851,13 +157860,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:12:32Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1070,
           "delta": 0,
           "best_ever": 1045,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-14|2027-08-28",
@@ -157928,7 +157938,7 @@
           "best_ever": 1051,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-14|2027-08-29",
@@ -157992,13 +158002,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1047,
           "delta": 0,
           "best_ever": 1032,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-14|2027-08-30",
@@ -158062,15 +158073,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:54Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:54Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1042,
           "delta": 0,
           "best_ever": 1042,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-14|2027-08-31",
@@ -158456,7 +158466,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:12:32Z",
+          "fetched_at": "2026-12-17T10:20:06Z",
           "stale": false,
           "error": null,
           "prev_price": 1105,
@@ -158526,15 +158536,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:47:50Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:25:57Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1013,
           "delta": 0,
           "best_ever": 985,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-15|2027-08-30",
@@ -158597,15 +158606,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:27Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:22Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1002,
           "delta": 0,
           "best_ever": 964,
           "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-15|2027-08-31",
@@ -158667,15 +158675,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:54Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:54Z",
+          "stale": false,
+          "error": null,
           "prev_price": 983,
           "delta": 0,
           "best_ever": 969,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-15|2027-09-01",
@@ -159068,7 +159075,7 @@
           "best_ever": 976,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-16|2027-08-30",
@@ -159139,7 +159146,7 @@
           "best_ever": 954,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-16|2027-08-31",
@@ -159210,7 +159217,7 @@
           "best_ever": 954,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-16|2027-09-01",
@@ -159273,15 +159280,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:52:27Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:54Z",
+          "stale": false,
+          "error": null,
           "prev_price": 962,
           "delta": 0,
           "best_ever": 962,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-16|2027-09-02",
@@ -159666,7 +159672,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:12:32Z",
+          "fetched_at": "2026-12-17T10:25:31Z",
           "stale": false,
           "error": null,
           "prev_price": 960,
@@ -159737,13 +159743,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 960,
           "delta": 0,
           "best_ever": 946,
           "best_ever_date": "2026-12-07",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-17|2027-09-01",
@@ -159807,7 +159814,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:13:40Z",
+          "fetched_at": "2026-12-17T10:26:22Z",
           "stale": false,
           "error": null,
           "prev_price": 968,
@@ -159879,13 +159886,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 987,
           "delta": 0,
           "best_ever": 973,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-17|2027-09-03",
@@ -160279,7 +160287,7 @@
           "best_ever": 954,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-18|2027-09-01",
@@ -160350,7 +160358,7 @@
           "best_ever": 948,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-18|2027-09-02",
@@ -160414,7 +160422,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:13:40Z",
+          "fetched_at": "2026-12-17T10:26:22Z",
           "stale": false,
           "error": null,
           "prev_price": 981,
@@ -160477,22 +160485,21 @@
           "dest": "TBS",
           "depart": "2027-08-18",
           "return": "2027-09-04",
-          "price": 1022,
+          "price": 1014,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:54Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:54Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1022,
-          "delta": 0,
+          "delta": -8,
           "best_ever": 1008,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-18|2027-09-04",
@@ -160886,7 +160893,7 @@
           "best_ever": 1002,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-19|2027-09-02",
@@ -160950,13 +160957,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1002,
           "delta": 0,
           "best_ever": 1002,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-19|2027-09-03",
@@ -161020,13 +161028,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1062,
           "delta": 0,
           "best_ever": 1062,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-19|2027-09-04",
@@ -161097,7 +161106,7 @@
           "best_ever": 1042,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-19|2027-09-05",
@@ -161484,13 +161493,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:07:29Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1040,
           "delta": 0,
           "best_ever": 1026,
           "best_ever_date": "2026-12-06",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-20|2027-09-03",
@@ -161561,7 +161571,7 @@
           "best_ever": 1067,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-20|2027-09-04",
@@ -161633,7 +161643,7 @@
           "best_ever": 1082,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-20|2027-09-05",
@@ -161703,7 +161713,7 @@
           "best_ever": 1035,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-20|2027-09-06",
@@ -162097,7 +162107,7 @@
           "best_ever": 1064,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-21|2027-09-04",
@@ -162168,7 +162178,7 @@
           "best_ever": 1082,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-21|2027-09-05",
@@ -162232,13 +162242,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1047,
           "delta": 0,
           "best_ever": 1032,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-21|2027-09-06",
@@ -162302,7 +162313,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:24Z",
+          "fetched_at": "2026-12-17T10:26:54Z",
           "stale": false,
           "error": null,
           "prev_price": 1010,
@@ -162696,13 +162707,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:12:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1062,
           "delta": 0,
           "best_ever": 1042,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-22|2027-09-05",
@@ -162773,7 +162785,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-22|2027-09-06",
@@ -162837,13 +162849,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 969,
           "delta": 0,
           "best_ever": 966,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-22|2027-09-07",
@@ -162907,13 +162920,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 934,
           "delta": 0,
           "best_ever": 919,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-22|2027-09-08",
@@ -163306,7 +163320,7 @@
           "best_ever": 976,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-23|2027-09-06",
@@ -163369,7 +163383,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:13:01Z",
+          "fetched_at": "2026-12-17T10:25:57Z",
           "stale": false,
           "error": null,
           "prev_price": 960,
@@ -163440,7 +163454,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:13:40Z",
+          "fetched_at": "2026-12-17T10:26:22Z",
           "stale": false,
           "error": null,
           "prev_price": 925,
@@ -163510,13 +163524,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 934,
           "delta": 0,
           "best_ever": 920,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-23|2027-09-09",
@@ -163910,7 +163925,7 @@
           "best_ever": 966,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-24|2027-09-07",
@@ -163981,7 +163996,7 @@
           "best_ever": 916,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-24|2027-09-08",
@@ -164046,13 +164061,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 940,
           "delta": 0,
           "best_ever": 925,
           "best_ever_date": "2026-12-06",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-24|2027-09-09",
@@ -164114,7 +164130,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:24Z",
+          "fetched_at": "2026-12-17T10:26:54Z",
           "stale": false,
           "error": null,
           "prev_price": 931,
@@ -164514,7 +164530,7 @@
           "best_ever": 911,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-25|2027-09-08",
@@ -164578,13 +164594,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 934,
           "delta": 0,
           "best_ever": 919,
           "best_ever_date": "2026-12-08",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-25|2027-09-09",
@@ -164648,13 +164665,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 925,
           "delta": 0,
           "best_ever": 910,
           "best_ever_date": "2026-12-08",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-25|2027-09-10",
@@ -164719,13 +164737,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1019,
           "delta": 0,
           "best_ever": 984,
           "best_ever_date": "2026-12-08",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-25|2027-09-11",
@@ -165119,7 +165138,7 @@
           "best_ever": 975,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-26|2027-09-09",
@@ -165190,7 +165209,7 @@
           "best_ever": 966,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-26|2027-09-10",
@@ -165254,13 +165273,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1042,
           "delta": 0,
           "best_ever": 1035,
           "best_ever_date": "2026-12-08",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-26|2027-09-11",
@@ -165330,7 +165350,7 @@
           "best_ever": 1029,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-26|2027-09-12",
@@ -165723,7 +165743,7 @@
           "best_ever": 969,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-27|2027-09-10",
@@ -165787,13 +165807,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1073,
           "delta": 0,
           "best_ever": 1035,
           "best_ever_date": "2026-11-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-27|2027-09-11",
@@ -165864,7 +165885,7 @@
           "best_ever": 1029,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-27|2027-09-12",
@@ -165927,15 +165948,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:54Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:54Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1050,
           "delta": 0,
           "best_ever": 1035,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-27|2027-09-13",
@@ -166322,13 +166342,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:12:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1082,
           "delta": 0,
           "best_ever": 1082,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-28|2027-09-11",
@@ -166392,13 +166413,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1082,
           "delta": 0,
           "best_ever": 1082,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-28|2027-09-12",
@@ -166462,7 +166484,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:13:40Z",
+          "fetched_at": "2026-12-17T10:26:22Z",
           "stale": false,
           "error": null,
           "prev_price": 1062,
@@ -166510,13 +166532,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1022,
           "delta": 0,
           "best_ever": 1022,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-28|2027-09-14",
@@ -166910,7 +166933,7 @@
           "best_ever": 1034,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-29|2027-09-12",
@@ -166973,15 +166996,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:47:50Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:25:57Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1022,
           "delta": 0,
           "best_ever": 1022,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-29|2027-09-13",
@@ -167022,13 +167044,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-29|2027-09-14",
@@ -167100,7 +167123,7 @@
           "best_ever": 974,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-29|2027-09-15",
@@ -167485,15 +167508,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:47:09Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:25:31Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1022,
           "delta": 0,
           "best_ever": 1022,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-08-30|2027-09-13",
@@ -167541,7 +167563,7 @@
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-30|2027-09-14",
@@ -167604,7 +167626,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:13:40Z",
+          "fetched_at": "2026-12-17T10:26:22Z",
           "stale": false,
           "error": null,
           "prev_price": 982,
@@ -167682,7 +167704,7 @@
           "best_ever": 971,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-30|2027-09-16",
@@ -168052,7 +168074,7 @@
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-31|2027-09-14",
@@ -168123,7 +168145,7 @@
           "best_ever": 971,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-31|2027-09-15",
@@ -168194,7 +168216,7 @@
           "best_ever": 977,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-31|2027-09-16",
@@ -168257,13 +168279,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:24Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 974,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-08-31|2027-09-17",
@@ -168335,7 +168358,7 @@
           "best_ever": 919,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-01|2027-09-15",
@@ -168398,7 +168421,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:13:19Z",
+          "fetched_at": "2026-12-17T10:26:09Z",
           "stale": false,
           "error": null,
           "prev_price": 955,
@@ -168470,13 +168493,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 949,
           "delta": 0,
           "best_ever": 919,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-01|2027-09-17",
@@ -168538,7 +168562,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:09:06Z",
+          "fetched_at": "2026-12-17T10:27:07Z",
           "stale": false,
           "error": null,
           "prev_price": 1015,
@@ -168610,13 +168634,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:12:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 975,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-02|2027-09-16",
@@ -168680,13 +168705,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:19Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 969,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-02|2027-09-17",
@@ -168750,15 +168776,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:41Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1042,
           "delta": 0,
           "best_ever": 1035,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-02|2027-09-18",
@@ -168829,7 +168854,7 @@
           "best_ever": 1029,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-02|2027-09-19",
@@ -168893,13 +168918,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:12:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 984,
           "delta": 0,
           "best_ever": 969,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-03|2027-09-17",
@@ -168970,7 +168996,7 @@
           "best_ever": 1035,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-03|2027-09-18",
@@ -169033,7 +169059,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:01Z",
+          "fetched_at": "2026-12-17T10:26:37Z",
           "stale": false,
           "error": null,
           "prev_price": 1044,
@@ -169103,7 +169129,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:44Z",
+          "fetched_at": "2026-12-17T10:27:07Z",
           "stale": false,
           "error": null,
           "prev_price": 1050,
@@ -169173,15 +169199,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:47:28Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:20:29Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1050,
           "delta": 0,
           "best_ever": 1035,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-04|2027-09-18",
@@ -169246,13 +169271,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:19Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1044,
           "delta": 0,
           "best_ever": 1029,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-04|2027-09-19",
@@ -169317,13 +169343,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1050,
           "delta": 0,
           "best_ever": 1035,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-04|2027-09-20",
@@ -169386,15 +169413,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:49:12Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:27:07Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1018,
           "delta": 0,
           "best_ever": 1004,
           "best_ever_date": "2026-12-07",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-04|2027-09-21",
@@ -169458,7 +169484,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:12:40Z",
+          "fetched_at": "2026-12-17T10:20:29Z",
           "stale": false,
           "error": null,
           "prev_price": 1009,
@@ -169536,7 +169562,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-05|2027-09-20",
@@ -169600,15 +169626,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:41Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 982,
           "delta": 0,
           "best_ever": 954,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-05|2027-09-21",
@@ -169679,7 +169704,7 @@
           "best_ever": 919,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-05|2027-09-22",
@@ -169743,15 +169768,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:52:39Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:20:29Z",
+          "stale": false,
+          "error": null,
           "prev_price": 991,
           "delta": 0,
           "best_ever": 976,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-06|2027-09-20",
@@ -169822,7 +169846,7 @@
           "best_ever": 945,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-06|2027-09-21",
@@ -169886,13 +169910,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 925,
           "delta": 0,
           "best_ever": 911,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-06|2027-09-22",
@@ -169963,7 +169988,7 @@
           "best_ever": 916,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-06|2027-09-23",
@@ -170019,22 +170044,21 @@
           "dest": "TBS",
           "depart": "2027-09-07",
           "return": "2027-09-21",
-          "price": 965,
+          "price": 980,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:47:28Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:20:29Z",
+          "stale": false,
+          "error": null,
           "prev_price": 965,
-          "delta": 0,
+          "delta": 15,
           "best_ever": 955,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-07|2027-09-21",
@@ -170098,13 +170122,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:19Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 931,
           "delta": 0,
           "best_ever": 916,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-07|2027-09-22",
@@ -170168,7 +170193,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:01Z",
+          "fetched_at": "2026-12-17T10:26:37Z",
           "stale": false,
           "error": null,
           "prev_price": 937,
@@ -170222,7 +170247,7 @@
           "best_ever": 916,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-07|2027-09-24",
@@ -170286,15 +170311,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:47:28Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:25:39Z",
+          "stale": false,
+          "error": null,
           "prev_price": 925,
           "delta": 0,
           "best_ever": 911,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-08|2027-09-22",
@@ -170365,7 +170389,7 @@
           "best_ever": 916,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-08|2027-09-23",
@@ -170405,15 +170429,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:41Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 925,
           "delta": 0,
           "best_ever": 911,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-08|2027-09-24",
@@ -170476,7 +170499,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:44Z",
+          "fetched_at": "2026-12-17T10:27:07Z",
           "stale": false,
           "error": null,
           "prev_price": 991,
@@ -170554,7 +170577,7 @@
           "best_ever": 972,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-09|2027-09-23",
@@ -170595,13 +170618,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:19Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 981,
           "delta": 0,
           "best_ever": 966,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-09|2027-09-24",
@@ -170672,7 +170696,7 @@
           "best_ever": 1032,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-09|2027-09-25",
@@ -170744,7 +170768,7 @@
           "best_ever": 1026,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-09|2027-09-26",
@@ -170792,7 +170816,7 @@
           "best_ever": 961,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-10|2027-09-24",
@@ -170864,7 +170888,7 @@
           "best_ever": 1026,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-10|2027-09-25",
@@ -170935,7 +170959,7 @@
           "best_ever": 1021,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-10|2027-09-26",
@@ -171007,7 +171031,7 @@
           "best_ever": 1035,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-10|2027-09-27",
@@ -171071,13 +171095,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:12:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1047,
           "delta": 0,
           "best_ever": 1032,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-11|2027-09-25",
@@ -171148,7 +171173,7 @@
           "best_ever": 1026,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-11|2027-09-26",
@@ -171211,7 +171236,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:01Z",
+          "fetched_at": "2026-12-17T10:26:37Z",
           "stale": false,
           "error": null,
           "prev_price": 1047,
@@ -171266,7 +171291,7 @@
           "best_ever": 1010,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-11|2027-09-28",
@@ -171337,7 +171362,7 @@
           "best_ever": 979,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-12|2027-09-26",
@@ -171408,7 +171433,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-12|2027-09-27",
@@ -171456,7 +171481,7 @@
           "best_ever": 955,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-12|2027-09-28",
@@ -171527,7 +171552,7 @@
           "best_ever": 919,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-12|2027-09-29",
@@ -171591,13 +171616,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:12:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 991,
           "delta": 0,
           "best_ever": 971,
           "best_ever_date": "2026-11-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-13|2027-09-27",
@@ -171645,7 +171671,7 @@
           "best_ever": 946,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-13|2027-09-28",
@@ -171710,13 +171736,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 925,
           "delta": 0,
           "best_ever": 910,
           "best_ever_date": "2026-12-08",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-13|2027-09-29",
@@ -171780,7 +171807,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:44Z",
+          "fetched_at": "2026-12-17T10:27:07Z",
           "stale": false,
           "error": null,
           "prev_price": 931,
@@ -171827,15 +171854,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:47:28Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:20:29Z",
+          "stale": false,
+          "error": null,
           "prev_price": 965,
           "delta": 0,
           "best_ever": 952,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-14|2027-09-28",
@@ -171875,15 +171901,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:04Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 931,
           "delta": 0,
           "best_ever": 916,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-14|2027-09-29",
@@ -171931,7 +171956,7 @@
           "best_ever": 922,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-14|2027-09-30",
@@ -171970,15 +171995,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:49:12Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:27:07Z",
+          "stale": false,
+          "error": null,
           "prev_price": 931,
           "delta": 0,
           "best_ever": 916,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-14|2027-10-01",
@@ -172049,7 +172073,7 @@
           "best_ever": 965,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-15|2027-09-29",
@@ -172120,7 +172144,7 @@
           "best_ever": 971,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-15|2027-09-30",
@@ -172161,13 +172185,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 965,
           "best_ever_date": "2026-12-08",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-15|2027-10-01",
@@ -172239,7 +172264,7 @@
           "best_ever": 1042,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-15|2027-10-02",
@@ -172311,7 +172336,7 @@
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-16|2027-09-30",
@@ -172351,15 +172376,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:04Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 982,
           "delta": 0,
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-16|2027-10-01",
@@ -172423,7 +172447,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:01Z",
+          "fetched_at": "2026-12-17T10:26:37Z",
           "stale": false,
           "error": null,
           "prev_price": 1042,
@@ -172502,7 +172526,7 @@
           "best_ever": 1042,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-16|2027-10-03",
@@ -172550,7 +172574,7 @@
           "best_ever": 1022,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-17|2027-10-01",
@@ -172621,7 +172645,7 @@
           "best_ever": 1082,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-17|2027-10-02",
@@ -172693,7 +172717,7 @@
           "best_ever": 1082,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-17|2027-10-03",
@@ -172757,13 +172781,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:44Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1062,
           "delta": 0,
           "best_ever": 1061,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-17|2027-10-04",
@@ -172834,7 +172859,7 @@
           "best_ever": 1082,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-18|2027-10-02",
@@ -172898,13 +172923,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:19Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1082,
           "delta": 0,
           "best_ever": 1082,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-18|2027-10-03",
@@ -172968,7 +172994,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:01Z",
+          "fetched_at": "2026-12-17T10:26:37Z",
           "stale": false,
           "error": null,
           "prev_price": 1062,
@@ -173016,13 +173042,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:44Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1022,
           "delta": 0,
           "best_ever": 1022,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-18|2027-10-05",
@@ -173086,13 +173113,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:12:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1042,
           "delta": 0,
           "best_ever": 1034,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-19|2027-10-03",
@@ -173163,7 +173191,7 @@
           "best_ever": 1009,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-19|2027-10-04",
@@ -173203,7 +173231,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:01Z",
+          "fetched_at": "2026-12-17T10:26:37Z",
           "stale": false,
           "error": null,
           "prev_price": 982,
@@ -173274,13 +173302,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:44Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 974,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-19|2027-10-06",
@@ -173351,7 +173380,7 @@
           "best_ever": 1001,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-20|2027-10-04",
@@ -173399,7 +173428,7 @@
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-20|2027-10-05",
@@ -173463,15 +173492,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:41Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 982,
           "delta": 0,
           "best_ever": 965,
           "best_ever_date": "2026-12-08",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-20|2027-10-06",
@@ -173512,13 +173540,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:44Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 971,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-20|2027-10-07",
@@ -173566,7 +173595,7 @@
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-21|2027-10-05",
@@ -173630,7 +173659,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:08:10Z",
+          "fetched_at": "2026-12-17T10:26:09Z",
           "stale": false,
           "error": null,
           "prev_price": 982,
@@ -173685,7 +173714,7 @@
           "best_ever": 977,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-21|2027-10-07",
@@ -173733,7 +173762,7 @@
           "best_ever": 975,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-21|2027-10-08",
@@ -173773,7 +173802,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:12:53Z",
+          "fetched_at": "2026-12-17T10:25:49Z",
           "stale": false,
           "error": null,
           "prev_price": 982,
@@ -173820,7 +173849,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:13:32Z",
+          "fetched_at": "2026-12-17T10:26:09Z",
           "stale": false,
           "error": null,
           "prev_price": 982,
@@ -173867,7 +173896,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:01Z",
+          "fetched_at": "2026-12-17T10:26:37Z",
           "stale": false,
           "error": null,
           "prev_price": 982,
@@ -173915,13 +173944,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:44Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1042,
           "delta": 0,
           "best_ever": 1031,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-22|2027-10-09",
@@ -173969,7 +173999,7 @@
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-23|2027-10-07",
@@ -174009,15 +174039,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:04Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 982,
           "delta": 0,
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-23|2027-10-08",
@@ -174081,15 +174110,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:41Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1042,
           "delta": 0,
           "best_ever": 1042,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-23|2027-10-09",
@@ -174152,7 +174180,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:44Z",
+          "fetched_at": "2026-12-17T10:27:07Z",
           "stale": false,
           "error": null,
           "prev_price": 1042,
@@ -174207,7 +174235,7 @@
           "best_ever": 1022,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-24|2027-10-08",
@@ -174270,15 +174298,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:04Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1082,
           "delta": 0,
           "best_ever": 1082,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-24|2027-10-09",
@@ -174349,7 +174376,7 @@
           "best_ever": 1082,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-24|2027-10-10",
@@ -174414,13 +174441,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:44Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1062,
           "delta": 0,
           "best_ever": 1060,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-24|2027-10-11",
@@ -174485,13 +174513,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:12:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1082,
           "delta": 0,
           "best_ever": 1082,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-25|2027-10-09",
@@ -174562,7 +174591,7 @@
           "best_ever": 1082,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-25|2027-10-10",
@@ -174634,7 +174663,7 @@
           "best_ever": 1062,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-25|2027-10-11",
@@ -174674,15 +174703,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:49:12Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:27:07Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1022,
           "delta": 0,
           "best_ever": 1022,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-25|2027-10-12",
@@ -174753,7 +174781,7 @@
           "best_ever": 1034,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-26|2027-10-10",
@@ -174825,7 +174853,7 @@
           "best_ever": 1009,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-26|2027-10-11",
@@ -174865,7 +174893,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:08:42Z",
+          "fetched_at": "2026-12-17T10:26:37Z",
           "stale": false,
           "error": null,
           "prev_price": 982,
@@ -174919,7 +174947,7 @@
           "best_ever": 974,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-26|2027-10-13",
@@ -174983,13 +175011,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:12:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1022,
           "delta": 0,
           "best_ever": 1000,
           "best_ever_date": "2026-12-07",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-27|2027-10-11",
@@ -175030,13 +175059,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:13:32Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-27|2027-10-12",
@@ -175077,13 +175107,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:17Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 966,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-27|2027-10-13",
@@ -175131,7 +175162,7 @@
           "best_ever": 971,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-27|2027-10-14",
@@ -175172,13 +175203,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:12:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-28|2027-10-12",
@@ -175226,7 +175258,7 @@
           "best_ever": 974,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-28|2027-10-13",
@@ -175274,7 +175306,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-28|2027-10-14",
@@ -175322,7 +175354,7 @@
           "best_ever": 974,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-28|2027-10-15",
@@ -175370,7 +175402,7 @@
           "best_ever": 966,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-29|2027-10-13",
@@ -175410,15 +175442,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:04Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 982,
           "delta": 0,
           "best_ever": 971,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-29|2027-10-14",
@@ -175458,15 +175489,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:48:41Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:26:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 982,
           "delta": 0,
           "best_ever": 966,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "hit_target": false
         },
         {
           "key": "tbs|JFK|TBS|2027-09-29|2027-10-15",
@@ -175507,13 +175537,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:14:44Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1042,
           "delta": 0,
           "best_ever": 1031,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-29|2027-10-16",
@@ -175561,7 +175592,7 @@
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-30|2027-10-14",
@@ -175609,7 +175640,7 @@
           "best_ever": 982,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-30|2027-10-15",
@@ -175657,7 +175688,7 @@
           "best_ever": 1042,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T15:07:29Z"
+          "last_attempt_at": "2026-12-17T10:20:06Z"
         },
         {
           "key": "tbs|JFK|TBS|2027-09-30|2027-10-16",
@@ -175697,7 +175728,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:14:44Z",
+          "fetched_at": "2026-12-17T10:27:07Z",
           "stale": false,
           "error": null,
           "prev_price": 1042,
