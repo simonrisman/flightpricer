@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:08:24Z",
+  "generated_at": "2026-12-17T10:19:07Z",
   "currency": "USD",
   "routes": [
     {
@@ -114442,7 +114442,7 @@
         14,
         15
       ],
-      "last_success": "2026-12-17T01:39:13Z",
+      "last_success": "2026-12-17T10:18:31Z",
       "target_hits": 0,
       "searches": [
         {
@@ -114491,7 +114491,7 @@
           "best_ever": 561,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-17|2027-05-24",
@@ -114563,7 +114563,7 @@
           "best_ever": 561,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-17|2027-05-25",
@@ -114628,13 +114628,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:03:38Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 614,
           "delta": 0,
           "best_ever": 561,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-17|2027-05-26",
@@ -114697,7 +114698,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:10Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 614,
@@ -114766,7 +114767,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:35Z",
+          "fetched_at": "2026-12-17T10:16:36Z",
           "stale": false,
           "error": null,
           "prev_price": 614,
@@ -114844,7 +114845,7 @@
           "best_ever": 561,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-17|2027-05-29",
@@ -114908,13 +114909,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:05:17Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 664,
           "delta": 0,
           "best_ever": 635,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-17|2027-05-30",
@@ -114985,7 +114987,7 @@
           "best_ever": 563,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-17|2027-05-31",
@@ -115056,7 +115058,7 @@
           "best_ever": 585,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-17|2027-06-01",
@@ -115127,7 +115129,7 @@
           "best_ever": 561,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-18|2027-05-25",
@@ -115184,22 +115186,21 @@
           "dest": "BCN",
           "depart": "2027-05-18",
           "return": "2027-05-26",
-          "price": 902,
-          "airline": "Air Canada",
-          "stops": 1,
-          "duration": "16h 30m",
-          "depart_time": "15:30",
-          "arrive_time": "08:00",
-          "google_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMThqBRIDRVdScgUSA0JDThoaEgoyMDI3LTA1LTI2agUSA0JDTnIFEgNFV1JCAQFIAZgBAQ==&hl=en&curr=USD",
-          "fetched_at": "2026-12-15T23:45:31Z",
-          "stale": true,
-          "error": "empty result",
+          "price": 584,
+          "airline": null,
+          "stops": null,
+          "duration": null,
+          "depart_time": null,
+          "arrive_time": null,
+          "google_url": "",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 902,
-          "delta": 0,
+          "delta": -318,
           "best_ever": 561,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-18|2027-05-26",
@@ -115262,15 +115263,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:07Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 584,
           "delta": 0,
           "best_ever": 561,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-18|2027-05-27",
@@ -115333,7 +115333,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:10Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 584,
@@ -115402,15 +115402,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 634,
           "delta": 0,
           "best_ever": 561,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-18|2027-05-29",
@@ -115474,13 +115473,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:57Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 634,
           "delta": 0,
           "best_ever": 605,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-18|2027-05-30",
@@ -115544,7 +115544,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:05:17Z",
+          "fetched_at": "2026-12-17T10:17:28Z",
           "stale": false,
           "error": null,
           "prev_price": 653,
@@ -115623,7 +115623,7 @@
           "best_ever": 584,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-18|2027-06-01",
@@ -115687,13 +115687,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:05:48Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 584,
           "delta": 0,
           "best_ever": 584,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-18|2027-06-02",
@@ -115765,7 +115766,7 @@
           "best_ever": 561,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-19|2027-05-26",
@@ -115837,7 +115838,7 @@
           "best_ever": 561,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-19|2027-05-27",
@@ -115894,18 +115895,18 @@
           "dest": "BCN",
           "depart": "2027-05-19",
           "return": "2027-05-28",
-          "price": 687,
+          "price": 644,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 687,
-          "delta": 0,
+          "delta": -43,
           "best_ever": 561,
           "best_ever_date": "2026-12-01",
           "hit_target": false
@@ -115964,22 +115965,21 @@
           "dest": "BCN",
           "depart": "2027-05-19",
           "return": "2027-05-29",
-          "price": 691,
+          "price": 689,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 691,
-          "delta": 0,
+          "delta": -2,
           "best_ever": 561,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-19|2027-05-29",
@@ -116043,13 +116043,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:35Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 721,
           "delta": 0,
           "best_ever": 656,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-19|2027-05-30",
@@ -116105,22 +116106,21 @@
           "dest": "BCN",
           "depart": "2027-05-19",
           "return": "2027-05-31",
-          "price": 691,
+          "price": 689,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 691,
-          "delta": 0,
+          "delta": -2,
           "best_ever": 599,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-19|2027-05-31",
@@ -116184,13 +116184,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:05:17Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 687,
           "delta": 0,
           "best_ever": 644,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-19|2027-06-01",
@@ -116254,13 +116255,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:05:34Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 687,
           "delta": 0,
           "best_ever": 644,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-19|2027-06-02",
@@ -116332,7 +116334,7 @@
           "best_ever": 644,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-19|2027-06-03",
@@ -116403,7 +116405,7 @@
           "best_ever": 597,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-20|2027-05-27",
@@ -116475,7 +116477,7 @@
           "best_ever": 597,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-20|2027-05-28",
@@ -116539,7 +116541,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 688,
@@ -116608,7 +116610,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:10Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 699,
@@ -116679,15 +116681,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 656,
           "delta": 0,
           "best_ever": 656,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-20|2027-05-31",
@@ -116750,15 +116751,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 649,
           "delta": 0,
           "best_ever": 621,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-20|2027-06-01",
@@ -116821,15 +116821,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:29Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:28Z",
+          "stale": false,
+          "error": null,
           "prev_price": 649,
           "delta": 0,
           "best_ever": 621,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-20|2027-06-02",
@@ -116900,7 +116899,7 @@
           "best_ever": 621,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-20|2027-06-03",
@@ -116972,7 +116971,7 @@
           "best_ever": 621,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-20|2027-06-04",
@@ -117043,7 +117042,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-21|2027-05-28",
@@ -117115,7 +117114,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-21|2027-05-29",
@@ -117179,7 +117178,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 757,
@@ -117242,22 +117241,21 @@
           "dest": "BCN",
           "depart": "2027-05-21",
           "return": "2027-05-31",
-          "price": 714,
+          "price": 713,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 714,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 670,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-21|2027-05-31",
@@ -117320,7 +117318,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:35Z",
+          "fetched_at": "2026-12-17T10:16:36Z",
           "stale": false,
           "error": null,
           "prev_price": 707,
@@ -117391,15 +117389,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 707,
           "delta": 0,
           "best_ever": 707,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-21|2027-06-02",
@@ -117469,7 +117466,7 @@
           "best_ever": 707,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-21|2027-06-03",
@@ -117541,7 +117538,7 @@
           "best_ever": 707,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-21|2027-06-04",
@@ -117613,7 +117610,7 @@
           "best_ever": 727,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-21|2027-06-05",
@@ -117685,7 +117682,7 @@
           "best_ever": 635,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-22|2027-05-29",
@@ -117750,13 +117747,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:03:18Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 759,
           "delta": 0,
           "best_ever": 700,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-22|2027-05-30",
@@ -117813,18 +117811,18 @@
           "dest": "BCN",
           "depart": "2027-05-22",
           "return": "2027-05-31",
-          "price": 738,
+          "price": 763,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 738,
-          "delta": 0,
+          "delta": 25,
           "best_ever": 637,
           "best_ever_date": "2026-11-24",
           "hit_target": false
@@ -117890,7 +117888,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:10Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 724,
@@ -117960,15 +117958,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 724,
           "delta": 0,
           "best_ever": 680,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-22|2027-06-02",
@@ -118039,7 +118036,7 @@
           "best_ever": 680,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-22|2027-06-03",
@@ -118102,15 +118099,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:29Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:28Z",
+          "stale": false,
+          "error": null,
           "prev_price": 709,
           "delta": 0,
           "best_ever": 696,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-22|2027-06-04",
@@ -118181,7 +118177,7 @@
           "best_ever": 716,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-22|2027-06-05",
@@ -118253,7 +118249,7 @@
           "best_ever": 736,
           "best_ever_date": "2026-12-13",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-22|2027-06-06",
@@ -118310,22 +118306,21 @@
           "dest": "BCN",
           "depart": "2027-05-23",
           "return": "2027-05-30",
-          "price": 716,
+          "price": 739,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:23Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:14:47Z",
+          "stale": false,
+          "error": null,
           "prev_price": 716,
-          "delta": 0,
+          "delta": 23,
           "best_ever": 710,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-23|2027-05-30",
@@ -118382,22 +118377,21 @@
           "dest": "BCN",
           "depart": "2027-05-23",
           "return": "2027-05-31",
-          "price": 696,
+          "price": 695,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 696,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 653,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-23|2027-05-31",
@@ -118461,7 +118455,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 689,
@@ -118530,7 +118524,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:10Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 689,
@@ -118600,15 +118594,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 689,
           "delta": 0,
           "best_ever": 689,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-23|2027-06-03",
@@ -118680,7 +118673,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-23|2027-06-04",
@@ -118751,7 +118744,7 @@
           "best_ever": 709,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-23|2027-06-05",
@@ -118823,7 +118816,7 @@
           "best_ever": 716,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-23|2027-06-06",
@@ -118895,7 +118888,7 @@
           "best_ever": 696,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-23|2027-06-07",
@@ -118966,7 +118959,7 @@
           "best_ever": 653,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-24|2027-05-31",
@@ -119030,7 +119023,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:18Z",
+          "fetched_at": "2026-12-17T10:15:17Z",
           "stale": false,
           "error": null,
           "prev_price": 689,
@@ -119100,15 +119093,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:07Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 689,
           "delta": 0,
           "best_ever": 675,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-24|2027-06-02",
@@ -119170,7 +119162,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:10Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 689,
@@ -119240,15 +119232,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 689,
           "delta": 0,
           "best_ever": 675,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-24|2027-06-04",
@@ -119318,7 +119309,7 @@
           "best_ever": 709,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-24|2027-06-05",
@@ -119390,7 +119381,7 @@
           "best_ever": 716,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-24|2027-06-06",
@@ -119462,7 +119453,7 @@
           "best_ever": 696,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-24|2027-06-07",
@@ -119534,7 +119525,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-24|2027-06-08",
@@ -119598,15 +119589,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:23Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:14:47Z",
+          "stale": false,
+          "error": null,
           "prev_price": 732,
           "delta": 0,
           "best_ever": 659,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-25|2027-06-01",
@@ -119669,15 +119659,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 732,
           "delta": 0,
           "best_ever": 659,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-25|2027-06-02",
@@ -119740,7 +119729,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 732,
@@ -119810,7 +119799,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:10Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 732,
@@ -119873,22 +119862,21 @@
           "dest": "BCN",
           "depart": "2027-05-25",
           "return": "2027-06-05",
-          "price": 777,
+          "price": 775,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 777,
-          "delta": 0,
+          "delta": -2,
           "best_ever": 709,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-25|2027-06-05",
@@ -119959,7 +119947,7 @@
           "best_ever": 716,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-25|2027-06-06",
@@ -120023,13 +120011,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:05:17Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 752,
           "delta": 0,
           "best_ever": 710,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-25|2027-06-07",
@@ -120100,7 +120089,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-25|2027-06-08",
@@ -120172,7 +120161,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-25|2027-06-09",
@@ -120228,22 +120217,21 @@
           "dest": "BCN",
           "depart": "2027-05-26",
           "return": "2027-06-02",
-          "price": 723,
+          "price": 732,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:23Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:14:47Z",
+          "stale": false,
+          "error": null,
           "prev_price": 723,
-          "delta": 0,
+          "delta": 9,
           "best_ever": 690,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-26|2027-06-02",
@@ -120306,7 +120294,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:18Z",
+          "fetched_at": "2026-12-17T10:15:17Z",
           "stale": false,
           "error": null,
           "prev_price": 732,
@@ -120377,7 +120365,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 732,
@@ -120439,18 +120427,18 @@
           "dest": "BCN",
           "depart": "2027-05-26",
           "return": "2027-06-05",
-          "price": 776,
+          "price": 795,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:10Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 776,
-          "delta": 0,
+          "delta": 19,
           "best_ever": 748,
           "best_ever_date": "2026-12-01",
           "hit_target": false
@@ -120516,15 +120504,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 782,
           "delta": 0,
           "best_ever": 754,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-26|2027-06-06",
@@ -120579,22 +120566,21 @@
           "dest": "BCN",
           "depart": "2027-05-26",
           "return": "2027-06-07",
-          "price": 746,
+          "price": 752,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 746,
-          "delta": 0,
+          "delta": 6,
           "best_ever": 739,
           "best_ever_date": "2026-12-06",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-26|2027-06-07",
@@ -120657,15 +120643,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:29Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:28Z",
+          "stale": false,
+          "error": null,
           "prev_price": 732,
           "delta": 0,
           "best_ever": 732,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-26|2027-06-08",
@@ -120736,7 +120721,7 @@
           "best_ever": 732,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-26|2027-06-09",
@@ -120800,15 +120785,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:41:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:18:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 762,
           "delta": 0,
           "best_ever": 739,
           "best_ever_date": "2026-12-14",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-26|2027-06-10",
@@ -120880,7 +120864,7 @@
           "best_ever": 694,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-27|2027-06-03",
@@ -120945,13 +120929,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:03:18Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 694,
           "delta": 0,
           "best_ever": 694,
           "best_ever_date": "2026-12-15",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-27|2027-06-04",
@@ -121014,7 +120999,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 742,
@@ -121083,7 +121068,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:10Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 744,
@@ -121153,13 +121138,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T14:58:25Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 714,
           "delta": 0,
           "best_ever": 702,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-27|2027-06-07",
@@ -121230,7 +121216,7 @@
           "best_ever": 694,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-27|2027-06-08",
@@ -121302,7 +121288,7 @@
           "best_ever": 694,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-27|2027-06-09",
@@ -121374,7 +121360,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-27|2027-06-10",
@@ -121446,7 +121432,7 @@
           "best_ever": 722,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-27|2027-06-11",
@@ -121518,7 +121504,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-28|2027-06-04",
@@ -121582,7 +121568,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:18Z",
+          "fetched_at": "2026-12-17T10:15:17Z",
           "stale": false,
           "error": null,
           "prev_price": 778,
@@ -121652,7 +121638,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 774,
@@ -121721,7 +121707,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:10Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 744,
@@ -121791,7 +121777,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:42Z",
+          "fetched_at": "2026-12-17T10:16:36Z",
           "stale": false,
           "error": null,
           "prev_price": 724,
@@ -121861,15 +121847,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 724,
           "delta": 0,
           "best_ever": 724,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-28|2027-06-09",
@@ -121932,15 +121917,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:29Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:28Z",
+          "stale": false,
+          "error": null,
           "prev_price": 731,
           "delta": 0,
           "best_ever": 731,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-28|2027-06-10",
@@ -122004,13 +121988,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:05:34Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 754,
           "delta": 0,
           "best_ever": 754,
           "best_ever_date": "2026-12-15",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-28|2027-06-11",
@@ -122082,7 +122067,7 @@
           "best_ever": 780,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-28|2027-06-12",
@@ -122139,22 +122124,21 @@
           "dest": "BCN",
           "depart": "2027-05-29",
           "return": "2027-06-05",
-          "price": 816,
+          "price": 815,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:23Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:14:47Z",
+          "stale": false,
+          "error": null,
           "prev_price": 816,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 729,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-29|2027-06-05",
@@ -122226,7 +122210,7 @@
           "best_ever": 736,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-29|2027-06-06",
@@ -122283,22 +122267,21 @@
           "dest": "BCN",
           "depart": "2027-05-29",
           "return": "2027-06-07",
-          "price": 766,
+          "price": 772,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:07Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 766,
-          "delta": 0,
+          "delta": 6,
           "best_ever": 716,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-29|2027-06-07",
@@ -122361,13 +122344,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 752,
           "delta": 0,
           "best_ever": 709,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-29|2027-06-08",
@@ -122430,7 +122414,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:42Z",
+          "fetched_at": "2026-12-17T10:16:36Z",
           "stale": false,
           "error": null,
           "prev_price": 752,
@@ -122508,7 +122492,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-29|2027-06-10",
@@ -122579,7 +122563,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-29|2027-06-11",
@@ -122649,7 +122633,7 @@
           "best_ever": 760,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-29|2027-06-12",
@@ -122720,7 +122704,7 @@
           "best_ever": 773,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-29|2027-06-13",
@@ -122791,7 +122775,7 @@
           "best_ever": 716,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-30|2027-06-06",
@@ -122856,13 +122840,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:03:18Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 689,
           "delta": 0,
           "best_ever": 689,
           "best_ever_date": "2026-12-16",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-30|2027-06-07",
@@ -122926,15 +122911,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:07Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 689,
           "delta": 0,
           "best_ever": 689,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-30|2027-06-08",
@@ -122998,7 +122982,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:10Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 689,
@@ -123077,7 +123061,7 @@
           "best_ever": 696,
           "best_ever_date": "2026-12-13",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-30|2027-06-10",
@@ -123147,7 +123131,7 @@
           "best_ever": 704,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-30|2027-06-11",
@@ -123204,22 +123188,21 @@
           "dest": "BCN",
           "depart": "2027-05-30",
           "return": "2027-06-12",
-          "price": 745,
+          "price": 743,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:29Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:28Z",
+          "stale": false,
+          "error": null,
           "prev_price": 745,
-          "delta": 0,
+          "delta": -2,
           "best_ever": 723,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-30|2027-06-12",
@@ -123290,7 +123273,7 @@
           "best_ever": 723,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-30|2027-06-13",
@@ -123362,7 +123345,7 @@
           "best_ever": 703,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-30|2027-06-14",
@@ -123434,7 +123417,7 @@
           "best_ever": 666,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-31|2027-06-07",
@@ -123498,15 +123481,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 689,
           "delta": 0,
           "best_ever": 659,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-31|2027-06-08",
@@ -123570,15 +123552,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:07Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 689,
           "delta": 0,
           "best_ever": 659,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-31|2027-06-09",
@@ -123634,22 +123615,21 @@
           "dest": "BCN",
           "depart": "2027-05-31",
           "return": "2027-06-10",
-          "price": 696,
+          "price": 695,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 696,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 674,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-05-31|2027-06-10",
@@ -123713,7 +123693,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:42Z",
+          "fetched_at": "2026-12-17T10:16:36Z",
           "stale": false,
           "error": null,
           "prev_price": 719,
@@ -123790,7 +123770,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-31|2027-06-12",
@@ -123861,7 +123841,7 @@
           "best_ever": 709,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-31|2027-06-13",
@@ -123932,7 +123912,7 @@
           "best_ever": 679,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-31|2027-06-14",
@@ -124003,7 +123983,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-05-31|2027-06-15",
@@ -124067,15 +124047,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:23Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:14:47Z",
+          "stale": false,
+          "error": null,
           "prev_price": 689,
           "delta": 0,
           "best_ever": 660,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-01|2027-06-08",
@@ -124139,15 +124118,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 689,
           "delta": 0,
           "best_ever": 660,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-01|2027-06-09",
@@ -124204,18 +124182,18 @@
           "dest": "BCN",
           "depart": "2027-06-01",
           "return": "2027-06-10",
-          "price": 696,
+          "price": 695,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 696,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 674,
           "best_ever_date": "2026-11-28",
           "hit_target": false
@@ -124281,7 +124259,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:10Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 719,
@@ -124344,22 +124322,21 @@
           "dest": "BCN",
           "depart": "2027-06-01",
           "return": "2027-06-12",
-          "price": 745,
+          "price": 743,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 745,
-          "delta": 0,
+          "delta": -2,
           "best_ever": 710,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-01|2027-06-12",
@@ -124424,13 +124401,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:57Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 750,
           "delta": 0,
           "best_ever": 724,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-01|2027-06-13",
@@ -124501,7 +124479,7 @@
           "best_ever": 667,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-01|2027-06-14",
@@ -124572,7 +124550,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-01|2027-06-15",
@@ -124643,7 +124621,7 @@
           "best_ever": 674,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-01|2027-06-16",
@@ -124715,7 +124693,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-02|2027-06-09",
@@ -124787,7 +124765,7 @@
           "best_ever": 696,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-02|2027-06-10",
@@ -124851,7 +124829,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 762,
@@ -124913,22 +124891,21 @@
           "dest": "BCN",
           "depart": "2027-06-02",
           "return": "2027-06-12",
-          "price": 745,
+          "price": 795,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 745,
-          "delta": 0,
+          "delta": 50,
           "best_ever": 723,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-02|2027-06-12",
@@ -124999,7 +124976,7 @@
           "best_ever": 751,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-02|2027-06-13",
@@ -125061,7 +125038,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:57Z",
+          "fetched_at": "2026-12-17T10:17:04Z",
           "stale": false,
           "error": null,
           "prev_price": 745,
@@ -125138,7 +125115,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-02|2027-06-15",
@@ -125210,7 +125187,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-02|2027-06-16",
@@ -125282,7 +125259,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-02|2027-06-17",
@@ -125346,15 +125323,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:23Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:14:47Z",
+          "stale": false,
+          "error": null,
           "prev_price": 701,
           "delta": 0,
           "best_ever": 701,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-03|2027-06-10",
@@ -125418,15 +125394,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 721,
           "delta": 0,
           "best_ever": 721,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-03|2027-06-11",
@@ -125482,22 +125457,21 @@
           "dest": "BCN",
           "depart": "2027-06-03",
           "return": "2027-06-12",
-          "price": 744,
+          "price": 742,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:07Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 744,
-          "delta": 0,
+          "delta": -2,
           "best_ever": 730,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-03|2027-06-12",
@@ -125560,7 +125534,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T14:58:04Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 749,
@@ -125637,7 +125611,7 @@
           "best_ever": 702,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-03|2027-06-14",
@@ -125699,15 +125673,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 724,
           "delta": 0,
           "best_ever": 695,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-03|2027-06-15",
@@ -125779,7 +125752,7 @@
           "best_ever": 695,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-03|2027-06-16",
@@ -125850,7 +125823,7 @@
           "best_ever": 694,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-03|2027-06-17",
@@ -125913,15 +125886,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:41:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:18:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 724,
           "delta": 0,
           "best_ever": 710,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-03|2027-06-18",
@@ -125993,7 +125965,7 @@
           "best_ever": 736,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-04|2027-06-11",
@@ -126057,7 +126029,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:18Z",
+          "fetched_at": "2026-12-17T10:15:17Z",
           "stale": false,
           "error": null,
           "prev_price": 763,
@@ -126129,13 +126101,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:03:38Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 770,
           "delta": 0,
           "best_ever": 770,
           "best_ever_date": "2026-12-16",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-04|2027-06-13",
@@ -126191,22 +126164,21 @@
           "dest": "BCN",
           "depart": "2027-06-04",
           "return": "2027-06-14",
-          "price": 723,
+          "price": 744,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 723,
-          "delta": 0,
+          "delta": 21,
           "best_ever": 717,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-04|2027-06-14",
@@ -126270,7 +126242,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:42Z",
+          "fetched_at": "2026-12-17T10:16:36Z",
           "stale": false,
           "error": null,
           "prev_price": 754,
@@ -126333,22 +126305,21 @@
           "dest": "BCN",
           "depart": "2027-06-04",
           "return": "2027-06-16",
-          "price": 709,
+          "price": 737,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 709,
-          "delta": 0,
+          "delta": 28,
           "best_ever": 709,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-04|2027-06-16",
@@ -126420,7 +126391,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-04|2027-06-17",
@@ -126491,7 +126462,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-04|2027-06-18",
@@ -126562,7 +126533,7 @@
           "best_ever": 805,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-04|2027-06-19",
@@ -126634,7 +126605,7 @@
           "best_ever": 730,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-05|2027-06-12",
@@ -126691,22 +126662,21 @@
           "dest": "BCN",
           "depart": "2027-06-05",
           "return": "2027-06-13",
-          "price": 772,
+          "price": 770,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 772,
-          "delta": 0,
+          "delta": -2,
           "best_ever": 743,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-05|2027-06-13",
@@ -126769,7 +126739,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 729,
@@ -126838,7 +126808,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:22Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 739,
@@ -126901,22 +126871,21 @@
           "dest": "BCN",
           "depart": "2027-06-05",
           "return": "2027-06-16",
-          "price": 709,
+          "price": 722,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 709,
-          "delta": 0,
+          "delta": 13,
           "best_ever": 695,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-05|2027-06-16",
@@ -126987,7 +126956,7 @@
           "best_ever": 695,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-05|2027-06-17",
@@ -127059,7 +127028,7 @@
           "best_ever": 723,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-05|2027-06-18",
@@ -127130,7 +127099,7 @@
           "best_ever": 791,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-05|2027-06-19",
@@ -127194,13 +127163,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:05:48Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 907,
           "delta": 0,
           "best_ever": 848,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-05|2027-06-20",
@@ -127257,22 +127227,21 @@
           "dest": "BCN",
           "depart": "2027-06-06",
           "return": "2027-06-13",
-          "price": 716,
+          "price": 714,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:23Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:14:47Z",
+          "stale": false,
+          "error": null,
           "prev_price": 716,
-          "delta": 0,
+          "delta": -2,
           "best_ever": 709,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-06|2027-06-13",
@@ -127329,20 +127298,20 @@
           "dest": "BCN",
           "depart": "2027-06-06",
           "return": "2027-06-14",
-          "price": 672,
+          "price": 665,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:18Z",
+          "fetched_at": "2026-12-17T10:15:17Z",
           "stale": false,
           "error": null,
           "prev_price": 672,
-          "delta": 0,
-          "best_ever": 667,
-          "best_ever_date": "2026-11-29",
+          "delta": -7,
+          "best_ever": 665,
+          "best_ever_date": "2026-12-17",
           "hit_target": false
         },
         {
@@ -127415,7 +127384,7 @@
           "best_ever": 659,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-06|2027-06-15",
@@ -127478,7 +127447,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:22Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 659,
@@ -127555,7 +127524,7 @@
           "best_ever": 659,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-06|2027-06-17",
@@ -127620,13 +127589,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:57Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 689,
           "delta": 0,
           "best_ever": 689,
           "best_ever_date": "2026-12-15",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-06|2027-06-18",
@@ -127698,7 +127668,7 @@
           "best_ever": 769,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-06|2027-06-19",
@@ -127769,7 +127739,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-06|2027-06-20",
@@ -127825,22 +127795,21 @@
           "dest": "BCN",
           "depart": "2027-06-06",
           "return": "2027-06-21",
-          "price": 771,
+          "price": 770,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:41:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:18:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 771,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 764,
           "best_ever_date": "2026-12-09",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-06|2027-06-21",
@@ -127912,7 +127881,7 @@
           "best_ever": 713,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-07|2027-06-14",
@@ -127969,22 +127938,21 @@
           "dest": "BCN",
           "depart": "2027-06-07",
           "return": "2027-06-15",
-          "price": 704,
+          "price": 762,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 704,
-          "delta": 0,
+          "delta": 58,
           "best_ever": 704,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-07|2027-06-15",
@@ -128048,7 +128016,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 704,
@@ -128126,7 +128094,7 @@
           "best_ever": 704,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-07|2027-06-17",
@@ -128188,7 +128156,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:42Z",
+          "fetched_at": "2026-12-17T10:16:36Z",
           "stale": false,
           "error": null,
           "prev_price": 734,
@@ -128258,13 +128226,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:57Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 829,
           "delta": 0,
           "best_ever": 801,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-07|2027-06-19",
@@ -128328,7 +128297,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:05:17Z",
+          "fetched_at": "2026-12-17T10:17:28Z",
           "stale": false,
           "error": null,
           "prev_price": 902,
@@ -128407,7 +128376,7 @@
           "best_ever": 787,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-07|2027-06-21",
@@ -128479,7 +128448,7 @@
           "best_ever": 810,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-07|2027-06-22",
@@ -128551,7 +128520,7 @@
           "best_ever": 645,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-08|2027-06-15",
@@ -128615,7 +128584,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:18Z",
+          "fetched_at": "2026-12-17T10:15:17Z",
           "stale": false,
           "error": null,
           "prev_price": 689,
@@ -128686,7 +128655,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 689,
@@ -128756,15 +128725,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 719,
           "delta": 0,
           "best_ever": 704,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-08|2027-06-18",
@@ -128829,13 +128797,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:42Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 814,
           "delta": 0,
           "best_ever": 785,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-08|2027-06-19",
@@ -128899,13 +128868,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:57Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 887,
           "delta": 0,
           "best_ever": 823,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-08|2027-06-20",
@@ -128970,13 +128940,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:05:17Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 834,
           "delta": 0,
           "best_ever": 734,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-08|2027-06-21",
@@ -129047,7 +129018,7 @@
           "best_ever": 764,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-08|2027-06-22",
@@ -129111,15 +129082,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:41:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:18:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 794,
           "delta": 0,
           "best_ever": 750,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-08|2027-06-23",
@@ -129182,15 +129152,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:23Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:14:47Z",
+          "stale": false,
+          "error": null,
           "prev_price": 732,
           "delta": 0,
           "best_ever": 704,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-09|2027-06-16",
@@ -129254,15 +129223,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 732,
           "delta": 0,
           "best_ever": 697,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-09|2027-06-17",
@@ -129327,13 +129295,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:03:38Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 762,
           "delta": 0,
           "best_ever": 704,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-09|2027-06-18",
@@ -129395,7 +129364,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:22Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 857,
@@ -129464,15 +129433,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 929,
           "delta": 0,
           "best_ever": 871,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-09|2027-06-20",
@@ -129528,22 +129496,21 @@
           "dest": "BCN",
           "depart": "2027-06-09",
           "return": "2027-06-21",
-          "price": 887,
+          "price": 884,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 887,
-          "delta": 0,
+          "delta": -3,
           "best_ever": 821,
           "best_ever_date": "2026-12-08",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-09|2027-06-21",
@@ -129614,7 +129581,7 @@
           "best_ever": 795,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-09|2027-06-22",
@@ -129686,7 +129653,7 @@
           "best_ever": 825,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-09|2027-06-23",
@@ -129758,7 +129725,7 @@
           "best_ever": 825,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-09|2027-06-24",
@@ -129830,7 +129797,7 @@
           "best_ever": 694,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-10|2027-06-17",
@@ -129887,22 +129854,21 @@
           "dest": "BCN",
           "depart": "2027-06-10",
           "return": "2027-06-18",
-          "price": 724,
+          "price": 754,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 724,
-          "delta": 0,
+          "delta": 30,
           "best_ever": 724,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-10|2027-06-18",
@@ -129958,18 +129924,18 @@
           "dest": "BCN",
           "depart": "2027-06-10",
           "return": "2027-06-19",
-          "price": 819,
+          "price": 849,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 819,
-          "delta": 0,
+          "delta": 30,
           "best_ever": 819,
           "best_ever_date": "2026-12-15",
           "hit_target": false
@@ -130028,22 +129994,21 @@
           "dest": "BCN",
           "depart": "2027-06-10",
           "return": "2027-06-20",
-          "price": 892,
+          "price": 922,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 892,
-          "delta": 0,
+          "delta": 30,
           "best_ever": 843,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-10|2027-06-20",
@@ -130098,22 +130063,21 @@
           "dest": "BCN",
           "depart": "2027-06-10",
           "return": "2027-06-21",
-          "price": 835,
+          "price": 836,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 835,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 814,
           "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-10|2027-06-21",
@@ -130184,7 +130148,7 @@
           "best_ever": 813,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-10|2027-06-22",
@@ -130248,13 +130212,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:05:17Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 799,
           "delta": 0,
           "best_ever": 799,
           "best_ever_date": "2026-12-15",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-10|2027-06-23",
@@ -130326,7 +130291,7 @@
           "best_ever": 842,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-10|2027-06-24",
@@ -130383,22 +130348,21 @@
           "dest": "BCN",
           "depart": "2027-06-10",
           "return": "2027-06-25",
-          "price": 919,
+          "price": 944,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:41:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:18:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 919,
-          "delta": 0,
+          "delta": 25,
           "best_ever": 843,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-10|2027-06-25",
@@ -130470,7 +130434,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-11|2027-06-18",
@@ -130534,15 +130498,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 877,
           "delta": 0,
           "best_ever": 791,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-11|2027-06-19",
@@ -130606,13 +130569,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:03:38Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 949,
           "delta": 0,
           "best_ever": 869,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-11|2027-06-20",
@@ -130668,18 +130632,18 @@
           "dest": "BCN",
           "depart": "2027-06-11",
           "return": "2027-06-21",
-          "price": 864,
+          "price": 863,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:22Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 864,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 815,
           "best_ever_date": "2026-12-01",
           "hit_target": false
@@ -130738,22 +130702,21 @@
           "dest": "BCN",
           "depart": "2027-06-11",
           "return": "2027-06-22",
-          "price": 864,
+          "price": 863,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 864,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 801,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-11|2027-06-22",
@@ -130823,7 +130786,7 @@
           "best_ever": 815,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-11|2027-06-23",
@@ -130893,7 +130856,7 @@
           "best_ever": 831,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-11|2027-06-24",
@@ -130963,7 +130926,7 @@
           "best_ever": 846,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-11|2027-06-25",
@@ -131035,7 +130998,7 @@
           "best_ever": 861,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-11|2027-06-26",
@@ -131099,15 +131062,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:23Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:14:47Z",
+          "stale": false,
+          "error": null,
           "prev_price": 804,
           "delta": 0,
           "best_ever": 775,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-12|2027-06-19",
@@ -131179,7 +131141,7 @@
           "best_ever": 818,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-12|2027-06-20",
@@ -131235,18 +131197,18 @@
           "dest": "BCN",
           "depart": "2027-06-12",
           "return": "2027-06-21",
-          "price": 791,
+          "price": 790,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 791,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 768,
           "best_ever_date": "2026-12-04",
           "hit_target": false
@@ -131313,13 +131275,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 791,
           "delta": 0,
           "best_ever": 785,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-12|2027-06-22",
@@ -131382,15 +131345,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 784,
           "delta": 0,
           "best_ever": 784,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-12|2027-06-23",
@@ -131454,15 +131416,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 814,
           "delta": 0,
           "best_ever": 768,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-12|2027-06-24",
@@ -131518,22 +131479,21 @@
           "dest": "BCN",
           "depart": "2027-06-12",
           "return": "2027-06-25",
-          "price": 904,
+          "price": 899,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:29Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:28Z",
+          "stale": false,
+          "error": null,
           "prev_price": 904,
-          "delta": 0,
+          "delta": -5,
           "best_ever": 799,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-12|2027-06-25",
@@ -131604,7 +131564,7 @@
           "best_ever": 818,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-12|2027-06-26",
@@ -131675,7 +131635,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-12|2027-06-27",
@@ -131739,15 +131699,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:23Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:14:47Z",
+          "stale": false,
+          "error": null,
           "prev_price": 887,
           "delta": 0,
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-13|2027-06-20",
@@ -131804,22 +131763,21 @@
           "dest": "BCN",
           "depart": "2027-06-13",
           "return": "2027-06-21",
-          "price": 801,
+          "price": 800,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 801,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 772,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-13|2027-06-21",
@@ -131883,13 +131841,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:03:38Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 807,
           "delta": 0,
           "best_ever": 795,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-13|2027-06-22",
@@ -131961,7 +131920,7 @@
           "best_ever": 794,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-13|2027-06-23",
@@ -132031,7 +131990,7 @@
           "best_ever": 808,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-13|2027-06-24",
@@ -132102,7 +132061,7 @@
           "best_ever": 808,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-13|2027-06-25",
@@ -132174,7 +132133,7 @@
           "best_ever": 842,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-13|2027-06-26",
@@ -132245,7 +132204,7 @@
           "best_ever": 875,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-13|2027-06-27",
@@ -132317,7 +132276,7 @@
           "best_ever": 808,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-13|2027-06-28",
@@ -132388,7 +132347,7 @@
           "best_ever": 815,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-14|2027-06-21",
@@ -132444,22 +132403,21 @@
           "dest": "BCN",
           "depart": "2027-06-14",
           "return": "2027-06-22",
-          "price": 844,
+          "price": 843,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 844,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 838,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-14|2027-06-22",
@@ -132523,13 +132481,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:03:38Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 837,
           "delta": 0,
           "best_ever": 837,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-14|2027-06-23",
@@ -132591,7 +132550,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:22Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 880,
@@ -132670,7 +132629,7 @@
           "best_ever": 852,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-14|2027-06-25",
@@ -132741,7 +132700,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-14|2027-06-26",
@@ -132811,7 +132770,7 @@
           "best_ever": 902,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-14|2027-06-27",
@@ -132882,7 +132841,7 @@
           "best_ever": 821,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-14|2027-06-28",
@@ -132954,7 +132913,7 @@
           "best_ever": 852,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-14|2027-06-29",
@@ -133025,7 +132984,7 @@
           "best_ever": 781,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-15|2027-06-22",
@@ -133089,15 +133048,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 809,
           "delta": 0,
           "best_ever": 809,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-15|2027-06-23",
@@ -133153,18 +133111,18 @@
           "dest": "BCN",
           "depart": "2027-06-15",
           "return": "2027-06-24",
-          "price": 853,
+          "price": 852,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 853,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 780,
           "best_ever_date": "2026-11-24",
           "hit_target": false
@@ -133229,7 +133187,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:22Z",
+          "fetched_at": "2026-12-17T10:16:10Z",
           "stale": false,
           "error": null,
           "prev_price": 924,
@@ -133291,22 +133249,21 @@
           "dest": "BCN",
           "depart": "2027-06-15",
           "return": "2027-06-26",
-          "price": 858,
+          "price": 855,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 858,
-          "delta": 0,
+          "delta": -3,
           "best_ever": 844,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-15|2027-06-26",
@@ -133378,7 +133335,7 @@
           "best_ever": 844,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-15|2027-06-27",
@@ -133449,7 +133406,7 @@
           "best_ever": 794,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-15|2027-06-28",
@@ -133513,13 +133470,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:05:34Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 853,
           "delta": 0,
           "best_ever": 830,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-15|2027-06-29",
@@ -133581,15 +133539,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:41:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:18:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 882,
           "delta": 0,
           "best_ever": 829,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-15|2027-06-30",
@@ -133661,7 +133618,7 @@
           "best_ever": 837,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-16|2027-06-23",
@@ -133725,7 +133682,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:18Z",
+          "fetched_at": "2026-12-17T10:15:17Z",
           "stale": false,
           "error": null,
           "prev_price": 880,
@@ -133795,7 +133752,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:38Z",
+          "fetched_at": "2026-12-17T10:15:46Z",
           "stale": false,
           "error": null,
           "prev_price": 952,
@@ -133858,22 +133815,21 @@
           "dest": "BCN",
           "depart": "2027-06-16",
           "return": "2027-06-26",
-          "price": 894,
+          "price": 870,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 894,
-          "delta": 0,
-          "best_ever": 871,
-          "best_ever_date": "2026-12-09",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "delta": -24,
+          "best_ever": 870,
+          "best_ever_date": "2026-12-17",
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-16|2027-06-26",
@@ -133943,7 +133899,7 @@
           "best_ever": 871,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-16|2027-06-27",
@@ -134014,7 +133970,7 @@
           "best_ever": 871,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-16|2027-06-28",
@@ -134085,7 +134041,7 @@
           "best_ever": 852,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-16|2027-06-29",
@@ -134157,7 +134113,7 @@
           "best_ever": 881,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-16|2027-06-30",
@@ -134228,7 +134184,7 @@
           "best_ever": 868,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-16|2027-07-01",
@@ -134299,7 +134255,7 @@
           "best_ever": 801,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-17|2027-06-24",
@@ -134363,15 +134319,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:59Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:40Z",
+          "stale": false,
+          "error": null,
           "prev_price": 914,
           "delta": 0,
           "best_ever": 843,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-17|2027-06-25",
@@ -134434,13 +134389,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 833,
           "delta": 0,
           "best_ever": 833,
           "best_ever_date": "2026-12-16",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-17|2027-06-26",
@@ -134497,22 +134453,21 @@
           "dest": "BCN",
           "depart": "2027-06-17",
           "return": "2027-06-27",
-          "price": 906,
+          "price": 905,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:43Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:31Z",
+          "stale": false,
+          "error": null,
           "prev_price": 906,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 834,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-17|2027-06-27",
@@ -134584,7 +134539,7 @@
           "best_ever": 784,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-17|2027-06-28",
@@ -134639,22 +134594,21 @@
           "dest": "BCN",
           "depart": "2027-06-17",
           "return": "2027-06-29",
-          "price": 843,
+          "price": 842,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:22Z",
+          "stale": false,
+          "error": null,
           "prev_price": 843,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 784,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-17|2027-06-29",
@@ -134726,7 +134680,7 @@
           "best_ever": 844,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-17|2027-06-30",
@@ -134798,7 +134752,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-17|2027-07-01",
@@ -134862,13 +134816,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:05:57Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 871,
           "delta": 0,
           "best_ever": 844,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-17|2027-07-02",
@@ -134939,7 +134894,7 @@
           "best_ever": 850,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-18|2027-06-25",
@@ -135003,7 +134958,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:03:31Z",
+          "fetched_at": "2026-12-17T10:15:40Z",
           "stale": false,
           "error": null,
           "prev_price": 890,
@@ -135075,13 +135030,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 962,
           "delta": 0,
           "best_ever": 864,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-18|2027-06-27",
@@ -135152,7 +135108,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-18|2027-06-28",
@@ -135209,22 +135165,21 @@
           "dest": "BCN",
           "depart": "2027-06-18",
           "return": "2027-06-29",
-          "price": 901,
+          "price": 900,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:06Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:54Z",
+          "stale": false,
+          "error": null,
           "prev_price": 901,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 814,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-18|2027-06-29",
@@ -135286,15 +135241,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:22Z",
+          "stale": false,
+          "error": null,
           "prev_price": 929,
           "delta": 0,
           "best_ever": 850,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-18|2027-06-30",
@@ -135366,7 +135320,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-18|2027-07-01",
@@ -135438,7 +135392,7 @@
           "best_ever": 850,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-18|2027-07-02",
@@ -135494,22 +135448,21 @@
           "dest": "BCN",
           "depart": "2027-06-18",
           "return": "2027-07-03",
-          "price": 921,
+          "price": 920,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:41:42Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:18:31Z",
+          "stale": false,
+          "error": null,
           "prev_price": 921,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 876,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-18|2027-07-03",
@@ -135566,22 +135519,21 @@
           "dest": "BCN",
           "depart": "2027-06-19",
           "return": "2027-06-26",
-          "price": 891,
+          "price": 905,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:38:38Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:15:06Z",
+          "stale": false,
+          "error": null,
           "prev_price": 891,
-          "delta": 0,
+          "delta": 14,
           "best_ever": 834,
           "best_ever_date": "2026-12-09",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-19|2027-06-26",
@@ -135653,7 +135605,7 @@
           "best_ever": 882,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-19|2027-06-27",
@@ -135717,13 +135669,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 900,
           "delta": 0,
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-19|2027-06-28",
@@ -135778,22 +135731,21 @@
           "dest": "BCN",
           "depart": "2027-06-19",
           "return": "2027-06-29",
-          "price": 901,
+          "price": 915,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:39:43Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:16:31Z",
+          "stale": false,
+          "error": null,
           "prev_price": 901,
-          "delta": 0,
+          "delta": 14,
           "best_ever": 814,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-19|2027-06-29",
@@ -135848,18 +135800,18 @@
           "dest": "BCN",
           "depart": "2027-06-19",
           "return": "2027-06-30",
-          "price": 929,
+          "price": 944,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:42Z",
+          "fetched_at": "2026-12-17T10:16:54Z",
           "stale": false,
           "error": null,
           "prev_price": 929,
-          "delta": 0,
+          "delta": 15,
           "best_ever": 844,
           "best_ever_date": "2026-12-04",
           "hit_target": false
@@ -135918,22 +135870,21 @@
           "dest": "BCN",
           "depart": "2027-06-19",
           "return": "2027-07-01",
-          "price": 929,
+          "price": 944,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:22Z",
+          "stale": false,
+          "error": null,
           "prev_price": 929,
-          "delta": 0,
+          "delta": 15,
           "best_ever": 830,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-19|2027-07-01",
@@ -136004,7 +135955,7 @@
           "best_ever": 850,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-19|2027-07-02",
@@ -136075,7 +136026,7 @@
           "best_ever": 876,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-19|2027-07-03",
@@ -136131,22 +136082,21 @@
           "dest": "BCN",
           "depart": "2027-06-19",
           "return": "2027-07-04",
-          "price": 963,
+          "price": 977,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:41:42Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:18:31Z",
+          "stale": false,
+          "error": null,
           "prev_price": 963,
-          "delta": 0,
+          "delta": 14,
           "best_ever": 882,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-19|2027-07-04",
@@ -136218,7 +136168,7 @@
           "best_ever": 859,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-20|2027-06-27",
@@ -136290,7 +136240,7 @@
           "best_ever": 778,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-20|2027-06-28",
@@ -136354,13 +136304,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:01Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 837,
           "delta": 0,
           "best_ever": 809,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-20|2027-06-29",
@@ -136423,7 +136374,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T15:04:22Z",
+          "fetched_at": "2026-12-17T10:16:31Z",
           "stale": false,
           "error": null,
           "prev_price": 867,
@@ -136494,13 +136445,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-16T15:04:42Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 867,
           "delta": 0,
           "best_ever": 825,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-20|2027-07-01",
@@ -136556,22 +136508,21 @@
           "dest": "BCN",
           "depart": "2027-06-20",
           "return": "2027-07-02",
-          "price": 875,
+          "price": 872,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:40:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:17:22Z",
+          "stale": false,
+          "error": null,
           "prev_price": 875,
-          "delta": 0,
+          "delta": -3,
           "best_ever": 825,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-20|2027-07-02",
@@ -136642,7 +136593,7 @@
           "best_ever": 858,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-20|2027-07-03",
@@ -136714,7 +136665,7 @@
           "best_ever": 859,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "last_attempt_at": "2026-12-17T10:09:22Z"
         },
         {
           "key": "bcn|JFK|BCN|2027-06-20|2027-07-04",
@@ -136770,22 +136721,21 @@
           "dest": "BCN",
           "depart": "2027-06-20",
           "return": "2027-07-05",
-          "price": 858,
+          "price": 857,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:41:42Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-17T10:18:31Z",
+          "stale": false,
+          "error": null,
           "prev_price": 858,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 829,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-16T14:57:07Z"
+          "hit_target": false
         },
         {
           "key": "bcn|JFK|BCN|2027-06-20|2027-07-05",
