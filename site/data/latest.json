@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:02:50Z",
+  "generated_at": "2026-12-19T09:10:13Z",
   "currency": "USD",
   "routes": [
     {
@@ -13912,7 +13912,7 @@
         14,
         15
       ],
-      "last_success": "2026-12-18T22:52:16Z",
+      "last_success": "2026-12-19T09:09:30Z",
       "target_hits": 0,
       "searches": [
         {
@@ -13961,7 +13961,7 @@
           "best_ever": 363,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-01|2027-03-08",
@@ -14033,7 +14033,7 @@
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-01|2027-03-09",
@@ -14104,7 +14104,7 @@
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-01|2027-03-10",
@@ -14175,7 +14175,7 @@
           "best_ever": 366,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-01|2027-03-11",
@@ -14239,13 +14239,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 366,
           "delta": 0,
           "best_ever": 363,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-01|2027-03-12",
@@ -14308,7 +14309,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 501,
@@ -14371,18 +14372,18 @@
           "dest": "MDE",
           "depart": "2027-03-01",
           "return": "2027-03-14",
-          "price": 486,
+          "price": 502,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 486,
-          "delta": 0,
+          "delta": 16,
           "best_ever": 382,
           "best_ever_date": "2026-12-03",
           "hit_target": false
@@ -14449,13 +14450,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:29:08Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 400,
           "delta": 0,
           "best_ever": 363,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-01|2027-03-15",
@@ -14511,18 +14513,18 @@
           "dest": "MDE",
           "depart": "2027-03-01",
           "return": "2027-03-16",
-          "price": 457,
+          "price": 382,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:29:18Z",
+          "fetched_at": "2026-12-19T09:09:30Z",
           "stale": false,
           "error": null,
           "prev_price": 457,
-          "delta": 0,
+          "delta": -75,
           "best_ever": 366,
           "best_ever_date": "2026-12-10",
           "hit_target": false
@@ -14597,7 +14599,7 @@
           "best_ever": 414,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-02|2027-03-09",
@@ -14669,7 +14671,7 @@
           "best_ever": 411,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-02|2027-03-10",
@@ -14740,7 +14742,7 @@
           "best_ever": 419,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-02|2027-03-11",
@@ -14811,7 +14813,7 @@
           "best_ever": 406,
           "best_ever_date": "2026-12-16",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-02|2027-03-12",
@@ -14875,13 +14877,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 501,
           "delta": 0,
           "best_ever": 501,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-02|2027-03-13",
@@ -14944,15 +14947,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:37:46Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:08:52Z",
+          "stale": false,
+          "error": null,
           "prev_price": 558,
           "delta": 0,
           "best_ever": 414,
           "best_ever_date": "2026-12-03",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-02|2027-03-14",
@@ -15008,18 +15010,18 @@
           "dest": "MDE",
           "depart": "2027-03-02",
           "return": "2027-03-15",
-          "price": 446,
+          "price": 415,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 446,
-          "delta": 0,
+          "delta": -31,
           "best_ever": 413,
           "best_ever_date": "2026-12-11",
           "hit_target": false
@@ -15078,22 +15080,21 @@
           "dest": "MDE",
           "depart": "2027-03-02",
           "return": "2027-03-16",
-          "price": 406,
+          "price": 415,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:25Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:20Z",
+          "stale": false,
+          "error": null,
           "prev_price": 406,
-          "delta": 0,
+          "delta": 9,
           "best_ever": 406,
           "best_ever_date": "2026-12-17",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-02|2027-03-16",
@@ -15157,13 +15158,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:29:18Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 446,
           "delta": 0,
           "best_ever": 419,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-02|2027-03-17",
@@ -15234,7 +15236,7 @@
           "best_ever": 368,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-03|2027-03-10",
@@ -15306,7 +15308,7 @@
           "best_ever": 371,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-03|2027-03-11",
@@ -15377,7 +15379,7 @@
           "best_ever": 368,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-03|2027-03-12",
@@ -15448,7 +15450,7 @@
           "best_ever": 501,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-03|2027-03-13",
@@ -15512,13 +15514,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 483,
           "delta": 0,
           "best_ever": 382,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-03|2027-03-14",
@@ -15574,18 +15577,18 @@
           "dest": "MDE",
           "depart": "2027-03-03",
           "return": "2027-03-15",
-          "price": 397,
+          "price": 382,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 397,
-          "delta": 0,
+          "delta": -15,
           "best_ever": 368,
           "best_ever_date": "2026-11-28",
           "hit_target": false
@@ -15644,18 +15647,18 @@
           "dest": "MDE",
           "depart": "2027-03-03",
           "return": "2027-03-16",
-          "price": 454,
+          "price": 382,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 454,
-          "delta": 0,
+          "delta": -72,
           "best_ever": 382,
           "best_ever_date": "2026-12-03",
           "hit_target": false
@@ -15729,7 +15732,7 @@
           "best_ever": 368,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-03|2027-03-17",
@@ -15800,7 +15803,7 @@
           "best_ever": 525,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-03|2027-03-18",
@@ -15871,7 +15874,7 @@
           "best_ever": 366,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-04|2027-03-11",
@@ -15943,7 +15946,7 @@
           "best_ever": 363,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-04|2027-03-12",
@@ -16014,7 +16017,7 @@
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-04|2027-03-13",
@@ -16085,7 +16088,7 @@
           "best_ever": 382,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-04|2027-03-14",
@@ -16141,18 +16144,18 @@
           "dest": "MDE",
           "depart": "2027-03-04",
           "return": "2027-03-15",
-          "price": 431,
+          "price": 366,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:26Z",
+          "fetched_at": "2026-12-19T09:08:43Z",
           "stale": false,
           "error": null,
           "prev_price": 431,
-          "delta": 0,
+          "delta": -65,
           "best_ever": 363,
           "best_ever_date": "2026-11-28",
           "hit_target": false
@@ -16212,20 +16215,20 @@
           "dest": "MDE",
           "depart": "2027-03-04",
           "return": "2027-03-16",
-          "price": 488,
+          "price": 366,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 488,
-          "delta": 0,
-          "best_ever": 382,
-          "best_ever_date": "2026-12-03",
+          "delta": -122,
+          "best_ever": 366,
+          "best_ever_date": "2026-12-19",
           "hit_target": false
         },
         {
@@ -16282,18 +16285,18 @@
           "dest": "MDE",
           "depart": "2027-03-04",
           "return": "2027-03-17",
-          "price": 431,
+          "price": 400,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 431,
-          "delta": 0,
+          "delta": -31,
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
           "hit_target": false
@@ -16367,7 +16370,7 @@
           "best_ever": 520,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-04|2027-03-18",
@@ -16423,18 +16426,18 @@
           "dest": "MDE",
           "depart": "2027-03-04",
           "return": "2027-03-19",
-          "price": 534,
+          "price": 503,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:29:18Z",
+          "fetched_at": "2026-12-19T09:09:30Z",
           "stale": false,
           "error": null,
           "prev_price": 534,
-          "delta": 0,
+          "delta": -31,
           "best_ever": 385,
           "best_ever_date": "2026-11-24",
           "hit_target": false
@@ -16508,7 +16511,7 @@
           "best_ever": 363,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-05|2027-03-12",
@@ -16580,7 +16583,7 @@
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-05|2027-03-13",
@@ -16651,7 +16654,7 @@
           "best_ever": 382,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-05|2027-03-14",
@@ -16722,7 +16725,7 @@
           "best_ever": 363,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-05|2027-03-15",
@@ -16787,13 +16790,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 457,
           "delta": 0,
           "best_ever": 366,
           "best_ever_date": "2026-12-10",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-05|2027-03-16",
@@ -16856,7 +16860,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 400,
@@ -16926,15 +16930,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:08Z",
+          "stale": false,
+          "error": null,
           "prev_price": 541,
           "delta": 0,
           "best_ever": 520,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-05|2027-03-18",
@@ -16998,13 +17001,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:29:08Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 503,
           "delta": 0,
           "best_ever": 385,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-05|2027-03-19",
@@ -17068,13 +17072,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:29:18Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 608,
           "delta": 0,
           "best_ever": 604,
           "best_ever_date": "2026-12-10",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-05|2027-03-20",
@@ -17146,7 +17151,7 @@
           "best_ever": 501,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-06|2027-03-13",
@@ -17218,7 +17223,7 @@
           "best_ever": 474,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-06|2027-03-14",
@@ -17289,7 +17294,7 @@
           "best_ever": 449,
           "best_ever_date": "2026-12-13",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-06|2027-03-15",
@@ -17360,7 +17365,7 @@
           "best_ever": 449,
           "best_ever_date": "2026-12-13",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-06|2027-03-16",
@@ -17425,13 +17430,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 501,
           "delta": 0,
           "best_ever": 478,
           "best_ever_date": "2026-11-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-06|2027-03-17",
@@ -17495,7 +17501,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 576,
@@ -17558,18 +17564,18 @@
           "dest": "MDE",
           "depart": "2027-03-06",
           "return": "2027-03-19",
-          "price": 637,
+          "price": 638,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 637,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 482,
           "best_ever_date": "2026-11-24",
           "hit_target": false
@@ -17643,7 +17649,7 @@
           "best_ever": 670,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-06|2027-03-20",
@@ -17714,7 +17720,7 @@
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-06|2027-03-21",
@@ -17786,7 +17792,7 @@
           "best_ever": 474,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-07|2027-03-14",
@@ -17858,7 +17864,7 @@
           "best_ever": 413,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-07|2027-03-15",
@@ -17929,7 +17935,7 @@
           "best_ever": 413,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-07|2027-03-16",
@@ -18000,7 +18006,7 @@
           "best_ever": 472,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-07|2027-03-17",
@@ -18064,13 +18070,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 576,
           "delta": 0,
           "best_ever": 530,
           "best_ever_date": "2026-12-12",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-07|2027-03-18",
@@ -18126,18 +18133,18 @@
           "dest": "MDE",
           "depart": "2027-03-07",
           "return": "2027-03-19",
-          "price": 632,
+          "price": 633,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 632,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 478,
           "best_ever_date": "2026-11-24",
           "hit_target": false
@@ -18203,7 +18210,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 670,
@@ -18266,22 +18273,21 @@
           "dest": "MDE",
           "depart": "2027-03-07",
           "return": "2027-03-21",
-          "price": 601,
+          "price": 609,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:25Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:20Z",
+          "stale": false,
+          "error": null,
           "prev_price": 601,
-          "delta": 0,
+          "delta": 8,
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-07|2027-03-21",
@@ -18352,7 +18358,7 @@
           "best_ever": 472,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-07|2027-03-22",
@@ -18423,7 +18429,7 @@
           "best_ever": 363,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-08|2027-03-15",
@@ -18495,7 +18501,7 @@
           "best_ever": 363,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-08|2027-03-16",
@@ -18566,7 +18572,7 @@
           "best_ever": 363,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-08|2027-03-17",
@@ -18637,7 +18643,7 @@
           "best_ever": 520,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-08|2027-03-18",
@@ -18702,13 +18708,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 519,
           "delta": 0,
           "best_ever": 385,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-08|2027-03-19",
@@ -18765,18 +18772,18 @@
           "dest": "MDE",
           "depart": "2027-03-08",
           "return": "2027-03-20",
-          "price": 624,
+          "price": 622,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 624,
-          "delta": 0,
+          "delta": -2,
           "best_ever": 619,
           "best_ever_date": "2026-12-17",
           "hit_target": false
@@ -18842,15 +18849,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:08Z",
+          "stale": false,
+          "error": null,
           "prev_price": 587,
           "delta": 0,
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-08|2027-03-21",
@@ -18921,7 +18927,7 @@
           "best_ever": 385,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-08|2027-03-22",
@@ -18985,13 +18991,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:29:18Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 496,
           "delta": 0,
           "best_ever": 363,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-08|2027-03-23",
@@ -19062,7 +19069,7 @@
           "best_ever": 414,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-09|2027-03-16",
@@ -19134,7 +19141,7 @@
           "best_ever": 458,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-09|2027-03-17",
@@ -19205,7 +19212,7 @@
           "best_ever": 532,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-09|2027-03-18",
@@ -19276,7 +19283,7 @@
           "best_ever": 478,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-09|2027-03-19",
@@ -19340,13 +19347,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 616,
           "delta": 0,
           "best_ever": 611,
           "best_ever_date": "2026-12-17",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-09|2027-03-20",
@@ -19402,18 +19410,18 @@
           "dest": "MDE",
           "depart": "2027-03-09",
           "return": "2027-03-21",
-          "price": 601,
+          "price": 597,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 601,
-          "delta": 0,
+          "delta": -4,
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
           "hit_target": false
@@ -19472,18 +19480,18 @@
           "dest": "MDE",
           "depart": "2027-03-09",
           "return": "2027-03-22",
-          "price": 474,
+          "price": 475,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 474,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 453,
           "best_ever_date": "2026-12-11",
           "hit_target": false
@@ -19550,13 +19558,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:29:08Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 511,
           "delta": 0,
           "best_ever": 449,
           "best_ever_date": "2026-12-12",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-09|2027-03-23",
@@ -19612,18 +19621,18 @@
           "dest": "MDE",
           "depart": "2027-03-09",
           "return": "2027-03-24",
-          "price": 455,
+          "price": 415,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:29:18Z",
+          "fetched_at": "2026-12-19T09:09:30Z",
           "stale": false,
           "error": null,
           "prev_price": 455,
-          "delta": 0,
+          "delta": -40,
           "best_ever": 413,
           "best_ever_date": "2026-12-11",
           "hit_target": false
@@ -19698,7 +19707,7 @@
           "best_ever": 363,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-10|2027-03-17",
@@ -19770,7 +19779,7 @@
           "best_ever": 520,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-10|2027-03-18",
@@ -19841,7 +19850,7 @@
           "best_ever": 385,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-10|2027-03-19",
@@ -19905,13 +19914,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 605,
           "delta": 0,
           "best_ever": 605,
           "best_ever_date": "2026-12-18",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-10|2027-03-20",
@@ -19975,13 +19985,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 568,
           "delta": 0,
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-10|2027-03-21",
@@ -20044,7 +20055,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 413,
@@ -20114,7 +20125,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 496,
@@ -20177,22 +20188,21 @@
           "dest": "MDE",
           "depart": "2027-03-10",
           "return": "2027-03-24",
-          "price": 416,
+          "price": 363,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:32Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:20Z",
+          "stale": false,
+          "error": null,
           "prev_price": 416,
-          "delta": 0,
-          "best_ever": 382,
-          "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "delta": -53,
+          "best_ever": 363,
+          "best_ever_date": "2026-12-19",
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-10|2027-03-24",
@@ -20255,15 +20265,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:32:35Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:30Z",
+          "stale": false,
+          "error": null,
           "prev_price": 505,
           "delta": 0,
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-10|2027-03-25",
@@ -20334,7 +20343,7 @@
           "best_ever": 524,
           "best_ever_date": "2026-12-13",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-11|2027-03-18",
@@ -20406,7 +20415,7 @@
           "best_ever": 435,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-11|2027-03-19",
@@ -20477,7 +20486,7 @@
           "best_ever": 605,
           "best_ever_date": "2026-12-13",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-11|2027-03-20",
@@ -20541,13 +20550,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 571,
           "delta": 0,
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-11|2027-03-21",
@@ -20611,13 +20621,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 416,
           "delta": 0,
           "best_ever": 413,
           "best_ever_date": "2026-12-17",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-11|2027-03-22",
@@ -20681,7 +20692,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 501,
@@ -20744,18 +20755,18 @@
           "dest": "MDE",
           "depart": "2027-03-11",
           "return": "2027-03-24",
-          "price": 400,
+          "price": 366,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 400,
-          "delta": 0,
+          "delta": -34,
           "best_ever": 366,
           "best_ever_date": "2026-12-13",
           "hit_target": false
@@ -20821,15 +20832,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:32Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:20Z",
+          "stale": false,
+          "error": null,
           "prev_price": 505,
           "delta": 0,
           "best_ever": 432,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-11|2027-03-25",
@@ -20893,13 +20903,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:29:18Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 385,
           "delta": 0,
           "best_ever": 363,
           "best_ever_date": "2026-12-17",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-11|2027-03-26",
@@ -20970,7 +20981,7 @@
           "best_ever": 385,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-12|2027-03-19",
@@ -21042,7 +21053,7 @@
           "best_ever": 621,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-12|2027-03-20",
@@ -21113,7 +21124,7 @@
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-12|2027-03-21",
@@ -21177,13 +21188,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 447,
           "delta": 0,
           "best_ever": 385,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-12|2027-03-22",
@@ -21248,13 +21260,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 511,
           "delta": 0,
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-12|2027-03-23",
@@ -21311,22 +21324,21 @@
           "dest": "MDE",
           "depart": "2027-03-12",
           "return": "2027-03-24",
-          "price": 511,
+          "price": 397,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:37:46Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:08:52Z",
+          "stale": false,
+          "error": null,
           "prev_price": 511,
-          "delta": 0,
+          "delta": -114,
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-12|2027-03-24",
@@ -21383,18 +21395,18 @@
           "dest": "MDE",
           "depart": "2027-03-12",
           "return": "2027-03-25",
-          "price": 549,
+          "price": 548,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 549,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
           "hit_target": false
@@ -21453,22 +21465,21 @@
           "dest": "MDE",
           "depart": "2027-03-12",
           "return": "2027-03-26",
-          "price": 500,
+          "price": 397,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:32Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:20Z",
+          "stale": false,
+          "error": null,
           "prev_price": 500,
-          "delta": 0,
+          "delta": -103,
           "best_ever": 382,
           "best_ever_date": "2026-12-14",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-12|2027-03-26",
@@ -21524,22 +21535,21 @@
           "dest": "MDE",
           "depart": "2027-03-12",
           "return": "2027-03-27",
-          "price": 516,
+          "price": 548,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:39:04Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:30Z",
+          "stale": false,
+          "error": null,
           "prev_price": 516,
-          "delta": 0,
+          "delta": 32,
           "best_ever": 505,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-12|2027-03-27",
@@ -21610,7 +21620,7 @@
           "best_ever": 670,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-13|2027-03-20",
@@ -21682,7 +21692,7 @@
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-13|2027-03-21",
@@ -21753,7 +21763,7 @@
           "best_ever": 481,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-13|2027-03-22",
@@ -21818,13 +21828,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 585,
           "delta": 0,
           "best_ever": 478,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-13|2027-03-23",
@@ -21880,18 +21891,18 @@
           "dest": "MDE",
           "depart": "2027-03-13",
           "return": "2027-03-24",
-          "price": 505,
+          "price": 479,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:26Z",
+          "fetched_at": "2026-12-19T09:08:43Z",
           "stale": false,
           "error": null,
           "prev_price": 505,
-          "delta": 0,
+          "delta": -26,
           "best_ever": 477,
           "best_ever_date": "2026-12-11",
           "hit_target": false
@@ -21957,7 +21968,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 505,
@@ -22028,15 +22039,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:08Z",
+          "stale": false,
+          "error": null,
           "prev_price": 479,
           "delta": 0,
           "best_ever": 478,
           "best_ever_date": "2026-12-14",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-13|2027-03-26",
@@ -22101,13 +22111,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:29:08Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 505,
           "delta": 0,
           "best_ever": 505,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-13|2027-03-27",
@@ -22171,13 +22182,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:29:18Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 601,
           "delta": 0,
           "best_ever": 587,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-13|2027-03-28",
@@ -22248,7 +22260,7 @@
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-14|2027-03-21",
@@ -22320,7 +22332,7 @@
           "best_ever": 486,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-14|2027-03-22",
@@ -22391,7 +22403,7 @@
           "best_ever": 483,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-14|2027-03-23",
@@ -22455,13 +22467,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 505,
           "delta": 0,
           "best_ever": 466,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-14|2027-03-24",
@@ -22525,13 +22538,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 505,
           "delta": 0,
           "best_ever": 478,
           "best_ever_date": "2026-11-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-14|2027-03-25",
@@ -22587,18 +22601,18 @@
           "dest": "MDE",
           "depart": "2027-03-14",
           "return": "2027-03-26",
-          "price": 505,
+          "price": 479,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 505,
-          "delta": 0,
+          "delta": -26,
           "best_ever": 467,
           "best_ever_date": "2026-12-14",
           "hit_target": false
@@ -22664,7 +22678,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 505,
@@ -22727,22 +22741,21 @@
           "dest": "MDE",
           "depart": "2027-03-14",
           "return": "2027-03-28",
-          "price": 601,
+          "price": 609,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:41Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:20Z",
+          "stale": false,
+          "error": null,
           "prev_price": 601,
-          "delta": 0,
+          "delta": 8,
           "best_ever": 587,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-14|2027-03-28",
@@ -22813,7 +22826,7 @@
           "best_ever": 582,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-14|2027-03-29",
@@ -22884,7 +22897,7 @@
           "best_ever": 385,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-15|2027-03-22",
@@ -22956,7 +22969,7 @@
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-15|2027-03-23",
@@ -23027,7 +23040,7 @@
           "best_ever": 366,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-15|2027-03-24",
@@ -23091,13 +23104,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 505,
           "delta": 0,
           "best_ever": 366,
           "best_ever_date": "2026-11-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-15|2027-03-25",
@@ -23162,13 +23176,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 385,
           "delta": 0,
           "best_ever": 382,
           "best_ever_date": "2026-12-14",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-15|2027-03-26",
@@ -23231,7 +23246,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 505,
@@ -23295,22 +23310,21 @@
           "dest": "MDE",
           "depart": "2027-03-15",
           "return": "2027-03-28",
-          "price": 587,
+          "price": 586,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:08Z",
+          "stale": false,
+          "error": null,
           "prev_price": 587,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 539,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-15|2027-03-28",
@@ -23373,15 +23387,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:41Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:20Z",
+          "stale": false,
+          "error": null,
           "prev_price": 554,
           "delta": 0,
           "best_ever": 486,
           "best_ever_date": "2026-12-06",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-15|2027-03-29",
@@ -23437,18 +23450,18 @@
           "dest": "MDE",
           "depart": "2027-03-15",
           "return": "2027-03-30",
-          "price": 545,
+          "price": 542,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:29:18Z",
+          "fetched_at": "2026-12-19T09:09:30Z",
           "stale": false,
           "error": null,
           "prev_price": 545,
-          "delta": 0,
+          "delta": -3,
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
           "hit_target": false
@@ -23522,7 +23535,7 @@
           "best_ever": 366,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-16|2027-03-23",
@@ -23593,7 +23606,7 @@
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-16|2027-03-24",
@@ -23664,7 +23677,7 @@
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-16|2027-03-25",
@@ -23728,13 +23741,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 385,
           "delta": 0,
           "best_ever": 363,
           "best_ever_date": "2026-12-17",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-16|2027-03-26",
@@ -23797,7 +23811,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:26Z",
+          "fetched_at": "2026-12-19T09:08:43Z",
           "stale": false,
           "error": null,
           "prev_price": 505,
@@ -23860,18 +23874,18 @@
           "dest": "MDE",
           "depart": "2027-03-16",
           "return": "2027-03-28",
-          "price": 591,
+          "price": 586,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 591,
-          "delta": 0,
+          "delta": -5,
           "best_ever": 531,
           "best_ever_date": "2026-12-01",
           "hit_target": false
@@ -23937,7 +23951,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 539,
@@ -24015,7 +24029,7 @@
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-16|2027-03-30",
@@ -24078,15 +24092,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:39:04Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:30Z",
+          "stale": false,
+          "error": null,
           "prev_price": 397,
           "delta": 0,
           "best_ever": 366,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-16|2027-03-31",
@@ -24156,7 +24169,7 @@
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-17|2027-03-24",
@@ -24227,7 +24240,7 @@
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-17|2027-03-25",
@@ -24298,7 +24311,7 @@
           "best_ever": 363,
           "best_ever_date": "2026-12-17",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-17|2027-03-26",
@@ -24362,13 +24375,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 505,
           "delta": 0,
           "best_ever": 505,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-17|2027-03-27",
@@ -24424,18 +24438,18 @@
           "dest": "MDE",
           "depart": "2027-03-17",
           "return": "2027-03-28",
-          "price": 601,
+          "price": 609,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:26Z",
+          "fetched_at": "2026-12-19T09:08:43Z",
           "stale": false,
           "error": null,
           "prev_price": 601,
-          "delta": 0,
+          "delta": 8,
           "best_ever": 539,
           "best_ever_date": "2026-11-24",
           "hit_target": false
@@ -24501,15 +24515,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:37:46Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:08:52Z",
+          "stale": false,
+          "error": null,
           "prev_price": 539,
           "delta": 0,
           "best_ever": 502,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-17|2027-03-29",
@@ -24565,22 +24578,21 @@
           "dest": "MDE",
           "depart": "2027-03-17",
           "return": "2027-03-30",
-          "price": 520,
+          "price": 576,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:08Z",
+          "stale": false,
+          "error": null,
           "prev_price": 520,
-          "delta": 0,
+          "delta": 56,
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-17|2027-03-30",
@@ -24636,22 +24648,21 @@
           "dest": "MDE",
           "depart": "2027-03-17",
           "return": "2027-03-31",
-          "price": 397,
+          "price": 431,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:41Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:20Z",
+          "stale": false,
+          "error": null,
           "prev_price": 397,
-          "delta": 0,
+          "delta": 34,
           "best_ever": 382,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-17|2027-03-31",
@@ -24722,7 +24733,7 @@
           "best_ever": 454,
           "best_ever_date": "2026-12-13",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-17|2027-04-01",
@@ -24793,7 +24804,7 @@
           "best_ever": 366,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-18|2027-03-25",
@@ -24865,7 +24876,7 @@
           "best_ever": 366,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-18|2027-03-26",
@@ -24936,7 +24947,7 @@
           "best_ever": 505,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-18|2027-03-27",
@@ -25000,13 +25011,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 607,
           "delta": 0,
           "best_ever": 515,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-18|2027-03-28",
@@ -25062,18 +25074,18 @@
           "dest": "MDE",
           "depart": "2027-03-18",
           "return": "2027-03-29",
-          "price": 580,
+          "price": 562,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:26Z",
+          "fetched_at": "2026-12-19T09:08:43Z",
           "stale": false,
           "error": null,
           "prev_price": 580,
-          "delta": 0,
+          "delta": -18,
           "best_ever": 502,
           "best_ever_date": "2026-12-03",
           "hit_target": false
@@ -25132,22 +25144,21 @@
           "dest": "MDE",
           "depart": "2027-03-18",
           "return": "2027-03-30",
-          "price": 520,
+          "price": 545,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:37:46Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:08:52Z",
+          "stale": false,
+          "error": null,
           "prev_price": 520,
-          "delta": 0,
+          "delta": 25,
           "best_ever": 505,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-18|2027-03-30",
@@ -25204,22 +25215,21 @@
           "dest": "MDE",
           "depart": "2027-03-18",
           "return": "2027-03-31",
-          "price": 397,
+          "price": 400,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:08Z",
+          "stale": false,
+          "error": null,
           "prev_price": 397,
-          "delta": 0,
+          "delta": 3,
           "best_ever": 368,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-18|2027-03-31",
@@ -25275,18 +25285,18 @@
           "dest": "MDE",
           "depart": "2027-03-18",
           "return": "2027-04-01",
-          "price": 529,
+          "price": 511,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:29:08Z",
+          "fetched_at": "2026-12-19T09:09:20Z",
           "stale": false,
           "error": null,
           "prev_price": 529,
-          "delta": 0,
+          "delta": -18,
           "best_ever": 505,
           "best_ever_date": "2026-12-01",
           "hit_target": false
@@ -25353,13 +25363,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:29:18Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 401,
           "delta": 0,
           "best_ever": 366,
           "best_ever_date": "2026-12-12",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-18|2027-04-02",
@@ -25430,7 +25441,7 @@
           "best_ever": 400,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-19|2027-03-26",
@@ -25502,7 +25513,7 @@
           "best_ever": 505,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-19|2027-03-27",
@@ -25573,7 +25584,7 @@
           "best_ever": 530,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-19|2027-03-28",
@@ -25637,13 +25648,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 554,
           "delta": 0,
           "best_ever": 486,
           "best_ever_date": "2026-12-09",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-19|2027-03-29",
@@ -25706,7 +25718,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:26Z",
+          "fetched_at": "2026-12-19T09:08:43Z",
           "stale": false,
           "error": null,
           "prev_price": 593,
@@ -25776,7 +25788,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:41Z",
+          "fetched_at": "2026-12-19T09:08:52Z",
           "stale": false,
           "error": null,
           "prev_price": 505,
@@ -25847,15 +25859,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:08Z",
+          "stale": false,
+          "error": null,
           "prev_price": 505,
           "delta": 0,
           "best_ever": 505,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-19|2027-04-01",
@@ -25911,22 +25922,21 @@
           "dest": "MDE",
           "depart": "2027-03-19",
           "return": "2027-04-02",
-          "price": 501,
+          "price": 502,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:38:41Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:20Z",
+          "stale": false,
+          "error": null,
           "prev_price": 501,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 416,
           "best_ever_date": "2026-12-09",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-19|2027-04-02",
@@ -25990,13 +26000,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:29:18Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 505,
           "delta": 0,
           "best_ever": 505,
           "best_ever_date": "2026-12-14",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-19|2027-04-03",
@@ -26067,7 +26078,7 @@
           "best_ever": 505,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-20|2027-03-27",
@@ -26139,7 +26150,7 @@
           "best_ever": 587,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-20|2027-03-28",
@@ -26210,7 +26221,7 @@
           "best_ever": 582,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-20|2027-03-29",
@@ -26274,13 +26285,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 601,
           "delta": 0,
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-20|2027-03-30",
@@ -26336,18 +26348,18 @@
           "dest": "MDE",
           "depart": "2027-03-20",
           "return": "2027-03-31",
-          "price": 505,
+          "price": 516,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:26Z",
+          "fetched_at": "2026-12-19T09:08:43Z",
           "stale": false,
           "error": null,
           "prev_price": 505,
-          "delta": 0,
+          "delta": 11,
           "best_ever": 478,
           "best_ever_date": "2026-11-29",
           "hit_target": false
@@ -26406,22 +26418,21 @@
           "dest": "MDE",
           "depart": "2027-03-20",
           "return": "2027-04-01",
-          "price": 505,
+          "price": 516,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:31:54Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:08:52Z",
+          "stale": false,
+          "error": null,
           "prev_price": 505,
-          "delta": 0,
+          "delta": 11,
           "best_ever": 505,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-20|2027-04-01",
@@ -26477,18 +26488,18 @@
           "dest": "MDE",
           "depart": "2027-03-20",
           "return": "2027-04-02",
-          "price": 505,
+          "price": 516,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 505,
-          "delta": 0,
+          "delta": 11,
           "best_ever": 479,
           "best_ever_date": "2026-12-12",
           "hit_target": false
@@ -26562,7 +26573,7 @@
           "best_ever": 505,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-20|2027-04-03",
@@ -26626,13 +26637,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:29:18Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 591,
           "delta": 0,
           "best_ever": 561,
           "best_ever_date": "2026-12-13",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-20|2027-04-04",
@@ -26703,7 +26715,7 @@
           "best_ever": 587,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-21|2027-03-28",
@@ -26760,22 +26772,21 @@
           "dest": "MDE",
           "depart": "2027-03-21",
           "return": "2027-03-29",
-          "price": 584,
+          "price": 573,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:36:16Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:03:55Z",
+          "stale": false,
+          "error": null,
           "prev_price": 584,
-          "delta": 0,
-          "best_ever": 579,
-          "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "delta": -11,
+          "best_ever": 573,
+          "best_ever_date": "2026-12-19",
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-21|2027-03-29",
@@ -26846,7 +26857,7 @@
           "best_ever": 505,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-21|2027-03-30",
@@ -26910,13 +26921,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-18T09:28:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 501,
           "delta": 0,
           "best_ever": 478,
           "best_ever_date": "2026-11-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-19T09:03:45Z"
         },
         {
           "key": "mde|JFK|MDE|2027-03-21|2027-03-31",
@@ -26979,7 +26991,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:26Z",
+          "fetched_at": "2026-12-19T09:08:43Z",
           "stale": false,
           "error": null,
           "prev_price": 505,
@@ -27050,15 +27062,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T14:14:31Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:08:52Z",
+          "stale": false,
+          "error": null,
           "prev_price": 505,
           "delta": 0,
           "best_ever": 479,
           "best_ever_date": "2026-12-12",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-21|2027-04-02",
@@ -27121,7 +27132,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:28:53Z",
+          "fetched_at": "2026-12-19T09:09:08Z",
           "stale": false,
           "error": null,
           "prev_price": 505,
@@ -27191,7 +27202,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T09:29:08Z",
+          "fetched_at": "2026-12-19T09:09:20Z",
           "stale": false,
           "error": null,
           "prev_price": 540,
@@ -27255,22 +27266,21 @@
           "dest": "MDE",
           "depart": "2027-03-21",
           "return": "2027-04-05",
-          "price": 539,
+          "price": 520,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:39:15Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-19T09:09:30Z",
+          "stale": false,
+          "error": null,
           "prev_price": 539,
-          "delta": 0,
+          "delta": -19,
           "best_ever": 505,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-18T09:23:12Z"
+          "hit_target": false
         },
         {
           "key": "mde|JFK|MDE|2027-03-21|2027-04-05",
@@ -27297,7 +27307,7 @@
         }
       ],
       "cheapest": {
-        "key": "mde|EWR|MDE|2027-03-17|2027-03-26",
+        "key": "mde|EWR|MDE|2027-03-10|2027-03-24",
         "price": 363
       }
     },
