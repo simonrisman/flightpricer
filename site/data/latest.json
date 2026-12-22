@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:19:11Z",
+  "generated_at": "2026-12-22T10:30:27Z",
   "currency": "USD",
   "routes": [
     {
@@ -56508,7 +56508,7 @@
         14,
         15
       ],
-      "last_success": "2026-12-22T01:47:36Z",
+      "last_success": "2026-12-22T10:29:26Z",
       "target_hits": 0,
       "searches": [
         {
@@ -56557,7 +56557,7 @@
           "best_ever": 653,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-17|2027-05-24",
@@ -56613,22 +56613,21 @@
           "dest": "CDG",
           "depart": "2027-05-17",
           "return": "2027-05-25",
-          "price": 702,
-          "airline": "Scandinavian Airlines",
-          "stops": 1,
-          "duration": "17h 25m",
-          "depart_time": "17:00",
-          "arrive_time": "10:25",
-          "google_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMTdqBRIDRVdScgUSA0NERxoaEgoyMDI3LTA1LTI1agUSA0NER3IFEgNFV1JCAQFIAZgBAQ==&hl=en&curr=USD",
-          "fetched_at": "2026-12-15T23:25:49Z",
-          "stale": true,
-          "error": "empty result",
+          "price": 657,
+          "airline": null,
+          "stops": null,
+          "duration": null,
+          "depart_time": null,
+          "arrive_time": null,
+          "google_url": "",
+          "fetched_at": "2026-12-22T10:26:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 702,
-          "delta": 0,
+          "delta": -45,
           "best_ever": 584,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-17|2027-05-25",
@@ -56692,13 +56691,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 717,
           "delta": 0,
           "best_ever": 603,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-17|2027-05-26",
@@ -56770,7 +56770,7 @@
           "best_ever": 767,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-17|2027-05-27",
@@ -56842,7 +56842,7 @@
           "best_ever": 779,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-17|2027-05-28",
@@ -56907,13 +56907,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:45:06Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 717,
           "delta": 0,
           "best_ever": 717,
           "best_ever_date": "2026-12-21",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-17|2027-05-29",
@@ -56985,7 +56986,7 @@
           "best_ever": 779,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-17|2027-05-30",
@@ -57057,7 +57058,7 @@
           "best_ever": 726,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-17|2027-05-31",
@@ -57114,22 +57115,21 @@
           "dest": "CDG",
           "depart": "2027-05-17",
           "return": "2027-06-01",
-          "price": 756,
+          "price": 716,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:20:26Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:29:26Z",
+          "stale": false,
+          "error": null,
           "prev_price": 756,
-          "delta": 0,
-          "best_ever": 756,
-          "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -40,
+          "best_ever": 716,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-17|2027-06-01",
@@ -57200,7 +57200,7 @@
           "best_ever": 584,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-18|2027-05-25",
@@ -57256,22 +57256,21 @@
           "dest": "CDG",
           "depart": "2027-05-18",
           "return": "2027-05-26",
-          "price": 677,
+          "price": 781,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:03Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:26:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 677,
-          "delta": 0,
+          "delta": 104,
           "best_ever": 603,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-18|2027-05-26",
@@ -57343,7 +57342,7 @@
           "best_ever": 767,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-18|2027-05-27",
@@ -57408,13 +57407,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 825,
           "delta": 0,
           "best_ever": 787,
           "best_ever_date": "2026-12-14",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-18|2027-05-28",
@@ -57484,7 +57484,7 @@
           "best_ever": 746,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-18|2027-05-29",
@@ -57540,22 +57540,21 @@
           "dest": "CDG",
           "depart": "2027-05-18",
           "return": "2027-05-30",
-          "price": 788,
+          "price": 826,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:19:05Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:28:25Z",
+          "stale": false,
+          "error": null,
           "prev_price": 788,
-          "delta": 0,
+          "delta": 38,
           "best_ever": 784,
           "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-18|2027-05-30",
@@ -57612,22 +57611,21 @@
           "dest": "CDG",
           "depart": "2027-05-18",
           "return": "2027-05-31",
-          "price": 785,
+          "price": 781,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T14:39:02Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:28:44Z",
+          "stale": false,
+          "error": null,
           "prev_price": 785,
-          "delta": 0,
+          "delta": -4,
           "best_ever": 726,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-18|2027-05-31",
@@ -57699,7 +57697,7 @@
           "best_ever": 761,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-18|2027-06-01",
@@ -57755,22 +57753,21 @@
           "dest": "CDG",
           "depart": "2027-05-18",
           "return": "2027-06-02",
-          "price": 833,
+          "price": 781,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:20:26Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:29:26Z",
+          "stale": false,
+          "error": null,
           "prev_price": 833,
-          "delta": 0,
-          "best_ever": 788,
-          "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -52,
+          "best_ever": 781,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-18|2027-06-02",
@@ -57842,7 +57839,7 @@
           "best_ever": 603,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-19|2027-05-26",
@@ -57898,22 +57895,21 @@
           "dest": "CDG",
           "depart": "2027-05-19",
           "return": "2027-05-27",
-          "price": 789,
+          "price": 718,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:03Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:26:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 789,
-          "delta": 0,
-          "best_ever": 767,
-          "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -71,
+          "best_ever": 718,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-19|2027-05-27",
@@ -57984,7 +57980,7 @@
           "best_ever": 779,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-19|2027-05-28",
@@ -58055,7 +58051,7 @@
           "best_ever": 746,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-19|2027-05-29",
@@ -58127,7 +58123,7 @@
           "best_ever": 779,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-19|2027-05-30",
@@ -58198,7 +58194,7 @@
           "best_ever": 726,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-19|2027-05-31",
@@ -58269,7 +58265,7 @@
           "best_ever": 767,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-19|2027-06-01",
@@ -58341,7 +58337,7 @@
           "best_ever": 788,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-19|2027-06-02",
@@ -58412,7 +58408,7 @@
           "best_ever": 787,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-19|2027-06-03",
@@ -58483,7 +58479,7 @@
           "best_ever": 806,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-20|2027-05-27",
@@ -58554,7 +58550,7 @@
           "best_ever": 806,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-20|2027-05-28",
@@ -58611,22 +58607,21 @@
           "dest": "CDG",
           "depart": "2027-05-20",
           "return": "2027-05-29",
-          "price": 716,
+          "price": 718,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T09:23:57Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 716,
-          "delta": 0,
+          "delta": 2,
           "best_ever": 716,
           "best_ever_date": "2026-12-19",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-20|2027-05-29",
@@ -58698,7 +58693,7 @@
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-20|2027-05-30",
@@ -58770,7 +58765,7 @@
           "best_ever": 716,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-20|2027-05-31",
@@ -58842,7 +58837,7 @@
           "best_ever": 756,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-20|2027-06-01",
@@ -58914,7 +58909,7 @@
           "best_ever": 762,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-20|2027-06-02",
@@ -58986,7 +58981,7 @@
           "best_ever": 806,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-20|2027-06-03",
@@ -59058,7 +59053,7 @@
           "best_ever": 808,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-20|2027-06-04",
@@ -59115,22 +59110,21 @@
           "dest": "CDG",
           "depart": "2027-05-21",
           "return": "2027-05-28",
-          "price": 848,
+          "price": 862,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:16:33Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:26:19Z",
+          "stale": false,
+          "error": null,
           "prev_price": 848,
-          "delta": 0,
+          "delta": 14,
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-21|2027-05-28",
@@ -59202,7 +59196,7 @@
           "best_ever": 834,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-21|2027-05-29",
@@ -59274,7 +59268,7 @@
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-21|2027-05-30",
@@ -59345,7 +59339,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-21|2027-05-31",
@@ -59417,7 +59411,7 @@
           "best_ever": 815,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-21|2027-06-01",
@@ -59472,22 +59466,21 @@
           "dest": "CDG",
           "depart": "2027-05-21",
           "return": "2027-06-02",
-          "price": 893,
+          "price": 812,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:19:05Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:28:25Z",
+          "stale": false,
+          "error": null,
           "prev_price": 893,
-          "delta": 0,
-          "best_ever": 893,
-          "best_ever_date": "2026-12-14",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -81,
+          "best_ever": 812,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-21|2027-06-02",
@@ -59559,7 +59552,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-21|2027-06-03",
@@ -59624,13 +59617,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:45:46Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 864,
           "delta": 0,
           "best_ever": 834,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-21|2027-06-04",
@@ -59701,7 +59695,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-21|2027-06-05",
@@ -59772,7 +59766,7 @@
           "best_ever": 834,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-22|2027-05-29",
@@ -59844,7 +59838,7 @@
           "best_ever": 835,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-22|2027-05-30",
@@ -59901,22 +59895,21 @@
           "dest": "CDG",
           "depart": "2027-05-22",
           "return": "2027-05-31",
-          "price": 846,
+          "price": 718,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:39Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 846,
-          "delta": 0,
-          "best_ever": 814,
-          "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -128,
+          "best_ever": 718,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-22|2027-05-31",
@@ -59973,22 +59966,21 @@
           "dest": "CDG",
           "depart": "2027-05-22",
           "return": "2027-06-01",
-          "price": 756,
+          "price": 716,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:18:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 756,
-          "delta": 0,
-          "best_ever": 756,
-          "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -40,
+          "best_ever": 716,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-22|2027-06-01",
@@ -60060,7 +60052,7 @@
           "best_ever": 762,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-22|2027-06-02",
@@ -60132,7 +60124,7 @@
           "best_ever": 806,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-22|2027-06-03",
@@ -60204,7 +60196,7 @@
           "best_ever": 808,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-22|2027-06-04",
@@ -60276,7 +60268,7 @@
           "best_ever": 808,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-22|2027-06-05",
@@ -60348,7 +60340,7 @@
           "best_ever": 758,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-22|2027-06-06",
@@ -60419,7 +60411,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-23|2027-05-30",
@@ -60484,13 +60476,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:38:23Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 825,
           "delta": 0,
           "best_ever": 825,
           "best_ever_date": "2026-12-21",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-23|2027-05-31",
@@ -60561,7 +60554,7 @@
           "best_ever": 756,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-23|2027-06-01",
@@ -60617,18 +60610,18 @@
           "dest": "CDG",
           "depart": "2027-05-23",
           "return": "2027-06-02",
-          "price": 825,
+          "price": 826,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T10:44:30Z",
+          "fetched_at": "2026-12-22T10:27:37Z",
           "stale": false,
           "error": null,
           "prev_price": 825,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 762,
           "best_ever_date": "2026-12-15",
           "hit_target": false
@@ -60702,7 +60695,7 @@
           "best_ever": 806,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-23|2027-06-03",
@@ -60774,7 +60767,7 @@
           "best_ever": 783,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-23|2027-06-04",
@@ -60845,7 +60838,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-23|2027-06-05",
@@ -60917,7 +60910,7 @@
           "best_ever": 758,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-23|2027-06-06",
@@ -60989,7 +60982,7 @@
           "best_ever": 846,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-23|2027-06-07",
@@ -61060,7 +61053,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-24|2027-05-31",
@@ -61131,7 +61124,7 @@
           "best_ever": 786,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-24|2027-06-01",
@@ -61195,13 +61188,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:38:41Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 717,
           "delta": 0,
           "best_ever": 717,
           "best_ever_date": "2026-12-21",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-24|2027-06-02",
@@ -61273,7 +61267,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-24|2027-06-03",
@@ -61345,7 +61339,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-24|2027-06-04",
@@ -61416,7 +61410,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-24|2027-06-05",
@@ -61488,7 +61482,7 @@
           "best_ever": 788,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-24|2027-06-06",
@@ -61560,7 +61554,7 @@
           "best_ever": 869,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-24|2027-06-07",
@@ -61632,7 +61626,7 @@
           "best_ever": 801,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-24|2027-06-08",
@@ -61704,7 +61698,7 @@
           "best_ever": 771,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-25|2027-06-01",
@@ -61775,7 +61769,7 @@
           "best_ever": 777,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-25|2027-06-02",
@@ -61846,7 +61840,7 @@
           "best_ever": 821,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-25|2027-06-03",
@@ -61903,22 +61897,21 @@
           "dest": "CDG",
           "depart": "2027-05-25",
           "return": "2027-06-04",
-          "price": 823,
+          "price": 831,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:18:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 823,
-          "delta": 0,
+          "delta": 8,
           "best_ever": 823,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-25|2027-06-04",
@@ -61990,7 +61983,7 @@
           "best_ever": 823,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-25|2027-06-05",
@@ -62062,7 +62055,7 @@
           "best_ever": 773,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-25|2027-06-06",
@@ -62133,7 +62126,7 @@
           "best_ever": 771,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-25|2027-06-07",
@@ -62205,7 +62198,7 @@
           "best_ever": 787,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-25|2027-06-08",
@@ -62261,22 +62254,21 @@
           "dest": "CDG",
           "depart": "2027-05-25",
           "return": "2027-06-09",
-          "price": 773,
+          "price": 779,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:20:26Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:29:26Z",
+          "stale": false,
+          "error": null,
           "prev_price": 773,
-          "delta": 0,
+          "delta": 6,
           "best_ever": 773,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-25|2027-06-09",
@@ -62347,7 +62339,7 @@
           "best_ever": 762,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-26|2027-06-02",
@@ -62403,22 +62395,21 @@
           "dest": "CDG",
           "depart": "2027-05-26",
           "return": "2027-06-03",
-          "price": 806,
+          "price": 725,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:03Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:26:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 806,
-          "delta": 0,
-          "best_ever": 806,
-          "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -81,
+          "best_ever": 725,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-26|2027-06-03",
@@ -62490,7 +62481,7 @@
           "best_ever": 808,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-26|2027-06-04",
@@ -62546,22 +62537,21 @@
           "dest": "CDG",
           "depart": "2027-05-26",
           "return": "2027-06-05",
-          "price": 808,
+          "price": 839,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:18:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 808,
-          "delta": 0,
+          "delta": 31,
           "best_ever": 808,
           "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-26|2027-06-05",
@@ -62633,7 +62623,7 @@
           "best_ever": 758,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-26|2027-06-06",
@@ -62704,7 +62694,7 @@
           "best_ever": 846,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-26|2027-06-07",
@@ -62775,7 +62765,7 @@
           "best_ever": 771,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-26|2027-06-08",
@@ -62847,7 +62837,7 @@
           "best_ever": 758,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-26|2027-06-09",
@@ -62919,7 +62909,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-26|2027-06-10",
@@ -62990,7 +62980,7 @@
           "best_ever": 848,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-27|2027-06-03",
@@ -63047,22 +63037,21 @@
           "dest": "CDG",
           "depart": "2027-05-27",
           "return": "2027-06-04",
-          "price": 856,
+          "price": 897,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:24:04Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:26:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 856,
-          "delta": 0,
+          "delta": 41,
           "best_ever": 834,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-27|2027-06-04",
@@ -63118,22 +63107,21 @@
           "dest": "CDG",
           "depart": "2027-05-27",
           "return": "2027-06-05",
-          "price": 853,
+          "price": 968,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T14:37:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 853,
-          "delta": 0,
+          "delta": 115,
           "best_ever": 833,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-27|2027-06-05",
@@ -63198,13 +63186,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 891,
           "delta": 0,
           "best_ever": 857,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-27|2027-06-06",
@@ -63276,7 +63265,7 @@
           "best_ever": 881,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-27|2027-06-07",
@@ -63348,7 +63337,7 @@
           "best_ever": 881,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-27|2027-06-08",
@@ -63420,7 +63409,7 @@
           "best_ever": 815,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-27|2027-06-09",
@@ -63492,7 +63481,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-27|2027-06-10",
@@ -63563,7 +63552,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-27|2027-06-11",
@@ -63634,7 +63623,7 @@
           "best_ever": 834,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-28|2027-06-04",
@@ -63706,7 +63695,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-28|2027-06-05",
@@ -63777,7 +63766,7 @@
           "best_ever": 857,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-28|2027-06-06",
@@ -63849,7 +63838,7 @@
           "best_ever": 895,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-28|2027-06-07",
@@ -63920,7 +63909,7 @@
           "best_ever": 895,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-28|2027-06-08",
@@ -63991,7 +63980,7 @@
           "best_ever": 815,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-28|2027-06-09",
@@ -64063,7 +64052,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-28|2027-06-10",
@@ -64135,7 +64124,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-28|2027-06-11",
@@ -64207,7 +64196,7 @@
           "best_ever": 861,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-28|2027-06-12",
@@ -64279,7 +64268,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-29|2027-06-05",
@@ -64351,7 +64340,7 @@
           "best_ever": 857,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-29|2027-06-06",
@@ -64422,7 +64411,7 @@
           "best_ever": 889,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-29|2027-06-07",
@@ -64493,7 +64482,7 @@
           "best_ever": 889,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-29|2027-06-08",
@@ -64564,7 +64553,7 @@
           "best_ever": 816,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-29|2027-06-09",
@@ -64636,7 +64625,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-29|2027-06-10",
@@ -64707,7 +64696,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-29|2027-06-11",
@@ -64763,22 +64752,21 @@
           "dest": "CDG",
           "depart": "2027-05-29",
           "return": "2027-06-12",
-          "price": 855,
+          "price": 838,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:19:58Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:29:02Z",
+          "stale": false,
+          "error": null,
           "prev_price": 855,
-          "delta": 0,
-          "best_ever": 855,
-          "best_ever_date": "2026-12-15",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -17,
+          "best_ever": 838,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-05-29|2027-06-12",
@@ -64850,7 +64838,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-29|2027-06-13",
@@ -64906,18 +64894,18 @@
           "dest": "CDG",
           "depart": "2027-05-30",
           "return": "2027-06-06",
-          "price": 923,
+          "price": 924,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T10:38:01Z",
+          "fetched_at": "2026-12-22T10:26:19Z",
           "stale": false,
           "error": null,
           "prev_price": 923,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 870,
           "best_ever_date": "2026-12-10",
           "hit_target": false
@@ -64992,7 +64980,7 @@
           "best_ever": 870,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-30|2027-06-07",
@@ -65063,7 +65051,7 @@
           "best_ever": 870,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-30|2027-06-08",
@@ -65127,13 +65115,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 878,
           "delta": 0,
           "best_ever": 829,
           "best_ever_date": "2026-12-10",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-30|2027-06-09",
@@ -65204,7 +65193,7 @@
           "best_ever": 829,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-30|2027-06-10",
@@ -65269,13 +65258,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:45:06Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 885,
           "delta": 0,
           "best_ever": 837,
           "best_ever_date": "2026-12-10",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-30|2027-06-11",
@@ -65346,7 +65336,7 @@
           "best_ever": 837,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-30|2027-06-12",
@@ -65418,7 +65408,7 @@
           "best_ever": 837,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-30|2027-06-13",
@@ -65490,7 +65480,7 @@
           "best_ever": 837,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-30|2027-06-14",
@@ -65562,7 +65552,7 @@
           "best_ever": 869,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-31|2027-06-07",
@@ -65632,7 +65622,7 @@
           "best_ever": 869,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-31|2027-06-08",
@@ -65704,7 +65694,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-31|2027-06-09",
@@ -65775,7 +65765,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-31|2027-06-10",
@@ -65847,7 +65837,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-31|2027-06-11",
@@ -65912,13 +65902,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:45:06Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 832,
           "delta": 0,
           "best_ever": 832,
           "best_ever_date": "2026-12-21",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-31|2027-06-12",
@@ -65990,7 +65981,7 @@
           "best_ever": 831,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-31|2027-06-13",
@@ -66062,7 +66053,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-31|2027-06-14",
@@ -66134,7 +66125,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-05-31|2027-06-15",
@@ -66206,7 +66197,7 @@
           "best_ever": 908,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-01|2027-06-08",
@@ -66277,7 +66268,7 @@
           "best_ever": 867,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-01|2027-06-09",
@@ -66348,7 +66339,7 @@
           "best_ever": 867,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-01|2027-06-10",
@@ -66419,7 +66410,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-01|2027-06-11",
@@ -66476,22 +66467,21 @@
           "dest": "CDG",
           "depart": "2027-06-01",
           "return": "2027-06-12",
-          "price": 889,
+          "price": 886,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:25:03Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:28:03Z",
+          "stale": false,
+          "error": null,
           "prev_price": 889,
-          "delta": 0,
+          "delta": -3,
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-01|2027-06-12",
@@ -66563,7 +66553,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-01|2027-06-13",
@@ -66635,7 +66625,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-01|2027-06-14",
@@ -66706,7 +66696,7 @@
           "best_ever": 912,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-01|2027-06-15",
@@ -66778,7 +66768,7 @@
           "best_ever": 868,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-01|2027-06-16",
@@ -66850,7 +66840,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-02|2027-06-09",
@@ -66922,7 +66912,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-02|2027-06-10",
@@ -66977,22 +66967,21 @@
           "dest": "CDG",
           "depart": "2027-06-02",
           "return": "2027-06-11",
-          "price": 845,
+          "price": 833,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:39Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 845,
-          "delta": 0,
-          "best_ever": 836,
-          "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -12,
+          "best_ever": 833,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-02|2027-06-11",
@@ -67057,13 +67046,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 832,
           "delta": 0,
           "best_ever": 832,
           "best_ever_date": "2026-12-21",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-02|2027-06-12",
@@ -67135,7 +67125,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-02|2027-06-13",
@@ -67207,7 +67197,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-02|2027-06-14",
@@ -67279,7 +67269,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-02|2027-06-15",
@@ -67351,7 +67341,7 @@
           "best_ever": 860,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-02|2027-06-16",
@@ -67423,7 +67413,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-02|2027-06-17",
@@ -67495,7 +67485,7 @@
           "best_ever": 878,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-03|2027-06-10",
@@ -67551,18 +67541,18 @@
           "dest": "CDG",
           "depart": "2027-06-03",
           "return": "2027-06-11",
-          "price": 882,
+          "price": 883,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T10:38:23Z",
+          "fetched_at": "2026-12-22T10:26:46Z",
           "stale": false,
           "error": null,
           "prev_price": 882,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 882,
           "best_ever_date": "2026-12-21",
           "hit_target": false
@@ -67621,22 +67611,21 @@
           "dest": "CDG",
           "depart": "2027-06-03",
           "return": "2027-06-12",
-          "price": 893,
+          "price": 883,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T14:37:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 893,
-          "delta": 0,
-          "best_ever": 886,
-          "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -10,
+          "best_ever": 883,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-03|2027-06-12",
@@ -67708,7 +67697,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-03|2027-06-13",
@@ -67780,7 +67769,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-03|2027-06-14",
@@ -67852,7 +67841,7 @@
           "best_ever": 919,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-03|2027-06-15",
@@ -67924,7 +67913,7 @@
           "best_ever": 910,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-03|2027-06-16",
@@ -67995,7 +67984,7 @@
           "best_ever": 878,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-03|2027-06-17",
@@ -68067,7 +68056,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-03|2027-06-18",
@@ -68139,7 +68128,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-04|2027-06-11",
@@ -68210,7 +68199,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-04|2027-06-12",
@@ -68267,18 +68256,18 @@
           "dest": "CDG",
           "depart": "2027-06-04",
           "return": "2027-06-13",
-          "price": 882,
+          "price": 883,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T10:38:41Z",
+          "fetched_at": "2026-12-22T10:27:14Z",
           "stale": false,
           "error": null,
           "prev_price": 882,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 882,
           "best_ever_date": "2026-12-21",
           "hit_target": false
@@ -68338,22 +68327,21 @@
           "dest": "CDG",
           "depart": "2027-06-04",
           "return": "2027-06-14",
-          "price": 881,
+          "price": 883,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T09:56:57Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 881,
-          "delta": 0,
+          "delta": 2,
           "best_ever": 881,
           "best_ever_date": "2026-12-17",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-04|2027-06-14",
@@ -68424,7 +68412,7 @@
           "best_ever": 920,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-04|2027-06-15",
@@ -68496,7 +68484,7 @@
           "best_ever": 910,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-04|2027-06-16",
@@ -68568,7 +68556,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-04|2027-06-17",
@@ -68640,7 +68628,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-04|2027-06-18",
@@ -68712,7 +68700,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-04|2027-06-19",
@@ -68784,7 +68772,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-05|2027-06-12",
@@ -68855,7 +68843,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-05|2027-06-13",
@@ -68911,22 +68899,21 @@
           "dest": "CDG",
           "depart": "2027-06-05",
           "return": "2027-06-14",
-          "price": 895,
+          "price": 883,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:39Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 895,
-          "delta": 0,
-          "best_ever": 886,
-          "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -12,
+          "best_ever": 883,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-05|2027-06-14",
@@ -68991,13 +68978,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 920,
           "delta": 0,
           "best_ever": 920,
           "best_ever_date": "2026-12-21",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-05|2027-06-15",
@@ -69069,7 +69057,7 @@
           "best_ever": 910,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-05|2027-06-16",
@@ -69141,7 +69129,7 @@
           "best_ever": 878,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-05|2027-06-17",
@@ -69213,7 +69201,7 @@
           "best_ever": 881,
           "best_ever_date": "2026-12-17",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-05|2027-06-18",
@@ -69284,7 +69272,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-05|2027-06-19",
@@ -69356,7 +69344,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-05|2027-06-20",
@@ -69413,22 +69401,21 @@
           "dest": "CDG",
           "depart": "2027-06-06",
           "return": "2027-06-13",
-          "price": 845,
+          "price": 833,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:16:33Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:26:19Z",
+          "stale": false,
+          "error": null,
           "prev_price": 845,
-          "delta": 0,
-          "best_ever": 836,
-          "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -12,
+          "best_ever": 833,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-06|2027-06-13",
@@ -69500,7 +69487,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-06|2027-06-14",
@@ -69572,7 +69559,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-06|2027-06-15",
@@ -69643,7 +69630,7 @@
           "best_ever": 824,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-06|2027-06-16",
@@ -69714,7 +69701,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-06|2027-06-17",
@@ -69785,7 +69772,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-06|2027-06-18",
@@ -69842,22 +69829,21 @@
           "dest": "CDG",
           "depart": "2027-06-06",
           "return": "2027-06-19",
-          "price": 845,
+          "price": 833,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:19:31Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:28:44Z",
+          "stale": false,
+          "error": null,
           "prev_price": 845,
-          "delta": 0,
-          "best_ever": 836,
-          "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -12,
+          "best_ever": 833,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-06|2027-06-19",
@@ -69929,7 +69915,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-06|2027-06-20",
@@ -70001,7 +69987,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-06|2027-06-21",
@@ -70073,7 +70059,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-07|2027-06-14",
@@ -70144,7 +70130,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-07|2027-06-15",
@@ -70200,22 +70186,21 @@
           "dest": "CDG",
           "depart": "2027-06-07",
           "return": "2027-06-16",
-          "price": 877,
+          "price": 825,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:39Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 877,
-          "delta": 0,
-          "best_ever": 859,
-          "best_ever_date": "2026-12-03",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -52,
+          "best_ever": 825,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-07|2027-06-16",
@@ -70287,7 +70272,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-07|2027-06-17",
@@ -70359,7 +70344,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-07|2027-06-18",
@@ -70416,22 +70401,21 @@
           "dest": "CDG",
           "depart": "2027-06-07",
           "return": "2027-06-19",
-          "price": 845,
+          "price": 833,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:19:05Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:28:25Z",
+          "stale": false,
+          "error": null,
           "prev_price": 845,
-          "delta": 0,
-          "best_ever": 836,
-          "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -12,
+          "best_ever": 833,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-07|2027-06-19",
@@ -70502,7 +70486,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-07|2027-06-20",
@@ -70574,7 +70558,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-07|2027-06-21",
@@ -70646,7 +70630,7 @@
           "best_ever": 828,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-07|2027-06-22",
@@ -70718,7 +70702,7 @@
           "best_ever": 912,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-08|2027-06-15",
@@ -70790,7 +70774,7 @@
           "best_ever": 868,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-08|2027-06-16",
@@ -70862,7 +70846,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-08|2027-06-17",
@@ -70934,7 +70918,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-08|2027-06-18",
@@ -70999,13 +70983,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:48Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 885,
           "delta": 0,
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-08|2027-06-19",
@@ -71069,13 +71054,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:45:06Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 885,
           "delta": 0,
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-08|2027-06-20",
@@ -71147,7 +71133,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-08|2027-06-21",
@@ -71219,7 +71205,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-08|2027-06-22",
@@ -71290,7 +71276,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-08|2027-06-23",
@@ -71362,7 +71348,7 @@
           "best_ever": 857,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-09|2027-06-16",
@@ -71433,7 +71419,7 @@
           "best_ever": 867,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-09|2027-06-17",
@@ -71490,22 +71476,21 @@
           "dest": "CDG",
           "depart": "2027-06-09",
           "return": "2027-06-18",
-          "price": 887,
+          "price": 886,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:39Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 887,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-09|2027-06-18",
@@ -71577,7 +71562,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-09|2027-06-19",
@@ -71642,13 +71627,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:48Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 857,
           "delta": 0,
           "best_ever": 857,
           "best_ever_date": "2026-12-15",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-09|2027-06-20",
@@ -71720,7 +71706,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-09|2027-06-21",
@@ -71791,7 +71777,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-09|2027-06-22",
@@ -71863,7 +71849,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-09|2027-06-23",
@@ -71934,7 +71920,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-09|2027-06-24",
@@ -72006,7 +71992,7 @@
           "best_ever": 918,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-10|2027-06-17",
@@ -72078,7 +72064,7 @@
           "best_ever": 925,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-10|2027-06-18",
@@ -72150,7 +72136,7 @@
           "best_ever": 925,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-10|2027-06-19",
@@ -72222,7 +72208,7 @@
           "best_ever": 925,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-10|2027-06-20",
@@ -72293,7 +72279,7 @@
           "best_ever": 917,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-10|2027-06-21",
@@ -72365,7 +72351,7 @@
           "best_ever": 917,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-10|2027-06-22",
@@ -72437,7 +72423,7 @@
           "best_ever": 917,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-10|2027-06-23",
@@ -72494,22 +72480,21 @@
           "dest": "CDG",
           "depart": "2027-06-10",
           "return": "2027-06-24",
-          "price": 931,
+          "price": 929,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:19:58Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:29:02Z",
+          "stale": false,
+          "error": null,
           "prev_price": 931,
-          "delta": 0,
+          "delta": -2,
           "best_ever": 917,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-10|2027-06-24",
@@ -72581,7 +72566,7 @@
           "best_ever": 925,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-10|2027-06-25",
@@ -72653,7 +72638,7 @@
           "best_ever": 925,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-11|2027-06-18",
@@ -72725,7 +72710,7 @@
           "best_ever": 925,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-11|2027-06-19",
@@ -72790,13 +72775,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 936,
           "delta": 0,
           "best_ever": 925,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-11|2027-06-20",
@@ -72868,7 +72854,7 @@
           "best_ever": 917,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-11|2027-06-21",
@@ -72925,22 +72911,21 @@
           "dest": "CDG",
           "depart": "2027-06-11",
           "return": "2027-06-22",
-          "price": 928,
+          "price": 930,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T14:38:27Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:28:03Z",
+          "stale": false,
+          "error": null,
           "prev_price": 928,
-          "delta": 0,
+          "delta": 2,
           "best_ever": 917,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-11|2027-06-22",
@@ -73012,7 +72997,7 @@
           "best_ever": 917,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-11|2027-06-23",
@@ -73083,7 +73068,7 @@
           "best_ever": 917,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-11|2027-06-24",
@@ -73155,7 +73140,7 @@
           "best_ever": 925,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-11|2027-06-25",
@@ -73227,7 +73212,7 @@
           "best_ever": 962,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-11|2027-06-26",
@@ -73284,22 +73269,21 @@
           "dest": "CDG",
           "depart": "2027-06-12",
           "return": "2027-06-19",
-          "price": 904,
+          "price": 890,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:16:33Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:26:19Z",
+          "stale": false,
+          "error": null,
           "prev_price": 904,
-          "delta": 0,
-          "best_ever": 891,
-          "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -14,
+          "best_ever": 890,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-12|2027-06-19",
@@ -73371,7 +73355,7 @@
           "best_ever": 891,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-12|2027-06-20",
@@ -73442,7 +73426,7 @@
           "best_ever": 883,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-12|2027-06-21",
@@ -73513,7 +73497,7 @@
           "best_ever": 883,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-12|2027-06-22",
@@ -73585,7 +73569,7 @@
           "best_ever": 883,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-12|2027-06-23",
@@ -73657,7 +73641,7 @@
           "best_ever": 883,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-12|2027-06-24",
@@ -73728,7 +73712,7 @@
           "best_ever": 891,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-12|2027-06-25",
@@ -73799,7 +73783,7 @@
           "best_ever": 929,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-12|2027-06-26",
@@ -73871,7 +73855,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-12|2027-06-27",
@@ -73943,7 +73927,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-13|2027-06-20",
@@ -73999,22 +73983,21 @@
           "dest": "CDG",
           "depart": "2027-06-13",
           "return": "2027-06-21",
-          "price": 881,
+          "price": 883,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:03Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:26:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 881,
-          "delta": 0,
+          "delta": 2,
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-13|2027-06-21",
@@ -74085,7 +74068,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-13|2027-06-22",
@@ -74141,22 +74124,21 @@
           "dest": "CDG",
           "depart": "2027-06-13",
           "return": "2027-06-23",
-          "price": 881,
+          "price": 878,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:18:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 881,
-          "delta": 0,
+          "delta": -3,
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-13|2027-06-23",
@@ -74221,13 +74203,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:48Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 878,
           "delta": 0,
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-13|2027-06-24",
@@ -74299,7 +74282,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-13|2027-06-25",
@@ -74371,7 +74354,7 @@
           "best_ever": 911,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-13|2027-06-26",
@@ -74443,7 +74426,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-13|2027-06-27",
@@ -74500,22 +74483,21 @@
           "dest": "CDG",
           "depart": "2027-06-13",
           "return": "2027-06-28",
-          "price": 906,
+          "price": 883,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:20:26Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:29:26Z",
+          "stale": false,
+          "error": null,
           "prev_price": 906,
-          "delta": 0,
-          "best_ever": 886,
-          "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -23,
+          "best_ever": 883,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-13|2027-06-28",
@@ -74587,7 +74569,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-14|2027-06-21",
@@ -74658,7 +74640,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-14|2027-06-22",
@@ -74730,7 +74712,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-14|2027-06-23",
@@ -74801,7 +74783,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-14|2027-06-24",
@@ -74872,7 +74854,7 @@
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-14|2027-06-25",
@@ -74944,7 +74926,7 @@
           "best_ever": 911,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-14|2027-06-26",
@@ -75016,7 +74998,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-14|2027-06-27",
@@ -75088,7 +75070,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-14|2027-06-28",
@@ -75159,7 +75141,7 @@
           "best_ever": 883,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-14|2027-06-29",
@@ -75230,7 +75212,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-15|2027-06-22",
@@ -75301,7 +75283,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-15|2027-06-23",
@@ -75373,7 +75355,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-15|2027-06-24",
@@ -75437,13 +75419,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 885,
           "delta": 0,
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-15|2027-06-25",
@@ -75515,7 +75498,7 @@
           "best_ever": 911,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-15|2027-06-26",
@@ -75586,7 +75569,7 @@
           "best_ever": 929,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-15|2027-06-27",
@@ -75657,7 +75640,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-15|2027-06-28",
@@ -75729,7 +75712,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-15|2027-06-29",
@@ -75800,7 +75783,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-15|2027-06-30",
@@ -75872,7 +75855,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-16|2027-06-23",
@@ -75943,7 +75926,7 @@
           "best_ever": 866,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-16|2027-06-24",
@@ -75999,22 +75982,21 @@
           "dest": "CDG",
           "depart": "2027-06-16",
           "return": "2027-06-25",
-          "price": 888,
+          "price": 886,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:39Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 888,
-          "delta": 0,
+          "delta": -2,
           "best_ever": 874,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-16|2027-06-25",
@@ -76086,7 +76068,7 @@
           "best_ever": 911,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-16|2027-06-26",
@@ -76158,7 +76140,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-16|2027-06-27",
@@ -76230,7 +76212,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-16|2027-06-28",
@@ -76301,7 +76283,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-16|2027-06-29",
@@ -76373,7 +76355,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-16|2027-06-30",
@@ -76445,7 +76427,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-16|2027-07-01",
@@ -76517,7 +76499,7 @@
           "best_ever": 917,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-17|2027-06-24",
@@ -76574,22 +76556,21 @@
           "dest": "CDG",
           "depart": "2027-06-17",
           "return": "2027-06-25",
-          "price": 938,
+          "price": 940,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:31Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 938,
-          "delta": 0,
+          "delta": 2,
           "best_ever": 925,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-17|2027-06-25",
@@ -76660,7 +76641,7 @@
           "best_ever": 962,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-17|2027-06-26",
@@ -76732,7 +76713,7 @@
           "best_ever": 991,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-17|2027-06-27",
@@ -76804,7 +76785,7 @@
           "best_ever": 930,
           "best_ever_date": "2026-12-17",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-17|2027-06-28",
@@ -76876,7 +76857,7 @@
           "best_ever": 934,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-17|2027-06-29",
@@ -76948,7 +76929,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-17|2027-06-30",
@@ -77019,7 +77000,7 @@
           "best_ever": 935,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-17|2027-07-01",
@@ -77091,7 +77072,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-17|2027-07-02",
@@ -77163,7 +77144,7 @@
           "best_ever": 925,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-18|2027-06-25",
@@ -77234,7 +77215,7 @@
           "best_ever": 962,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-18|2027-06-26",
@@ -77289,22 +77270,21 @@
           "dest": "CDG",
           "depart": "2027-06-18",
           "return": "2027-06-27",
-          "price": 1033,
+          "price": 959,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:58Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:30Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1033,
-          "delta": 0,
-          "best_ever": 963,
-          "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -74,
+          "best_ever": 959,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-18|2027-06-27",
@@ -77369,13 +77349,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:42Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 932,
           "delta": 0,
           "best_ever": 932,
           "best_ever_date": "2026-12-21",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-18|2027-06-28",
@@ -77446,7 +77427,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-18|2027-06-29",
@@ -77503,22 +77484,21 @@
           "dest": "CDG",
           "depart": "2027-06-18",
           "return": "2027-06-30",
-          "price": 983,
+          "price": 959,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:19:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:28:36Z",
+          "stale": false,
+          "error": null,
           "prev_price": 983,
-          "delta": 0,
-          "best_ever": 963,
-          "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -24,
+          "best_ever": 959,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-18|2027-06-30",
@@ -77590,7 +77570,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-18|2027-07-01",
@@ -77661,7 +77641,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-18|2027-07-02",
@@ -77731,7 +77711,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-18|2027-07-03",
@@ -77803,7 +77783,7 @@
           "best_ever": 962,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-19|2027-06-26",
@@ -77875,7 +77855,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-19|2027-06-27",
@@ -77946,7 +77926,7 @@
           "best_ever": 934,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-19|2027-06-28",
@@ -78018,7 +77998,7 @@
           "best_ever": 935,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-19|2027-06-29",
@@ -78088,7 +78068,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-19|2027-06-30",
@@ -78160,7 +78140,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-19|2027-07-01",
@@ -78231,7 +78211,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-19|2027-07-02",
@@ -78302,7 +78282,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-19|2027-07-03",
@@ -78374,7 +78354,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-19|2027-07-04",
@@ -78438,13 +78418,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:38:14Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 960,
           "delta": 0,
           "best_ever": 934,
           "best_ever_date": "2026-12-12",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-20|2027-06-27",
@@ -78500,22 +78481,21 @@
           "dest": "CDG",
           "depart": "2027-06-20",
           "return": "2027-06-28",
-          "price": 906,
+          "price": 883,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:31Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 906,
-          "delta": 0,
-          "best_ever": 886,
-          "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -23,
+          "best_ever": 883,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-20|2027-06-28",
@@ -78586,7 +78566,7 @@
           "best_ever": 881,
           "best_ever_date": "2026-12-17",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-20|2027-06-29",
@@ -78658,7 +78638,7 @@
           "best_ever": 881,
           "best_ever_date": "2026-12-17",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-20|2027-06-30",
@@ -78729,7 +78709,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-20|2027-07-01",
@@ -78800,7 +78780,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-20|2027-07-02",
@@ -78872,7 +78852,7 @@
           "best_ever": 934,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-20|2027-07-03",
@@ -78929,22 +78909,21 @@
           "dest": "CDG",
           "depart": "2027-06-20",
           "return": "2027-07-04",
-          "price": 1059,
+          "price": 1053,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T14:39:29Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:29:18Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1059,
-          "delta": 0,
+          "delta": -6,
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-20|2027-07-04",
@@ -79016,7 +78995,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-20|2027-07-05",
@@ -79072,22 +79051,21 @@
           "dest": "CDG",
           "depart": "2027-06-21",
           "return": "2027-06-28",
-          "price": 906,
+          "price": 942,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:16:52Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:26:38Z",
+          "stale": false,
+          "error": null,
           "prev_price": 906,
-          "delta": 0,
+          "delta": 36,
           "best_ever": 886,
           "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-21|2027-06-28",
@@ -79159,7 +79137,7 @@
           "best_ever": 906,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-21|2027-06-29",
@@ -79230,7 +79208,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-21|2027-06-30",
@@ -79302,7 +79280,7 @@
           "best_ever": 883,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-21|2027-07-01",
@@ -79373,7 +79351,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-21|2027-07-02",
@@ -79444,7 +79422,7 @@
           "best_ever": 934,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-21|2027-07-03",
@@ -79515,7 +79493,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-21|2027-07-04",
@@ -79587,7 +79565,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-21|2027-07-05",
@@ -79659,7 +79637,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-21|2027-07-06",
@@ -79716,22 +79694,21 @@
           "dest": "CDG",
           "depart": "2027-06-22",
           "return": "2027-06-29",
-          "price": 933,
+          "price": 909,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:16:52Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:26:38Z",
+          "stale": false,
+          "error": null,
           "prev_price": 933,
-          "delta": 0,
-          "best_ever": 913,
-          "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -24,
+          "best_ever": 909,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-22|2027-06-29",
@@ -79803,7 +79780,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-22|2027-06-30",
@@ -79875,7 +79852,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-22|2027-07-01",
@@ -79946,7 +79923,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-22|2027-07-02",
@@ -80003,22 +79980,21 @@
           "dest": "CDG",
           "depart": "2027-06-22",
           "return": "2027-07-03",
-          "price": 1052,
+          "price": 1016,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:25:07Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:28:15Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1052,
-          "delta": 0,
+          "delta": -36,
           "best_ever": 934,
           "best_ever_date": "2026-12-12",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-22|2027-07-03",
@@ -80090,7 +80066,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-22|2027-07-04",
@@ -80161,7 +80137,7 @@
           "best_ever": 995,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-22|2027-07-05",
@@ -80233,7 +80209,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-22|2027-07-06",
@@ -80304,7 +80280,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-22|2027-07-07",
@@ -80376,7 +80352,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-23|2027-06-30",
@@ -80447,7 +80423,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-23|2027-07-01",
@@ -80503,22 +80479,21 @@
           "dest": "CDG",
           "depart": "2027-06-23",
           "return": "2027-07-02",
-          "price": 933,
+          "price": 909,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:17:58Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:27:30Z",
+          "stale": false,
+          "error": null,
           "prev_price": 933,
-          "delta": 0,
-          "best_ever": 913,
-          "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -24,
+          "best_ever": 909,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-23|2027-07-02",
@@ -80590,7 +80565,7 @@
           "best_ever": 934,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-23|2027-07-03",
@@ -80662,7 +80637,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-23|2027-07-04",
@@ -80733,7 +80708,7 @@
           "best_ever": 995,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-23|2027-07-05",
@@ -80805,7 +80780,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-23|2027-07-06",
@@ -80877,7 +80852,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-23|2027-07-07",
@@ -80949,7 +80924,7 @@
           "best_ever": 913,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-23|2027-07-08",
@@ -81006,22 +80981,21 @@
           "dest": "CDG",
           "depart": "2027-06-24",
           "return": "2027-07-01",
-          "price": 983,
+          "price": 959,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T23:16:52Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T10:26:38Z",
+          "stale": false,
+          "error": null,
           "prev_price": 983,
-          "delta": 0,
-          "best_ever": 963,
-          "best_ever_date": "2026-12-10",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "delta": -24,
+          "best_ever": 959,
+          "best_ever_date": "2026-12-22",
+          "hit_target": false
         },
         {
           "key": "par|JFK|CDG|2027-06-24|2027-07-01",
@@ -81092,7 +81066,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-24|2027-07-02",
@@ -81156,13 +81130,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:44:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1065,
           "delta": 0,
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-24|2027-07-03",
@@ -81234,7 +81209,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-24|2027-07-04",
@@ -81299,13 +81274,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T10:45:00Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1058,
           "delta": 0,
           "best_ever": 985,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-24|2027-07-05",
@@ -81376,7 +81352,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-24|2027-07-06",
@@ -81447,7 +81423,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-24|2027-07-07",
@@ -81519,7 +81495,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-24|2027-07-08",
@@ -81590,7 +81566,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-24|2027-07-09",
@@ -81661,7 +81637,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-25|2027-07-02",
@@ -81733,7 +81709,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-25|2027-07-03",
@@ -81804,7 +81780,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-25|2027-07-04",
@@ -81875,7 +81851,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-25|2027-07-05",
@@ -81947,7 +81923,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-25|2027-07-06",
@@ -82019,7 +81995,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-25|2027-07-07",
@@ -82091,7 +82067,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-25|2027-07-08",
@@ -82163,7 +82139,7 @@
           "best_ever": 963,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-25|2027-07-09",
@@ -82235,7 +82211,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T10:38:01Z"
+          "last_attempt_at": "2026-12-22T10:20:16Z"
         },
         {
           "key": "par|JFK|CDG|2027-06-25|2027-07-10",
