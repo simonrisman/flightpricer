@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:25:49Z",
+  "generated_at": "2026-12-22T01:37:23Z",
   "currency": "USD",
   "routes": [
     {
@@ -27187,7 +27187,7 @@
         14,
         15
       ],
-      "last_success": "2026-12-21T21:59:04Z",
+      "last_success": "2026-12-22T01:36:43Z",
       "target_hits": 0,
       "searches": [
         {
@@ -27260,7 +27260,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-01|2027-04-09",
@@ -27331,7 +27331,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-01|2027-04-10",
@@ -27396,13 +27396,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:03Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 949,
           "delta": 0,
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-01|2027-04-11",
@@ -27459,22 +27460,21 @@
           "dest": "EZE",
           "depart": "2027-04-01",
           "return": "2027-04-11",
-          "price": 949,
+          "price": 1041,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:20Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:07Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
-          "delta": 0,
+          "delta": 92,
           "best_ever": 858,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|LGA|EZE|2027-04-01|2027-04-11",
@@ -27569,7 +27569,7 @@
           "best_ever": 777,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-01|2027-04-13",
@@ -27641,7 +27641,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-01|2027-04-14",
@@ -27713,7 +27713,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-01|2027-04-15",
@@ -27784,7 +27784,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-01|2027-04-16",
@@ -27856,7 +27856,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-02|2027-04-09",
@@ -27928,7 +27928,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-02|2027-04-10",
@@ -27999,7 +27999,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-02|2027-04-11",
@@ -28070,7 +28070,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-02|2027-04-12",
@@ -28134,13 +28134,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 949,
           "delta": 0,
           "best_ever": 855,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-04-02|2027-04-12",
@@ -28235,7 +28236,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-02|2027-04-14",
@@ -28307,7 +28308,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-02|2027-04-15",
@@ -28371,15 +28372,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:09:00Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:33Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 855,
           "best_ever_date": "2026-12-02",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-02|2027-04-16",
@@ -28451,7 +28451,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-02|2027-04-17",
@@ -28522,7 +28522,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-03|2027-04-10",
@@ -28594,7 +28594,7 @@
           "best_ever": 865,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-03|2027-04-11",
@@ -28666,7 +28666,7 @@
           "best_ever": 868,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-03|2027-04-12",
@@ -28738,7 +28738,7 @@
           "best_ever": 865,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-03|2027-04-13",
@@ -28810,7 +28810,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-03|2027-04-14",
@@ -28882,7 +28882,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-03|2027-04-15",
@@ -28953,7 +28953,7 @@
           "best_ever": 865,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-03|2027-04-16",
@@ -29025,7 +29025,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-03|2027-04-17",
@@ -29081,22 +29081,21 @@
           "dest": "EZE",
           "depart": "2027-04-03",
           "return": "2027-04-17",
-          "price": 1142,
+          "price": 1025,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T23:01:02Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:56Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1142,
-          "delta": 0,
+          "delta": -117,
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-03|2027-04-18",
@@ -29167,7 +29166,7 @@
           "best_ever": 926,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-04|2027-04-11",
@@ -29223,22 +29222,21 @@
           "dest": "EZE",
           "depart": "2027-04-04",
           "return": "2027-04-11",
-          "price": 1171,
+          "price": 949,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:05:52Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:32:44Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1171,
-          "delta": 0,
+          "delta": -222,
           "best_ever": 858,
           "best_ever_date": "2026-11-30",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-04|2027-04-12",
@@ -29310,7 +29308,7 @@
           "best_ever": 858,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-04|2027-04-13",
@@ -29382,7 +29380,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-04|2027-04-14",
@@ -29454,7 +29452,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-04|2027-04-15",
@@ -29526,7 +29524,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-04|2027-04-16",
@@ -29598,7 +29596,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-04|2027-04-17",
@@ -29670,7 +29668,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-04|2027-04-18",
@@ -29727,22 +29725,21 @@
           "dest": "EZE",
           "depart": "2027-04-04",
           "return": "2027-04-18",
-          "price": 1146,
+          "price": 1008,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:09:38Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:56Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1146,
-          "delta": 0,
+          "delta": -138,
           "best_ever": 886,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-04|2027-04-19",
@@ -29807,13 +29804,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:27:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 959,
           "delta": 0,
           "best_ever": 886,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-05|2027-04-12",
@@ -29885,7 +29883,7 @@
           "best_ever": 777,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-05|2027-04-13",
@@ -29949,15 +29947,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:06:15Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:27:06Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-05|2027-04-14",
@@ -30029,7 +30026,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-05|2027-04-15",
@@ -30101,7 +30098,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-05|2027-04-16",
@@ -30172,7 +30169,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-05|2027-04-17",
@@ -30228,22 +30225,21 @@
           "dest": "EZE",
           "depart": "2027-04-05",
           "return": "2027-04-17",
-          "price": 980,
+          "price": 949,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:15:41Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:58Z",
+          "stale": false,
+          "error": null,
           "prev_price": 980,
-          "delta": 0,
+          "delta": -31,
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-05|2027-04-18",
@@ -30307,15 +30303,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:09:00Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:33Z",
+          "stale": false,
+          "error": null,
           "prev_price": 980,
           "delta": 0,
           "best_ever": 855,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-05|2027-04-19",
@@ -30387,7 +30382,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-05|2027-04-20",
@@ -30459,7 +30454,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-06|2027-04-13",
@@ -30531,7 +30526,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-06|2027-04-14",
@@ -30603,7 +30598,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-06|2027-04-15",
@@ -30668,13 +30663,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:03Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 949,
           "delta": 0,
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-06|2027-04-16",
@@ -30745,7 +30741,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-06|2027-04-17",
@@ -30817,7 +30813,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-06|2027-04-18",
@@ -30888,7 +30884,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-06|2027-04-19",
@@ -30960,7 +30956,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-06|2027-04-20",
@@ -31032,7 +31028,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-06|2027-04-21",
@@ -31096,15 +31092,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:10:10Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:29:26Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-07|2027-04-14",
@@ -31176,7 +31171,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-07|2027-04-15",
@@ -31248,7 +31243,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-07|2027-04-16",
@@ -31319,7 +31314,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-07|2027-04-17",
@@ -31391,7 +31386,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-07|2027-04-18",
@@ -31463,7 +31458,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-07|2027-04-19",
@@ -31526,15 +31521,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:08:21Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:58Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-07|2027-04-20",
@@ -31605,7 +31599,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-07|2027-04-21",
@@ -31676,7 +31670,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-07|2027-04-22",
@@ -31748,7 +31742,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-08|2027-04-15",
@@ -31820,7 +31814,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-08|2027-04-16",
@@ -31891,7 +31885,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-08|2027-04-17",
@@ -31956,13 +31950,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:03Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 949,
           "delta": 0,
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-08|2027-04-18",
@@ -32033,7 +32028,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-04-08|2027-04-18",
@@ -32113,22 +32108,21 @@
           "dest": "EZE",
           "depart": "2027-04-08",
           "return": "2027-04-19",
-          "price": 949,
+          "price": 889,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:50Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:32Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
-          "delta": 0,
+          "delta": -60,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-08|2027-04-20",
@@ -32200,7 +32194,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-08|2027-04-21",
@@ -32272,7 +32266,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-08|2027-04-22",
@@ -32343,7 +32337,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-08|2027-04-23",
@@ -32415,7 +32409,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-09|2027-04-16",
@@ -32486,7 +32480,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-09|2027-04-17",
@@ -32557,7 +32551,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-09|2027-04-18",
@@ -32629,7 +32623,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-09|2027-04-19",
@@ -32700,7 +32694,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-04-09|2027-04-19",
@@ -32794,7 +32788,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-09|2027-04-21",
@@ -32866,7 +32860,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-09|2027-04-22",
@@ -32938,7 +32932,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-09|2027-04-23",
@@ -33009,7 +33003,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-09|2027-04-24",
@@ -33081,7 +33075,7 @@
           "best_ever": 777,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-10|2027-04-17",
@@ -33152,7 +33146,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-10|2027-04-18",
@@ -33223,7 +33217,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-10|2027-04-19",
@@ -33280,22 +33274,21 @@
           "dest": "EZE",
           "depart": "2027-04-10",
           "return": "2027-04-19",
-          "price": 889,
+          "price": 949,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T22:58:46Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:33:35Z",
+          "stale": false,
+          "error": null,
           "prev_price": 889,
-          "delta": 0,
+          "delta": 60,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-10|2027-04-20",
@@ -33351,22 +33344,21 @@
           "dest": "EZE",
           "depart": "2027-04-10",
           "return": "2027-04-20",
-          "price": 889,
+          "price": 949,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:17:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:07Z",
+          "stale": false,
+          "error": null,
           "prev_price": 889,
-          "delta": 0,
+          "delta": 60,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-10|2027-04-21",
@@ -33438,7 +33430,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-10|2027-04-22",
@@ -33510,7 +33502,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-10|2027-04-23",
@@ -33567,22 +33559,21 @@
           "dest": "EZE",
           "depart": "2027-04-10",
           "return": "2027-04-23",
-          "price": 1041,
+          "price": 942,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:09:00Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:33Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1041,
-          "delta": 0,
+          "delta": -99,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-10|2027-04-24",
@@ -33638,22 +33629,21 @@
           "dest": "EZE",
           "depart": "2027-04-10",
           "return": "2027-04-24",
-          "price": 1139,
+          "price": 949,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:09:38Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:56Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1139,
-          "delta": 0,
+          "delta": -190,
           "best_ever": 777,
           "best_ever_date": "2026-11-30",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-10|2027-04-25",
@@ -33725,7 +33715,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-11|2027-04-18",
@@ -33797,7 +33787,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-11|2027-04-19",
@@ -33869,7 +33859,7 @@
           "best_ever": 806,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-11|2027-04-20",
@@ -33940,7 +33930,7 @@
           "best_ever": 806,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-11|2027-04-21",
@@ -34012,7 +34002,7 @@
           "best_ever": 806,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-11|2027-04-22",
@@ -34076,15 +34066,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:50Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:32Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 806,
           "best_ever_date": "2026-11-30",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-11|2027-04-23",
@@ -34156,7 +34145,7 @@
           "best_ever": 806,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-11|2027-04-24",
@@ -34213,22 +34202,21 @@
           "dest": "EZE",
           "depart": "2027-04-11",
           "return": "2027-04-24",
-          "price": 1083,
+          "price": 949,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:09:00Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:33Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1083,
-          "delta": 0,
+          "delta": -134,
           "best_ever": 783,
           "best_ever_date": "2026-12-02",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-11|2027-04-25",
@@ -34291,7 +34279,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:26:52Z",
+          "fetched_at": "2026-12-22T01:35:56Z",
           "stale": false,
           "error": null,
           "prev_price": 949,
@@ -34362,15 +34350,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:19:06Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:36:29Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 806,
           "best_ever_date": "2026-11-30",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-12|2027-04-19",
@@ -34442,7 +34429,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-12|2027-04-20",
@@ -34514,7 +34501,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-12|2027-04-21",
@@ -34586,7 +34573,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-12|2027-04-22",
@@ -34658,7 +34645,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-12|2027-04-23",
@@ -34730,7 +34717,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-12|2027-04-24",
@@ -34787,22 +34774,21 @@
           "dest": "EZE",
           "depart": "2027-04-12",
           "return": "2027-04-24",
-          "price": 878,
+          "price": 949,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T23:00:14Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:28:19Z",
+          "stale": false,
+          "error": null,
           "prev_price": 878,
-          "delta": 0,
+          "delta": 71,
           "best_ever": 777,
           "best_ever_date": "2026-12-02",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-12|2027-04-25",
@@ -34874,7 +34860,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-12|2027-04-26",
@@ -34945,7 +34931,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-12|2027-04-27",
@@ -35016,7 +35002,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-13|2027-04-20",
@@ -35088,7 +35074,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-13|2027-04-21",
@@ -35159,7 +35145,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-13|2027-04-22",
@@ -35231,7 +35217,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-13|2027-04-23",
@@ -35288,22 +35274,21 @@
           "dest": "EZE",
           "depart": "2027-04-13",
           "return": "2027-04-23",
-          "price": 1041,
+          "price": 937,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:20Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:07Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1041,
-          "delta": 0,
+          "delta": -104,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-13|2027-04-24",
@@ -35368,13 +35353,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:41Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 949,
           "delta": 0,
           "best_ever": 777,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-13|2027-04-25",
@@ -35431,22 +35417,21 @@
           "dest": "EZE",
           "depart": "2027-04-13",
           "return": "2027-04-25",
-          "price": 889,
+          "price": 949,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:18:09Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 889,
-          "delta": 0,
+          "delta": 60,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-13|2027-04-26",
@@ -35518,7 +35503,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-13|2027-04-27",
@@ -35590,7 +35575,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-13|2027-04-28",
@@ -35653,15 +35638,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:16:28Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:36:29Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-14|2027-04-21",
@@ -35733,7 +35717,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-14|2027-04-22",
@@ -35804,7 +35788,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-14|2027-04-23",
@@ -35876,7 +35860,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-14|2027-04-24",
@@ -35948,7 +35932,7 @@
           "best_ever": 777,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-14|2027-04-25",
@@ -36020,7 +36004,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-14|2027-04-26",
@@ -36083,15 +36067,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:08:21Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-14|2027-04-27",
@@ -36163,7 +36146,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-14|2027-04-28",
@@ -36235,7 +36218,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-14|2027-04-29",
@@ -36306,7 +36289,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-15|2027-04-22",
@@ -36378,7 +36361,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-15|2027-04-23",
@@ -36450,7 +36433,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-15|2027-04-24",
@@ -36522,7 +36505,7 @@
           "best_ever": 777,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-15|2027-04-25",
@@ -36593,7 +36576,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-04-15|2027-04-25",
@@ -36681,13 +36664,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:25:52Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-15|2027-04-27",
@@ -36759,7 +36743,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-15|2027-04-28",
@@ -36831,7 +36815,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-15|2027-04-29",
@@ -36903,7 +36887,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-15|2027-04-30",
@@ -36975,7 +36959,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-16|2027-04-23",
@@ -37047,7 +37031,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-16|2027-04-24",
@@ -37119,7 +37103,7 @@
           "best_ever": 777,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-16|2027-04-25",
@@ -37190,7 +37174,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-16|2027-04-26",
@@ -37261,7 +37245,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-04-16|2027-04-26",
@@ -37356,7 +37340,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-16|2027-04-28",
@@ -37427,7 +37411,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-16|2027-04-29",
@@ -37499,7 +37483,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-16|2027-04-30",
@@ -37570,7 +37554,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-16|2027-05-01",
@@ -37642,7 +37626,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-17|2027-04-24",
@@ -37699,22 +37683,21 @@
           "dest": "EZE",
           "depart": "2027-04-17",
           "return": "2027-04-24",
-          "price": 1139,
+          "price": 964,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:05:52Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:32:44Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1139,
-          "delta": 0,
+          "delta": -175,
           "best_ever": 777,
           "best_ever_date": "2026-12-02",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-17|2027-04-25",
@@ -37771,22 +37754,21 @@
           "dest": "EZE",
           "depart": "2027-04-17",
           "return": "2027-04-25",
-          "price": 1134,
+          "price": 954,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:06:15Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:33:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1134,
-          "delta": 0,
+          "delta": -180,
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-17|2027-04-26",
@@ -37858,7 +37840,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-17|2027-04-27",
@@ -37930,7 +37912,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-17|2027-04-28",
@@ -37995,13 +37977,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:50Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 954,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-17|2027-04-29",
@@ -38058,22 +38041,21 @@
           "dest": "EZE",
           "depart": "2027-04-17",
           "return": "2027-04-29",
-          "price": 1008,
+          "price": 975,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:08:21Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1008,
-          "delta": 0,
+          "delta": -33,
           "best_ever": 849,
           "best_ever_date": "2026-11-30",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-17|2027-04-30",
@@ -38145,7 +38127,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-17|2027-05-01",
@@ -38217,7 +38199,7 @@
           "best_ever": 914,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-17|2027-05-02",
@@ -38289,7 +38271,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-18|2027-04-25",
@@ -38361,7 +38343,7 @@
           "best_ever": 842,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-18|2027-04-26",
@@ -38433,7 +38415,7 @@
           "best_ever": 842,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-18|2027-04-27",
@@ -38505,7 +38487,7 @@
           "best_ever": 842,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-18|2027-04-28",
@@ -38570,13 +38552,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 949,
           "delta": 0,
           "best_ever": 842,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-18|2027-04-29",
@@ -38648,7 +38631,7 @@
           "best_ever": 858,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-18|2027-04-30",
@@ -38719,7 +38702,7 @@
           "best_ever": 842,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-18|2027-05-01",
@@ -38791,7 +38774,7 @@
           "best_ever": 914,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-18|2027-05-02",
@@ -38863,7 +38846,7 @@
           "best_ever": 858,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-18|2027-05-03",
@@ -38935,7 +38918,7 @@
           "best_ever": 852,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-19|2027-04-26",
@@ -39007,7 +38990,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-19|2027-04-27",
@@ -39078,7 +39061,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-19|2027-04-28",
@@ -39143,13 +39126,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:03Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 889,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-19|2027-04-29",
@@ -39212,15 +39196,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:20Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:07Z",
+          "stale": false,
+          "error": null,
           "prev_price": 971,
           "delta": 0,
           "best_ever": 849,
           "best_ever_date": "2026-11-30",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-19|2027-04-30",
@@ -39277,22 +39260,21 @@
           "dest": "EZE",
           "depart": "2027-04-19",
           "return": "2027-04-30",
-          "price": 1072,
+          "price": 1008,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T22:59:44Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:32Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1072,
-          "delta": 0,
+          "delta": -64,
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-19|2027-05-01",
@@ -39356,15 +39338,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:08:21Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1008,
           "delta": 0,
           "best_ever": 886,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-19|2027-05-02",
@@ -39435,7 +39416,7 @@
           "best_ever": 858,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-19|2027-05-03",
@@ -39507,7 +39488,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-19|2027-05-04",
@@ -39578,7 +39559,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-20|2027-04-27",
@@ -39650,7 +39631,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-20|2027-04-28",
@@ -39722,7 +39703,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-20|2027-04-29",
@@ -39786,15 +39767,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:06:48Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:33:35Z",
+          "stale": false,
+          "error": null,
           "prev_price": 975,
           "delta": 0,
           "best_ever": 849,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-20|2027-04-30",
@@ -39865,7 +39845,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-20|2027-05-01",
@@ -39937,7 +39917,7 @@
           "best_ever": 914,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-20|2027-05-02",
@@ -40009,7 +39989,7 @@
           "best_ever": 858,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-20|2027-05-03",
@@ -40081,7 +40061,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-20|2027-05-04",
@@ -40153,7 +40133,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-20|2027-05-05",
@@ -40225,7 +40205,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-21|2027-04-28",
@@ -40297,7 +40277,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-21|2027-04-29",
@@ -40369,7 +40349,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-21|2027-04-30",
@@ -40441,7 +40421,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-21|2027-05-01",
@@ -40513,7 +40493,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-21|2027-05-02",
@@ -40585,7 +40565,7 @@
           "best_ever": 858,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-21|2027-05-03",
@@ -40657,7 +40637,7 @@
           "best_ever": 800,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-21|2027-05-04",
@@ -40729,7 +40709,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-21|2027-05-05",
@@ -40801,7 +40781,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-21|2027-05-06",
@@ -40873,7 +40853,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-22|2027-04-29",
@@ -40944,7 +40924,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-22|2027-04-30",
@@ -41001,22 +40981,21 @@
           "dest": "EZE",
           "depart": "2027-04-22",
           "return": "2027-04-30",
-          "price": 1132,
+          "price": 1008,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:06:15Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:33:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1132,
-          "delta": 0,
+          "delta": -124,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-22|2027-05-01",
@@ -41088,7 +41067,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-22|2027-05-02",
@@ -41153,13 +41132,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1008,
           "delta": 0,
           "best_ever": 858,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-04-22|2027-05-02",
@@ -41239,22 +41219,21 @@
           "dest": "EZE",
           "depart": "2027-04-22",
           "return": "2027-05-03",
-          "price": 860,
+          "price": 889,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T23:10:46Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:32Z",
+          "stale": false,
+          "error": null,
           "prev_price": 860,
-          "delta": 0,
+          "delta": 29,
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-22|2027-05-04",
@@ -41326,7 +41305,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-22|2027-05-05",
@@ -41398,7 +41377,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-22|2027-05-06",
@@ -41469,7 +41448,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-22|2027-05-07",
@@ -41540,7 +41519,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-23|2027-04-30",
@@ -41611,7 +41590,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-23|2027-05-01",
@@ -41683,7 +41662,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-23|2027-05-02",
@@ -41755,7 +41734,7 @@
           "best_ever": 858,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-23|2027-05-03",
@@ -41827,7 +41806,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-04-23|2027-05-03",
@@ -41914,7 +41893,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:31:50Z",
+          "fetched_at": "2026-12-22T01:34:32Z",
           "stale": false,
           "error": null,
           "prev_price": 949,
@@ -41993,7 +41972,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-23|2027-05-06",
@@ -42065,7 +42044,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-23|2027-05-07",
@@ -42137,7 +42116,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-23|2027-05-08",
@@ -42194,22 +42173,21 @@
           "dest": "EZE",
           "depart": "2027-04-23",
           "return": "2027-05-08",
-          "price": 1072,
+          "price": 980,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T23:08:15Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:36:29Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1072,
-          "delta": 0,
+          "delta": -92,
           "best_ever": 870,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-24|2027-05-01",
@@ -42281,7 +42259,7 @@
           "best_ever": 914,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-24|2027-05-02",
@@ -42353,7 +42331,7 @@
           "best_ever": 886,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-24|2027-05-03",
@@ -42425,7 +42403,7 @@
           "best_ever": 830,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-24|2027-05-04",
@@ -42497,7 +42475,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-24|2027-05-05",
@@ -42569,7 +42547,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-24|2027-05-06",
@@ -42641,7 +42619,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-24|2027-05-07",
@@ -42712,7 +42690,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-24|2027-05-08",
@@ -42784,7 +42762,7 @@
           "best_ever": 870,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-24|2027-05-09",
@@ -42840,22 +42818,21 @@
           "dest": "EZE",
           "depart": "2027-04-24",
           "return": "2027-05-09",
-          "price": 1008,
+          "price": 949,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:16:41Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:36:29Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1008,
-          "delta": 0,
+          "delta": -59,
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-25|2027-05-02",
@@ -42927,7 +42904,7 @@
           "best_ever": 858,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-25|2027-05-03",
@@ -42999,7 +42976,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-25|2027-05-04",
@@ -43063,7 +43040,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:31:03Z",
+          "fetched_at": "2026-12-22T01:33:35Z",
           "stale": false,
           "error": null,
           "prev_price": 889,
@@ -43127,22 +43104,21 @@
           "dest": "EZE",
           "depart": "2027-04-25",
           "return": "2027-05-05",
-          "price": 1008,
+          "price": 889,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-15T14:54:46Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:07Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1008,
-          "delta": 0,
+          "delta": -119,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-25|2027-05-06",
@@ -43199,22 +43175,21 @@
           "dest": "EZE",
           "depart": "2027-04-25",
           "return": "2027-05-06",
-          "price": 1132,
+          "price": 877,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:50Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:32Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1132,
-          "delta": 0,
+          "delta": -255,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-25|2027-05-07",
@@ -43286,7 +43261,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-25|2027-05-08",
@@ -43351,13 +43326,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:26:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1008,
           "delta": 0,
           "best_ever": 868,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-25|2027-05-09",
@@ -43428,7 +43404,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-25|2027-05-10",
@@ -43499,7 +43475,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-26|2027-05-03",
@@ -43571,7 +43547,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-26|2027-05-04",
@@ -43643,7 +43619,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-26|2027-05-05",
@@ -43714,7 +43690,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-26|2027-05-06",
@@ -43785,7 +43761,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-26|2027-05-07",
@@ -43842,22 +43818,21 @@
           "dest": "EZE",
           "depart": "2027-04-26",
           "return": "2027-05-07",
-          "price": 1132,
+          "price": 1008,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:50Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:32Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1132,
-          "delta": 0,
+          "delta": -124,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-26|2027-05-08",
@@ -43929,7 +43904,7 @@
           "best_ever": 868,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-26|2027-05-09",
@@ -44000,7 +43975,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-26|2027-05-10",
@@ -44057,22 +44032,21 @@
           "dest": "EZE",
           "depart": "2027-04-26",
           "return": "2027-05-10",
-          "price": 889,
+          "price": 949,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:18:45Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:56Z",
+          "stale": false,
+          "error": null,
           "prev_price": 889,
-          "delta": 0,
+          "delta": 60,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-26|2027-05-11",
@@ -44144,7 +44118,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-27|2027-05-04",
@@ -44216,7 +44190,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-27|2027-05-05",
@@ -44288,7 +44262,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-27|2027-05-06",
@@ -44360,7 +44334,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-27|2027-05-07",
@@ -44417,22 +44391,21 @@
           "dest": "EZE",
           "depart": "2027-04-27",
           "return": "2027-05-07",
-          "price": 1132,
+          "price": 1008,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:20Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:07Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1132,
-          "delta": 0,
+          "delta": -124,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-27|2027-05-08",
@@ -44504,7 +44477,7 @@
           "best_ever": 868,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-27|2027-05-09",
@@ -44576,7 +44549,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-27|2027-05-10",
@@ -44648,7 +44621,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-27|2027-05-11",
@@ -44720,7 +44693,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-27|2027-05-12",
@@ -44791,7 +44764,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-28|2027-05-05",
@@ -44863,7 +44836,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-28|2027-05-06",
@@ -44935,7 +44908,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-28|2027-05-07",
@@ -45007,7 +44980,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-28|2027-05-08",
@@ -45078,7 +45051,7 @@
           "best_ever": 868,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-28|2027-05-09",
@@ -45142,15 +45115,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T01:07:53Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:32Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-28|2027-05-10",
@@ -45222,7 +45194,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-28|2027-05-11",
@@ -45294,7 +45266,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-28|2027-05-12",
@@ -45366,7 +45338,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-28|2027-05-13",
@@ -45438,7 +45410,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-29|2027-05-06",
@@ -45510,7 +45482,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-29|2027-05-07",
@@ -45581,7 +45553,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-29|2027-05-08",
@@ -45653,7 +45625,7 @@
           "best_ever": 868,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-29|2027-05-09",
@@ -45725,7 +45697,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-04-29|2027-05-09",
@@ -45820,7 +45792,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-29|2027-05-11",
@@ -45892,7 +45864,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-29|2027-05-12",
@@ -45964,7 +45936,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-29|2027-05-13",
@@ -46036,7 +46008,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-29|2027-05-14",
@@ -46108,7 +46080,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-30|2027-05-07",
@@ -46180,7 +46152,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-30|2027-05-08",
@@ -46252,7 +46224,7 @@
           "best_ever": 868,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-30|2027-05-09",
@@ -46323,7 +46295,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-30|2027-05-10",
@@ -46394,7 +46366,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-04-30|2027-05-10",
@@ -46474,22 +46446,21 @@
           "dest": "EZE",
           "depart": "2027-04-30",
           "return": "2027-05-11",
-          "price": 949,
+          "price": 889,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:50Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:32Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
-          "delta": 0,
+          "delta": -60,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-04-30|2027-05-12",
@@ -46561,7 +46532,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-30|2027-05-13",
@@ -46633,7 +46604,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-30|2027-05-14",
@@ -46705,7 +46676,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-04-30|2027-05-15",
@@ -46776,7 +46747,7 @@
           "best_ever": 810,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-01|2027-05-08",
@@ -46848,7 +46819,7 @@
           "best_ever": 868,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-01|2027-05-09",
@@ -46920,7 +46891,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-01|2027-05-10",
@@ -46992,7 +46963,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-01|2027-05-11",
@@ -47064,7 +47035,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-01|2027-05-12",
@@ -47136,7 +47107,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-01|2027-05-13",
@@ -47208,7 +47179,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-01|2027-05-14",
@@ -47280,7 +47251,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-01|2027-05-15",
@@ -47351,7 +47322,7 @@
           "best_ever": 810,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-01|2027-05-16",
@@ -47423,7 +47394,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-02|2027-05-09",
@@ -47495,7 +47466,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-02|2027-05-10",
@@ -47567,7 +47538,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-02|2027-05-11",
@@ -47638,7 +47609,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-02|2027-05-12",
@@ -47710,7 +47681,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-02|2027-05-13",
@@ -47782,7 +47753,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-02|2027-05-14",
@@ -47854,7 +47825,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-02|2027-05-15",
@@ -47918,15 +47889,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:18:13Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:28:49Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1008,
           "delta": 0,
           "best_ever": 810,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-02|2027-05-16",
@@ -47997,7 +47967,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-02|2027-05-17",
@@ -48069,7 +48039,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-03|2027-05-10",
@@ -48141,7 +48111,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-03|2027-05-11",
@@ -48213,7 +48183,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-03|2027-05-12",
@@ -48278,13 +48248,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:14Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 937,
           "delta": 0,
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-03|2027-05-13",
@@ -48348,13 +48319,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:32Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 949,
           "delta": 0,
           "best_ever": 830,
           "best_ever_date": "2026-12-08",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-03|2027-05-14",
@@ -48426,7 +48398,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-03|2027-05-15",
@@ -48498,7 +48470,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-03|2027-05-16",
@@ -48570,7 +48542,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-03|2027-05-17",
@@ -48641,7 +48613,7 @@
           "best_ever": 830,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-03|2027-05-18",
@@ -48713,7 +48685,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-04|2027-05-11",
@@ -48784,7 +48756,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-04|2027-05-12",
@@ -48856,7 +48828,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-04|2027-05-13",
@@ -48928,7 +48900,7 @@
           "best_ever": 830,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-04|2027-05-14",
@@ -49000,7 +48972,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-04|2027-05-15",
@@ -49072,7 +49044,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-04|2027-05-16",
@@ -49136,15 +49108,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:08:46Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-04|2027-05-17",
@@ -49216,7 +49187,7 @@
           "best_ever": 835,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-04|2027-05-18",
@@ -49287,7 +49258,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-04|2027-05-19",
@@ -49358,7 +49329,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-05|2027-05-12",
@@ -49430,7 +49401,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-05|2027-05-13",
@@ -49501,7 +49472,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-05|2027-05-14",
@@ -49573,7 +49544,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-05|2027-05-15",
@@ -49644,7 +49615,7 @@
           "best_ever": 810,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-05|2027-05-16",
@@ -49716,7 +49687,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-05|2027-05-17",
@@ -49773,22 +49744,21 @@
           "dest": "EZE",
           "depart": "2027-05-05",
           "return": "2027-05-17",
-          "price": 949,
+          "price": 889,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:16:02Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
-          "delta": 0,
+          "delta": -60,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-05|2027-05-18",
@@ -49845,22 +49815,21 @@
           "dest": "EZE",
           "depart": "2027-05-05",
           "return": "2027-05-18",
-          "price": 949,
+          "price": 889,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:09:28Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
-          "delta": 0,
+          "delta": -60,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-05|2027-05-19",
@@ -49931,7 +49900,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-05|2027-05-20",
@@ -50003,7 +49972,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-06|2027-05-13",
@@ -50075,7 +50044,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-06|2027-05-14",
@@ -50146,7 +50115,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-06|2027-05-15",
@@ -50210,13 +50179,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:14Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1008,
           "delta": 0,
           "best_ever": 810,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-06|2027-05-16",
@@ -50287,7 +50257,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-05-06|2027-05-16",
@@ -50382,7 +50352,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-06|2027-05-18",
@@ -50454,7 +50424,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-06|2027-05-19",
@@ -50511,22 +50481,21 @@
           "dest": "EZE",
           "depart": "2027-05-06",
           "return": "2027-05-19",
-          "price": 949,
+          "price": 889,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:09:28Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
-          "delta": 0,
+          "delta": -60,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-06|2027-05-20",
@@ -50598,7 +50567,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-06|2027-05-21",
@@ -50670,7 +50639,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-07|2027-05-14",
@@ -50742,7 +50711,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-07|2027-05-15",
@@ -50798,22 +50767,21 @@
           "dest": "EZE",
           "depart": "2027-05-07",
           "return": "2027-05-15",
-          "price": 1139,
+          "price": 1008,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:06:39Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:33:26Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1139,
-          "delta": 0,
+          "delta": -131,
           "best_ever": 812,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-07|2027-05-16",
@@ -50885,7 +50853,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-07|2027-05-17",
@@ -50957,7 +50925,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-05-07|2027-05-17",
@@ -51052,7 +51020,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-07|2027-05-19",
@@ -51124,7 +51092,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-07|2027-05-20",
@@ -51196,7 +51164,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-07|2027-05-21",
@@ -51267,7 +51235,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-07|2027-05-22",
@@ -51339,7 +51307,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-08|2027-05-15",
@@ -51411,7 +51379,7 @@
           "best_ever": 811,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-08|2027-05-16",
@@ -51482,7 +51450,7 @@
           "best_ever": 803,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-08|2027-05-17",
@@ -51545,7 +51513,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:31:14Z",
+          "fetched_at": "2026-12-22T01:33:53Z",
           "stale": false,
           "error": null,
           "prev_price": 949,
@@ -51616,15 +51584,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:39Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:21Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-08|2027-05-19",
@@ -51696,7 +51663,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-08|2027-05-20",
@@ -51768,7 +51735,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-08|2027-05-21",
@@ -51840,7 +51807,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-08|2027-05-22",
@@ -51912,7 +51879,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-08|2027-05-23",
@@ -51984,7 +51951,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-09|2027-05-16",
@@ -52056,7 +52023,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-09|2027-05-17",
@@ -52127,7 +52094,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-09|2027-05-18",
@@ -52192,13 +52159,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:14Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-09|2027-05-19",
@@ -52270,7 +52238,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-09|2027-05-20",
@@ -52341,7 +52309,7 @@
           "best_ever": 812,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-09|2027-05-21",
@@ -52413,7 +52381,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-09|2027-05-22",
@@ -52485,7 +52453,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-09|2027-05-23",
@@ -52557,7 +52525,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-09|2027-05-24",
@@ -52628,7 +52596,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-10|2027-05-17",
@@ -52700,7 +52668,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-10|2027-05-18",
@@ -52772,7 +52740,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-10|2027-05-19",
@@ -52836,15 +52804,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:09Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:33:53Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-10|2027-05-20",
@@ -52908,13 +52875,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-20T22:31:32Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-10|2027-05-21",
@@ -52971,22 +52939,21 @@
           "dest": "EZE",
           "depart": "2027-05-10",
           "return": "2027-05-21",
-          "price": 959,
+          "price": 980,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T23:11:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:49Z",
+          "stale": false,
+          "error": null,
           "prev_price": 959,
-          "delta": 0,
+          "delta": 21,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-10|2027-05-22",
@@ -53058,7 +53025,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-10|2027-05-23",
@@ -53122,15 +53089,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:09:28Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-10|2027-05-24",
@@ -53202,7 +53168,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-10|2027-05-25",
@@ -53273,7 +53239,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-11|2027-05-18",
@@ -53329,22 +53295,21 @@
           "dest": "EZE",
           "depart": "2027-05-11",
           "return": "2027-05-18",
-          "price": 949,
+          "price": 889,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:06:06Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:32:57Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
-          "delta": 0,
+          "delta": -60,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-11|2027-05-19",
@@ -53415,7 +53380,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-11|2027-05-20",
@@ -53487,7 +53452,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-11|2027-05-21",
@@ -53544,22 +53509,21 @@
           "dest": "EZE",
           "depart": "2027-05-11",
           "return": "2027-05-21",
-          "price": 987,
+          "price": 980,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:39Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:21Z",
+          "stale": false,
+          "error": null,
           "prev_price": 987,
-          "delta": 0,
+          "delta": -7,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-11|2027-05-22",
@@ -53631,7 +53595,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-11|2027-05-23",
@@ -53694,15 +53658,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:08:46Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:35:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-11|2027-05-24",
@@ -53774,7 +53737,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-11|2027-05-25",
@@ -53846,7 +53809,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-11|2027-05-26",
@@ -53918,7 +53881,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-12|2027-05-19",
@@ -53990,7 +53953,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-12|2027-05-20",
@@ -54046,22 +54009,21 @@
           "dest": "EZE",
           "depart": "2027-05-12",
           "return": "2027-05-20",
-          "price": 899,
+          "price": 949,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T23:10:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:33:26Z",
+          "stale": false,
+          "error": null,
           "prev_price": 899,
-          "delta": 0,
+          "delta": 50,
           "best_ever": 812,
           "best_ever_date": "2026-12-02",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-12|2027-05-21",
@@ -54118,22 +54080,21 @@
           "dest": "EZE",
           "depart": "2027-05-12",
           "return": "2027-05-21",
-          "price": 987,
+          "price": 980,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:07:09Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:33:53Z",
+          "stale": false,
+          "error": null,
           "prev_price": 987,
-          "delta": 0,
+          "delta": -7,
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-12|2027-05-22",
@@ -54205,7 +54166,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-12|2027-05-23",
@@ -54277,7 +54238,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-12|2027-05-24",
@@ -54349,7 +54310,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-12|2027-05-25",
@@ -54421,7 +54382,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-12|2027-05-26",
@@ -54477,22 +54438,21 @@
           "dest": "EZE",
           "depart": "2027-05-12",
           "return": "2027-05-26",
-          "price": 949,
+          "price": 889,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:09:58Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:36:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
-          "delta": 0,
+          "delta": -60,
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-12|2027-05-27",
@@ -54563,7 +54523,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-13|2027-05-20",
@@ -54626,15 +54586,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:06:06Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:32:57Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-13|2027-05-21",
@@ -54705,7 +54664,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-13|2027-05-22",
@@ -54776,7 +54735,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-13|2027-05-23",
@@ -54847,7 +54806,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-05-13|2027-05-23",
@@ -54942,7 +54901,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-13|2027-05-25",
@@ -55014,7 +54973,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-13|2027-05-26",
@@ -55086,7 +55045,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-13|2027-05-27",
@@ -55158,7 +55117,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-13|2027-05-28",
@@ -55221,15 +55180,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:10:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:36:43Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 802,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-14|2027-05-21",
@@ -55301,7 +55259,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-14|2027-05-22",
@@ -55373,7 +55331,7 @@
           "best_ever": 795,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-14|2027-05-23",
@@ -55445,7 +55403,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-14|2027-05-24",
@@ -55516,7 +55474,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|LGA|EZE|2027-05-14|2027-05-24",
@@ -55603,15 +55561,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T23:00:00Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:34:49Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-14|2027-05-26",
@@ -55683,7 +55640,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-14|2027-05-27",
@@ -55755,7 +55712,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-14|2027-05-28",
@@ -55827,7 +55784,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-14|2027-05-29",
@@ -55899,7 +55856,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-15|2027-05-22",
@@ -55971,7 +55928,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-15|2027-05-23",
@@ -56033,15 +55990,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:06:39Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:33:26Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-15|2027-05-24",
@@ -56105,15 +56061,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:18:52Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T01:33:53Z",
+          "stale": false,
+          "error": null,
           "prev_price": 949,
           "delta": 0,
           "best_ever": 844,
           "best_ever_date": "2026-12-03",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "hit_target": false
         },
         {
           "key": "eze|BOS|EZE|2027-05-15|2027-05-25",
@@ -56184,7 +56139,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-15|2027-05-26",
@@ -56256,7 +56211,7 @@
           "best_ever": 843,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-15|2027-05-27",
@@ -56328,7 +56283,7 @@
           "best_ever": 844,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-15|2027-05-28",
@@ -56400,7 +56355,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-15|2027-05-29",
@@ -56472,7 +56427,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         },
         {
           "key": "eze|BOS|EZE|2027-05-15|2027-05-30",
@@ -56544,7 +56499,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-20T22:24:30Z"
+          "last_attempt_at": "2026-12-22T01:26:47Z"
         }
       ],
       "cheapest": {
