@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:19:46Z",
+  "generated_at": "2026-12-22T20:31:29Z",
   "currency": "USD",
   "routes": [
     {
@@ -56626,7 +56626,7 @@
         14,
         15
       ],
-      "last_success": "2026-12-22T10:29:26Z",
+      "last_success": "2026-12-22T20:30:30Z",
       "target_hits": 0,
       "searches": [
         {
@@ -56651,7 +56651,7 @@
           "best_ever": 653,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-17|2027-05-24",
@@ -56716,13 +56716,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 657,
           "delta": 0,
           "best_ever": 653,
           "best_ever_date": "2026-12-15",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-17|2027-05-25",
@@ -56792,7 +56793,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-17|2027-05-26",
@@ -56864,7 +56865,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-17|2027-05-27",
@@ -56936,7 +56937,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-17|2027-05-28",
@@ -57008,7 +57009,7 @@
           "best_ever": 785,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-17|2027-05-29",
@@ -57080,7 +57081,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-17|2027-05-30",
@@ -57144,15 +57145,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:55:05Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:23:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 690,
           "delta": 0,
           "best_ever": 680,
           "best_ever_date": "2026-12-04",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-05-17|2027-05-31",
@@ -57224,7 +57224,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-17|2027-06-01",
@@ -57288,13 +57288,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 657,
           "delta": 0,
           "best_ever": 653,
           "best_ever_date": "2026-12-15",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-18|2027-05-25",
@@ -57359,13 +57360,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 777,
           "delta": 0,
           "best_ever": 713,
           "best_ever_date": "2026-12-16",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-18|2027-05-26",
@@ -57436,7 +57438,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-18|2027-05-27",
@@ -57508,7 +57510,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-18|2027-05-28",
@@ -57572,13 +57574,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:08:21Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 786,
           "delta": 0,
           "best_ever": 786,
           "best_ever_date": "2026-12-21",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-18|2027-05-29",
@@ -57643,13 +57646,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:08:52Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 786,
           "delta": 0,
           "best_ever": 786,
           "best_ever_date": "2026-12-21",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-18|2027-05-30",
@@ -57720,7 +57724,7 @@
           "best_ever": 670,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-18|2027-05-31",
@@ -57791,7 +57795,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-18|2027-06-01",
@@ -57855,7 +57859,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:02:59Z",
+          "fetched_at": "2026-12-22T20:23:34Z",
           "stale": false,
           "error": null,
           "prev_price": 690,
@@ -57933,7 +57937,7 @@
           "best_ever": 751,
           "best_ever_date": "2026-12-16",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-19|2027-05-26",
@@ -58004,7 +58008,7 @@
           "best_ever": 785,
           "best_ever_date": "2026-12-17",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-19|2027-05-27",
@@ -58068,13 +58072,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:22Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 836,
           "delta": 0,
           "best_ever": 783,
           "best_ever_date": "2026-12-19",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-19|2027-05-28",
@@ -58139,13 +58144,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:56Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 836,
           "delta": 0,
           "best_ever": 785,
           "best_ever_date": "2026-12-17",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-19|2027-05-29",
@@ -58217,7 +58223,7 @@
           "best_ever": 783,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-19|2027-05-30",
@@ -58280,15 +58286,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:54:00Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:29:06Z",
+          "stale": false,
+          "error": null,
           "prev_price": 840,
           "delta": 0,
           "best_ever": 820,
           "best_ever_date": "2026-11-27",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-05-19|2027-05-31",
@@ -58359,7 +58364,7 @@
           "best_ever": 830,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-19|2027-06-01",
@@ -58431,7 +58436,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-19|2027-06-02",
@@ -58496,13 +58501,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 820,
           "delta": 0,
           "best_ever": 820,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-19|2027-06-03",
@@ -58567,13 +58573,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:00:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 720,
           "delta": 0,
           "best_ever": 720,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-20|2027-05-27",
@@ -58638,13 +58645,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 720,
           "delta": 0,
           "best_ever": 720,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-20|2027-05-28",
@@ -58716,7 +58724,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-20|2027-05-29",
@@ -58787,7 +58795,7 @@
           "best_ever": 820,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-20|2027-05-30",
@@ -58859,7 +58867,7 @@
           "best_ever": 670,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-20|2027-05-31",
@@ -58931,7 +58939,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-20|2027-06-01",
@@ -59003,7 +59011,7 @@
           "best_ever": 670,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-20|2027-06-02",
@@ -59075,7 +59083,7 @@
           "best_ever": 670,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-20|2027-06-03",
@@ -59147,7 +59155,7 @@
           "best_ever": 750,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-20|2027-06-04",
@@ -59219,7 +59227,7 @@
           "best_ever": 760,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-21|2027-05-28",
@@ -59290,7 +59298,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-21|2027-05-29",
@@ -59362,7 +59370,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-21|2027-05-30",
@@ -59426,7 +59434,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:07:56Z",
+          "fetched_at": "2026-12-22T20:21:48Z",
           "stale": false,
           "error": null,
           "prev_price": 730,
@@ -59505,7 +59513,7 @@
           "best_ever": 760,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-21|2027-06-01",
@@ -59569,13 +59577,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:08:52Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 710,
           "delta": 0,
           "best_ever": 710,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-21|2027-06-02",
@@ -59646,7 +59655,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-21|2027-06-03",
@@ -59718,7 +59727,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-21|2027-06-04",
@@ -59783,13 +59792,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 850,
           "delta": 0,
           "best_ever": 833,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-21|2027-06-05",
@@ -59854,13 +59864,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:34Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 901,
           "delta": 0,
           "best_ever": 833,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-22|2027-05-29",
@@ -59932,7 +59943,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-22|2027-05-30",
@@ -60004,7 +60015,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-22|2027-05-31",
@@ -60075,7 +60086,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-22|2027-06-01",
@@ -60131,22 +60142,21 @@
           "dest": "CDG",
           "depart": "2027-05-22",
           "return": "2027-06-02",
-          "price": 903,
+          "price": 841,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:53:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:22:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 903,
-          "delta": 0,
+          "delta": -62,
           "best_ever": 814,
           "best_ever_date": "2026-12-02",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-05-22|2027-06-02",
@@ -60218,7 +60228,7 @@
           "best_ever": 815,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-22|2027-06-03",
@@ -60290,7 +60300,7 @@
           "best_ever": 834,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-22|2027-06-04",
@@ -60362,7 +60372,7 @@
           "best_ever": 834,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-22|2027-06-05",
@@ -60434,7 +60444,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-22|2027-06-06",
@@ -60499,13 +60509,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:34Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 842,
           "delta": 0,
           "best_ever": 814,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-23|2027-05-30",
@@ -60577,7 +60588,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-23|2027-05-31",
@@ -60640,15 +60651,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:52:33Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:27:41Z",
+          "stale": false,
+          "error": null,
           "prev_price": 760,
           "delta": 0,
           "best_ever": 760,
           "best_ever_date": "2026-11-27",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-05-23|2027-06-01",
@@ -60713,13 +60723,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:56Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 710,
           "delta": 0,
           "best_ever": 710,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-23|2027-06-02",
@@ -60789,7 +60800,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-23|2027-06-03",
@@ -60861,7 +60872,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-23|2027-06-04",
@@ -60932,7 +60943,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-23|2027-06-05",
@@ -61004,7 +61015,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-23|2027-06-06",
@@ -61076,7 +61087,7 @@
           "best_ever": 800,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-23|2027-06-07",
@@ -61141,13 +61152,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:00:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 730,
           "delta": 0,
           "best_ever": 710,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-24|2027-05-31",
@@ -61218,7 +61230,7 @@
           "best_ever": 760,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-24|2027-06-01",
@@ -61283,13 +61295,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:01:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 710,
           "delta": 0,
           "best_ever": 710,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-24|2027-06-02",
@@ -61361,7 +61374,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-24|2027-06-03",
@@ -61433,7 +61446,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-24|2027-06-04",
@@ -61498,13 +61511,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:01:58Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 891,
           "delta": 0,
           "best_ever": 814,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-24|2027-06-05",
@@ -61576,7 +61590,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-24|2027-06-06",
@@ -61648,7 +61662,7 @@
           "best_ever": 800,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-24|2027-06-07",
@@ -61720,7 +61734,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-24|2027-06-08",
@@ -61792,7 +61806,7 @@
           "best_ever": 760,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-25|2027-06-01",
@@ -61857,13 +61871,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 710,
           "delta": 0,
           "best_ever": 710,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-25|2027-06-02",
@@ -61927,7 +61942,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:07:32Z",
+          "fetched_at": "2026-12-22T20:27:41Z",
           "stale": false,
           "error": null,
           "prev_price": 710,
@@ -62006,7 +62021,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-25|2027-06-04",
@@ -62077,7 +62092,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-25|2027-06-05",
@@ -62149,7 +62164,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-25|2027-06-06",
@@ -62213,7 +62228,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:09:27Z",
+          "fetched_at": "2026-12-22T20:29:29Z",
           "stale": false,
           "error": null,
           "prev_price": 800,
@@ -62292,7 +62307,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-25|2027-06-08",
@@ -62357,13 +62372,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 800,
           "delta": 0,
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-25|2027-06-09",
@@ -62427,13 +62443,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:39Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 883,
           "delta": 0,
           "best_ever": 794,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-26|2027-06-02",
@@ -62504,7 +62521,7 @@
           "best_ever": 794,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-26|2027-06-03",
@@ -62575,7 +62592,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-26|2027-06-04",
@@ -62640,13 +62657,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:56Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 891,
           "delta": 0,
           "best_ever": 814,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-26|2027-06-05",
@@ -62702,22 +62720,21 @@
           "dest": "CDG",
           "depart": "2027-05-26",
           "return": "2027-06-06",
-          "price": 932,
+          "price": 901,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T18:05:45Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:22:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 932,
-          "delta": 0,
+          "delta": -31,
           "best_ever": 836,
           "best_ever_date": "2026-12-03",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-05-26|2027-06-06",
@@ -62782,13 +62799,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:08:57Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 924,
           "delta": 0,
           "best_ever": 836,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-26|2027-06-07",
@@ -62853,13 +62871,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:09:27Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 924,
           "delta": 0,
           "best_ever": 836,
           "best_ever_date": "2026-12-02",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-26|2027-06-08",
@@ -62931,7 +62950,7 @@
           "best_ever": 794,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-26|2027-06-09",
@@ -62988,22 +63007,21 @@
           "dest": "CDG",
           "depart": "2027-05-26",
           "return": "2027-06-10",
-          "price": 891,
+          "price": 870,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T22:17:10Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:29:57Z",
+          "stale": false,
+          "error": null,
           "prev_price": 891,
-          "delta": 0,
+          "delta": -21,
           "best_ever": 794,
           "best_ever_date": "2026-12-03",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-05-26|2027-06-10",
@@ -63068,13 +63086,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:00:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 710,
           "delta": 0,
           "best_ever": 710,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-27|2027-06-03",
@@ -63146,7 +63165,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-27|2027-06-04",
@@ -63210,13 +63229,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:32Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 861,
           "delta": 0,
           "best_ever": 833,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-27|2027-06-05",
@@ -63287,7 +63307,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-27|2027-06-06",
@@ -63359,7 +63379,7 @@
           "best_ever": 800,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-27|2027-06-07",
@@ -63423,15 +63443,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T18:44:25Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:29:06Z",
+          "stale": false,
+          "error": null,
           "prev_price": 800,
           "delta": 0,
           "best_ever": 790,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-05-27|2027-06-08",
@@ -63503,7 +63522,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-27|2027-06-09",
@@ -63575,7 +63594,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-27|2027-06-10",
@@ -63640,13 +63659,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 800,
           "delta": 0,
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-27|2027-06-11",
@@ -63711,13 +63731,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:00:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 800,
           "delta": 0,
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-28|2027-06-04",
@@ -63789,7 +63810,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-28|2027-06-05",
@@ -63854,13 +63875,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:32Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 894,
           "delta": 0,
           "best_ever": 855,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-28|2027-06-06",
@@ -63932,7 +63954,7 @@
           "best_ever": 800,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-28|2027-06-07",
@@ -63997,13 +64019,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:08:21Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 800,
           "delta": 0,
           "best_ever": 790,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-28|2027-06-08",
@@ -64068,13 +64091,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:01:58Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 800,
           "delta": 0,
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-28|2027-06-09",
@@ -64146,7 +64170,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-28|2027-06-10",
@@ -64218,7 +64242,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-28|2027-06-11",
@@ -64290,7 +64314,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-28|2027-06-12",
@@ -64362,7 +64386,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-29|2027-06-05",
@@ -64434,7 +64458,7 @@
           "best_ever": 855,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-29|2027-06-06",
@@ -64499,13 +64523,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:32Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 942,
           "delta": 0,
           "best_ever": 855,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-29|2027-06-07",
@@ -64570,13 +64595,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:56Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 942,
           "delta": 0,
           "best_ever": 855,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-29|2027-06-08",
@@ -64647,7 +64673,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-29|2027-06-09",
@@ -64719,7 +64745,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-29|2027-06-10",
@@ -64790,7 +64816,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-29|2027-06-11",
@@ -64855,13 +64881,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:38Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 909,
           "delta": 0,
           "best_ever": 892,
           "best_ever_date": "2026-12-10",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-29|2027-06-12",
@@ -64932,7 +64959,7 @@
           "best_ever": 892,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-29|2027-06-13",
@@ -65003,7 +65030,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-30|2027-06-06",
@@ -65074,7 +65101,7 @@
           "best_ever": 836,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-30|2027-06-07",
@@ -65139,13 +65166,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:32Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 890,
           "delta": 0,
           "best_ever": 836,
           "best_ever_date": "2026-12-02",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-30|2027-06-08",
@@ -65210,13 +65238,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:56Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 853,
           "delta": 0,
           "best_ever": 794,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-30|2027-06-09",
@@ -65287,7 +65316,7 @@
           "best_ever": 794,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-30|2027-06-10",
@@ -65359,7 +65388,7 @@
           "best_ever": 814,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-30|2027-06-11",
@@ -65424,13 +65453,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:09:27Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 861,
           "delta": 0,
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-30|2027-06-12",
@@ -65502,7 +65532,7 @@
           "best_ever": 843,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-30|2027-06-13",
@@ -65574,7 +65604,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-30|2027-06-14",
@@ -65646,7 +65676,7 @@
           "best_ever": 800,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-31|2027-06-07",
@@ -65710,13 +65740,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 800,
           "delta": 0,
           "best_ever": 790,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-31|2027-06-08",
@@ -65788,7 +65819,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-31|2027-06-09",
@@ -65859,7 +65890,7 @@
           "best_ever": 794,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-31|2027-06-10",
@@ -65931,7 +65962,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-31|2027-06-11",
@@ -66003,7 +66034,7 @@
           "best_ever": 880,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-31|2027-06-12",
@@ -66075,7 +66106,7 @@
           "best_ever": 873,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-31|2027-06-13",
@@ -66147,7 +66178,7 @@
           "best_ever": 873,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-31|2027-06-14",
@@ -66219,7 +66250,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-05-31|2027-06-15",
@@ -66291,7 +66322,7 @@
           "best_ever": 882,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-01|2027-06-08",
@@ -66362,7 +66393,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-01|2027-06-09",
@@ -66433,7 +66464,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-01|2027-06-10",
@@ -66497,7 +66528,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:07:56Z",
+          "fetched_at": "2026-12-22T20:28:11Z",
           "stale": false,
           "error": null,
           "prev_price": 861,
@@ -66561,22 +66592,21 @@
           "dest": "CDG",
           "depart": "2027-06-01",
           "return": "2027-06-12",
-          "price": 863,
+          "price": 861,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:53:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:28:46Z",
+          "stale": false,
+          "error": null,
           "prev_price": 863,
-          "delta": 0,
+          "delta": -2,
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-01|2027-06-12",
@@ -66647,7 +66677,7 @@
           "best_ever": 843,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-01|2027-06-13",
@@ -66719,7 +66749,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-01|2027-06-14",
@@ -66790,7 +66820,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-01|2027-06-15",
@@ -66847,22 +66877,21 @@
           "dest": "CDG",
           "depart": "2027-06-01",
           "return": "2027-06-16",
-          "price": 855,
+          "price": 854,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:55:35Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:29:57Z",
+          "stale": false,
+          "error": null,
           "prev_price": 855,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-01|2027-06-16",
@@ -66934,7 +66963,7 @@
           "best_ever": 890,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-02|2027-06-09",
@@ -67006,7 +67035,7 @@
           "best_ever": 920,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-02|2027-06-10",
@@ -67069,7 +67098,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:07:32Z",
+          "fetched_at": "2026-12-22T20:27:41Z",
           "stale": false,
           "error": null,
           "prev_price": 900,
@@ -67139,15 +67168,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T18:49:54Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:28:11Z",
+          "stale": false,
+          "error": null,
           "prev_price": 940,
           "delta": 0,
           "best_ever": 928,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-02|2027-06-12",
@@ -67219,7 +67247,7 @@
           "best_ever": 928,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-02|2027-06-13",
@@ -67276,22 +67304,21 @@
           "dest": "CDG",
           "depart": "2027-06-02",
           "return": "2027-06-14",
-          "price": 931,
+          "price": 933,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T18:00:05Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:29:06Z",
+          "stale": false,
+          "error": null,
           "prev_price": 931,
-          "delta": 0,
+          "delta": 2,
           "best_ever": 920,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-02|2027-06-14",
@@ -67363,7 +67390,7 @@
           "best_ever": 890,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-02|2027-06-15",
@@ -67435,7 +67462,7 @@
           "best_ever": 920,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-02|2027-06-16",
@@ -67507,7 +67534,7 @@
           "best_ever": 920,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-02|2027-06-17",
@@ -67579,7 +67606,7 @@
           "best_ever": 996,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-03|2027-06-10",
@@ -67644,13 +67671,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 900,
           "delta": 0,
           "best_ever": 890,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-03|2027-06-11",
@@ -67720,7 +67748,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-03|2027-06-12",
@@ -67791,7 +67819,7 @@
           "best_ever": 995,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-03|2027-06-13",
@@ -67863,7 +67891,7 @@
           "best_ever": 997,
           "best_ever_date": "2026-12-17",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-03|2027-06-14",
@@ -67935,7 +67963,7 @@
           "best_ever": 890,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-03|2027-06-15",
@@ -68007,7 +68035,7 @@
           "best_ever": 1000,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-03|2027-06-16",
@@ -68064,18 +68092,18 @@
           "dest": "CDG",
           "depart": "2027-06-03",
           "return": "2027-06-17",
-          "price": 995,
+          "price": 996,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:10:13Z",
+          "fetched_at": "2026-12-22T20:23:14Z",
           "stale": false,
           "error": null,
           "prev_price": 995,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
           "hit_target": false
@@ -68150,7 +68178,7 @@
           "best_ever": 989,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-03|2027-06-18",
@@ -68222,7 +68250,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-04|2027-06-11",
@@ -68287,13 +68315,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 861,
           "delta": 0,
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-04|2027-06-12",
@@ -68365,7 +68394,7 @@
           "best_ever": 843,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-04|2027-06-13",
@@ -68421,22 +68450,21 @@
           "dest": "CDG",
           "depart": "2027-06-04",
           "return": "2027-06-14",
-          "price": 852,
+          "price": 854,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T18:05:21Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:28:11Z",
+          "stale": false,
+          "error": null,
           "prev_price": 852,
-          "delta": 0,
+          "delta": 2,
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-04|2027-06-14",
@@ -68500,13 +68528,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:08:21Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 854,
           "delta": 0,
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-04|2027-06-15",
@@ -68578,7 +68607,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-04|2027-06-16",
@@ -68650,7 +68679,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-04|2027-06-17",
@@ -68722,7 +68751,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-04|2027-06-18",
@@ -68794,7 +68823,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-04|2027-06-19",
@@ -68866,7 +68895,7 @@
           "best_ever": 1003,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-05|2027-06-12",
@@ -68937,7 +68966,7 @@
           "best_ever": 998,
           "best_ever_date": "2026-12-16",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-05|2027-06-13",
@@ -69008,7 +69037,7 @@
           "best_ever": 995,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-05|2027-06-14",
@@ -69079,7 +69108,7 @@
           "best_ever": 940,
           "best_ever_date": "2026-12-04",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-05|2027-06-15",
@@ -69151,7 +69180,7 @@
           "best_ever": 999,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-05|2027-06-16",
@@ -69223,7 +69252,7 @@
           "best_ever": 998,
           "best_ever_date": "2026-12-16",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-05|2027-06-17",
@@ -69295,7 +69324,7 @@
           "best_ever": 998,
           "best_ever_date": "2026-12-16",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-05|2027-06-18",
@@ -69352,18 +69381,18 @@
           "dest": "CDG",
           "depart": "2027-06-05",
           "return": "2027-06-19",
-          "price": 1031,
+          "price": 1009,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:02:38Z",
+          "fetched_at": "2026-12-22T20:30:30Z",
           "stale": false,
           "error": null,
           "prev_price": 1031,
-          "delta": 0,
+          "delta": -22,
           "best_ever": 1007,
           "best_ever_date": "2026-11-27",
           "hit_target": false
@@ -69438,7 +69467,7 @@
           "best_ever": 993,
           "best_ever_date": "2026-12-16",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-05|2027-06-20",
@@ -69510,7 +69539,7 @@
           "best_ever": 843,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-06|2027-06-13",
@@ -69581,7 +69610,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-06|2027-06-14",
@@ -69653,7 +69682,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-06|2027-06-15",
@@ -69709,22 +69738,21 @@
           "dest": "CDG",
           "depart": "2027-06-06",
           "return": "2027-06-16",
-          "price": 852,
+          "price": 854,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T18:05:21Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:28:11Z",
+          "stale": false,
+          "error": null,
           "prev_price": 852,
-          "delta": 0,
+          "delta": 2,
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-06|2027-06-16",
@@ -69795,7 +69823,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-06|2027-06-17",
@@ -69859,7 +69887,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:01:58Z",
+          "fetched_at": "2026-12-22T20:29:06Z",
           "stale": false,
           "error": null,
           "prev_price": 861,
@@ -69938,7 +69966,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-06|2027-06-19",
@@ -70009,7 +70037,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-06|2027-06-20",
@@ -70081,7 +70109,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-06|2027-06-21",
@@ -70153,7 +70181,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-07|2027-06-14",
@@ -70218,13 +70246,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 800,
           "delta": 0,
           "best_ever": 790,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-07|2027-06-15",
@@ -70287,15 +70316,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:52:33Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:27:41Z",
+          "stale": false,
+          "error": null,
           "prev_price": 900,
           "delta": 0,
           "best_ever": 900,
           "best_ever_date": "2026-11-27",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-07|2027-06-16",
@@ -70366,7 +70394,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-07|2027-06-17",
@@ -70438,7 +70466,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-07|2027-06-18",
@@ -70510,7 +70538,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-07|2027-06-19",
@@ -70573,7 +70601,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:02:19Z",
+          "fetched_at": "2026-12-22T20:29:29Z",
           "stale": false,
           "error": null,
           "prev_price": 900,
@@ -70652,7 +70680,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-07|2027-06-21",
@@ -70724,7 +70752,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-07|2027-06-22",
@@ -70796,7 +70824,7 @@
           "best_ever": 889,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-08|2027-06-15",
@@ -70868,7 +70896,7 @@
           "best_ever": 889,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-08|2027-06-16",
@@ -70940,7 +70968,7 @@
           "best_ever": 889,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-08|2027-06-17",
@@ -71004,15 +71032,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T18:43:36Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:28:11Z",
+          "stale": false,
+          "error": null,
           "prev_price": 909,
           "delta": 0,
           "best_ever": 897,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-08|2027-06-18",
@@ -71084,7 +71111,7 @@
           "best_ever": 897,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-08|2027-06-19",
@@ -71149,13 +71176,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:09:09Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 909,
           "delta": 0,
           "best_ever": 897,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-08|2027-06-20",
@@ -71227,7 +71255,7 @@
           "best_ever": 889,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-08|2027-06-21",
@@ -71299,7 +71327,7 @@
           "best_ever": 889,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-08|2027-06-22",
@@ -71364,13 +71392,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:11:03Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 901,
           "delta": 0,
           "best_ever": 889,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-08|2027-06-23",
@@ -71442,7 +71471,7 @@
           "best_ever": 914,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-09|2027-06-16",
@@ -71513,7 +71542,7 @@
           "best_ever": 914,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-09|2027-06-17",
@@ -71570,22 +71599,21 @@
           "dest": "CDG",
           "depart": "2027-06-09",
           "return": "2027-06-18",
-          "price": 933,
+          "price": 934,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T18:05:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:27:41Z",
+          "stale": false,
+          "error": null,
           "prev_price": 933,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 922,
           "best_ever_date": "2026-12-12",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-09|2027-06-18",
@@ -71656,7 +71684,7 @@
           "best_ever": 922,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-09|2027-06-19",
@@ -71728,7 +71756,7 @@
           "best_ever": 922,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-09|2027-06-20",
@@ -71800,7 +71828,7 @@
           "best_ever": 915,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-09|2027-06-21",
@@ -71865,13 +71893,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:19Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 927,
           "delta": 0,
           "best_ever": 915,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-09|2027-06-22",
@@ -71943,7 +71972,7 @@
           "best_ever": 915,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-09|2027-06-23",
@@ -72008,13 +72037,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 926,
           "delta": 0,
           "best_ever": 914,
           "best_ever_date": "2026-12-14",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-09|2027-06-24",
@@ -72086,7 +72116,7 @@
           "best_ever": 977,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-10|2027-06-17",
@@ -72158,7 +72188,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-10|2027-06-18",
@@ -72230,7 +72260,7 @@
           "best_ever": 984,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-10|2027-06-19",
@@ -72302,7 +72332,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-10|2027-06-20",
@@ -72373,7 +72403,7 @@
           "best_ever": 977,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-10|2027-06-21",
@@ -72445,7 +72475,7 @@
           "best_ever": 978,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-10|2027-06-22",
@@ -72517,7 +72547,7 @@
           "best_ever": 977,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-10|2027-06-23",
@@ -72589,7 +72619,7 @@
           "best_ever": 978,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-10|2027-06-24",
@@ -72660,7 +72690,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-10|2027-06-25",
@@ -72732,7 +72762,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-11|2027-06-18",
@@ -72804,7 +72834,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-11|2027-06-19",
@@ -72861,22 +72891,21 @@
           "dest": "CDG",
           "depart": "2027-06-11",
           "return": "2027-06-20",
-          "price": 860,
+          "price": 861,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T18:05:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:27:41Z",
+          "stale": false,
+          "error": null,
           "prev_price": 860,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-11|2027-06-20",
@@ -72948,7 +72977,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-11|2027-06-21",
@@ -73020,7 +73049,7 @@
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-11|2027-06-22",
@@ -73076,22 +73105,21 @@
           "dest": "CDG",
           "depart": "2027-06-11",
           "return": "2027-06-23",
-          "price": 855,
+          "price": 854,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:54:00Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:29:06Z",
+          "stale": false,
+          "error": null,
           "prev_price": 855,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-11|2027-06-23",
@@ -73156,13 +73184,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:19Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 853,
           "delta": 0,
           "best_ever": 841,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-11|2027-06-24",
@@ -73234,7 +73263,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-11|2027-06-25",
@@ -73306,7 +73335,7 @@
           "best_ever": 849,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-11|2027-06-26",
@@ -73378,7 +73407,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-12|2027-06-19",
@@ -73441,15 +73470,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:52:04Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:27:21Z",
+          "stale": false,
+          "error": null,
           "prev_price": 990,
           "delta": 0,
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-12|2027-06-20",
@@ -73514,13 +73542,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:01:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 990,
           "delta": 0,
           "best_ever": 977,
           "best_ever_date": "2026-12-06",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-12|2027-06-21",
@@ -73585,13 +73614,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:56Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 990,
           "delta": 0,
           "best_ever": 977,
           "best_ever_date": "2026-12-06",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-12|2027-06-22",
@@ -73648,22 +73678,21 @@
           "dest": "CDG",
           "depart": "2027-06-12",
           "return": "2027-06-23",
-          "price": 990,
+          "price": 985,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:53:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:22:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 990,
-          "delta": 0,
+          "delta": -5,
           "best_ever": 977,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-12|2027-06-23",
@@ -73735,7 +73764,7 @@
           "best_ever": 977,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-12|2027-06-24",
@@ -73806,7 +73835,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-12|2027-06-25",
@@ -73871,13 +73900,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:10:21Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 990,
           "delta": 0,
           "best_ever": 984,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-12|2027-06-26",
@@ -73949,7 +73979,7 @@
           "best_ever": 984,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-12|2027-06-27",
@@ -74021,7 +74051,7 @@
           "best_ever": 965,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-13|2027-06-20",
@@ -74086,13 +74116,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 958,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-13|2027-06-21",
@@ -74156,13 +74187,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:41Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 958,
           "best_ever_date": "2026-12-04",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-13|2027-06-22",
@@ -74227,13 +74259,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:56Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 958,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-13|2027-06-23",
@@ -74304,7 +74337,7 @@
           "best_ever": 958,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-13|2027-06-24",
@@ -74376,7 +74409,7 @@
           "best_ever": 966,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-13|2027-06-25",
@@ -74448,7 +74481,7 @@
           "best_ever": 965,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-13|2027-06-26",
@@ -74520,7 +74553,7 @@
           "best_ever": 984,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-13|2027-06-27",
@@ -74592,7 +74625,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-13|2027-06-28",
@@ -74663,7 +74696,7 @@
           "best_ever": 850,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-14|2027-06-21",
@@ -74728,13 +74761,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 850,
           "delta": 0,
           "best_ever": 850,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-14|2027-06-22",
@@ -74798,15 +74832,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T18:49:37Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:27:41Z",
+          "stale": false,
+          "error": null,
           "prev_price": 850,
           "delta": 0,
           "best_ever": 850,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-14|2027-06-23",
@@ -74877,7 +74910,7 @@
           "best_ever": 850,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-14|2027-06-24",
@@ -74948,7 +74981,7 @@
           "best_ever": 850,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-14|2027-06-25",
@@ -75020,7 +75053,7 @@
           "best_ever": 850,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-14|2027-06-26",
@@ -75084,15 +75117,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:54:35Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:22:54Z",
+          "stale": false,
+          "error": null,
           "prev_price": 910,
           "delta": 0,
           "best_ever": 910,
           "best_ever_date": "2026-11-27",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-14|2027-06-27",
@@ -75164,7 +75196,7 @@
           "best_ever": 910,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-14|2027-06-28",
@@ -75229,13 +75261,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 850,
           "delta": 0,
           "best_ever": 850,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-14|2027-06-29",
@@ -75300,13 +75333,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 901,
           "delta": 0,
           "best_ever": 889,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-15|2027-06-22",
@@ -75371,13 +75405,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:59Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 901,
           "delta": 0,
           "best_ever": 889,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-15|2027-06-23",
@@ -75449,7 +75484,7 @@
           "best_ever": 889,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-15|2027-06-24",
@@ -75505,22 +75540,21 @@
           "dest": "CDG",
           "depart": "2027-06-15",
           "return": "2027-06-25",
-          "price": 908,
+          "price": 909,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T18:05:21Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:28:11Z",
+          "stale": false,
+          "error": null,
           "prev_price": 908,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 897,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-15|2027-06-25",
@@ -75592,7 +75626,7 @@
           "best_ever": 897,
           "best_ever_date": "2026-12-11",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-15|2027-06-26",
@@ -75663,7 +75697,7 @@
           "best_ever": 984,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-15|2027-06-27",
@@ -75734,7 +75768,7 @@
           "best_ever": 984,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-15|2027-06-28",
@@ -75798,15 +75832,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T07:00:54Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:23:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 973,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-15|2027-06-29",
@@ -75871,13 +75904,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:11:19Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 984,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-15|2027-06-30",
@@ -75949,7 +75983,7 @@
           "best_ever": 958,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-16|2027-06-23",
@@ -76014,13 +76048,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:00:47Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 982,
           "delta": 0,
           "best_ever": 958,
           "best_ever_date": "2026-12-03",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-16|2027-06-24",
@@ -76076,22 +76111,21 @@
           "dest": "CDG",
           "depart": "2027-06-16",
           "return": "2027-06-25",
-          "price": 989,
+          "price": 990,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T18:05:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:27:41Z",
+          "stale": false,
+          "error": null,
           "prev_price": 989,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 966,
           "best_ever_date": "2026-12-03",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-16|2027-06-25",
@@ -76147,22 +76181,21 @@
           "dest": "CDG",
           "depart": "2027-06-16",
           "return": "2027-06-26",
-          "price": 993,
+          "price": 990,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:52:54Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:28:11Z",
+          "stale": false,
+          "error": null,
           "prev_price": 993,
-          "delta": 0,
+          "delta": -3,
           "best_ever": 965,
           "best_ever_date": "2026-12-03",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-16|2027-06-26",
@@ -76219,22 +76252,21 @@
           "dest": "CDG",
           "depart": "2027-06-16",
           "return": "2027-06-27",
-          "price": 1060,
+          "price": 1010,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:53:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:28:52Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1060,
-          "delta": 0,
+          "delta": -50,
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-16|2027-06-27",
@@ -76291,22 +76323,21 @@
           "dest": "CDG",
           "depart": "2027-06-16",
           "return": "2027-06-28",
-          "price": 1060,
+          "price": 1010,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:54:00Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:29:06Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1060,
-          "delta": 0,
+          "delta": -50,
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-16|2027-06-28",
@@ -76371,13 +76402,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:09:49Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-16|2027-06-29",
@@ -76449,7 +76481,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-16|2027-06-30",
@@ -76513,15 +76545,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T22:10:00Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:23:34Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-16|2027-07-01",
@@ -76593,7 +76624,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-17|2027-06-24",
@@ -76665,7 +76696,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-17|2027-06-25",
@@ -76729,13 +76760,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:01:19Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 900,
           "delta": 0,
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-17|2027-06-26",
@@ -76807,7 +76839,7 @@
           "best_ever": 960,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-17|2027-06-27",
@@ -76879,7 +76911,7 @@
           "best_ever": 960,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-17|2027-06-28",
@@ -76951,7 +76983,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-17|2027-06-29",
@@ -77023,7 +77055,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-17|2027-06-30",
@@ -77088,13 +77120,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:51Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 900,
           "delta": 0,
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-17|2027-07-01",
@@ -77166,7 +77199,7 @@
           "best_ever": 960,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-17|2027-07-02",
@@ -77223,22 +77256,21 @@
           "dest": "CDG",
           "depart": "2027-06-18",
           "return": "2027-06-25",
-          "price": 1000,
+          "price": 957,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:51:54Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:27:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1000,
-          "delta": 0,
+          "delta": -43,
           "best_ever": 945,
           "best_ever_date": "2026-12-11",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-18|2027-06-25",
@@ -77303,13 +77335,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:16Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 957,
           "delta": 0,
           "best_ever": 945,
           "best_ever_date": "2026-12-11",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-18|2027-06-26",
@@ -77373,13 +77406,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:07:49Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1056,
           "delta": 0,
           "best_ever": 996,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-18|2027-06-27",
@@ -77450,7 +77484,7 @@
           "best_ever": 1014,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-18|2027-06-28",
@@ -77514,7 +77548,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:08:37Z",
+          "fetched_at": "2026-12-22T20:22:23Z",
           "stale": false,
           "error": null,
           "prev_price": 1000,
@@ -77585,15 +77619,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T22:15:58Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:29:21Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 996,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-18|2027-06-30",
@@ -77664,7 +77697,7 @@
           "best_ever": 996,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-18|2027-07-01",
@@ -77729,13 +77762,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:51Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1060,
           "delta": 0,
           "best_ever": 996,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-18|2027-07-02",
@@ -77798,7 +77832,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:03:17Z",
+          "fetched_at": "2026-12-22T20:23:51Z",
           "stale": false,
           "error": null,
           "prev_price": 1000,
@@ -77877,7 +77911,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-12-03",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-19|2027-06-26",
@@ -77949,7 +77983,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-19|2027-06-27",
@@ -78006,18 +78040,18 @@
           "dest": "CDG",
           "depart": "2027-06-19",
           "return": "2027-06-28",
-          "price": 991,
+          "price": 992,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:07:49Z",
+          "fetched_at": "2026-12-22T20:27:57Z",
           "stale": false,
           "error": null,
           "prev_price": 991,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
           "hit_target": false
@@ -78092,7 +78126,7 @@
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-19|2027-06-29",
@@ -78156,13 +78190,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:01:51Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 990,
           "delta": 0,
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-19|2027-06-30",
@@ -78234,7 +78269,7 @@
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-19|2027-07-01",
@@ -78305,7 +78340,7 @@
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-19|2027-07-02",
@@ -78368,15 +78403,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T22:16:49Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:23:27Z",
+          "stale": false,
+          "error": null,
           "prev_price": 990,
           "delta": 0,
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-19|2027-07-03",
@@ -78448,7 +78482,7 @@
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-19|2027-07-04",
@@ -78513,13 +78547,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 991,
           "delta": 0,
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-20|2027-06-27",
@@ -78590,7 +78625,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-20|2027-06-28",
@@ -78645,22 +78680,21 @@
           "dest": "CDG",
           "depart": "2027-06-20",
           "return": "2027-06-29",
-          "price": 993,
+          "price": 992,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:52:48Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:27:57Z",
+          "stale": false,
+          "error": null,
           "prev_price": 993,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-20|2027-06-29",
@@ -78724,15 +78758,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T18:50:09Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:28:11Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-20|2027-06-30",
@@ -78797,13 +78830,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:08:44Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 995,
           "delta": 0,
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-20|2027-07-01",
@@ -78874,7 +78908,7 @@
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-20|2027-07-02",
@@ -78938,15 +78972,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:54:51Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:29:41Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-20|2027-07-03",
@@ -79018,7 +79051,7 @@
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-20|2027-07-04",
@@ -79089,7 +79122,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-20|2027-07-05",
@@ -79154,13 +79187,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:06:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 986,
           "delta": 0,
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-21|2027-06-28",
@@ -79231,7 +79265,7 @@
           "best_ever": 982,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-21|2027-06-29",
@@ -79295,7 +79329,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-21T22:07:49Z",
+          "fetched_at": "2026-12-22T20:27:57Z",
           "stale": false,
           "error": null,
           "prev_price": 1000,
@@ -79374,7 +79408,7 @@
           "best_ever": 982,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-21|2027-07-01",
@@ -79439,13 +79473,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:08:44Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1054,
           "delta": 0,
           "best_ever": 982,
           "best_ever_date": "2026-12-02",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-21|2027-07-02",
@@ -79508,15 +79543,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:54:26Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:29:21Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-21|2027-07-03",
@@ -79579,15 +79613,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T18:45:02Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:23:09Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 989,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-21|2027-07-04",
@@ -79659,7 +79692,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-21|2027-07-05",
@@ -79731,7 +79764,7 @@
           "best_ever": 982,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-21|2027-07-06",
@@ -79795,15 +79828,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:51:54Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:27:14Z",
+          "stale": false,
+          "error": null,
           "prev_price": 900,
           "delta": 0,
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-22|2027-06-29",
@@ -79874,7 +79906,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-22|2027-06-30",
@@ -79938,15 +79970,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:52:48Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:27:57Z",
+          "stale": false,
+          "error": null,
           "prev_price": 900,
           "delta": 0,
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-22|2027-07-01",
@@ -80011,13 +80042,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:08:11Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 960,
           "delta": 0,
           "best_ever": 960,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-22|2027-07-02",
@@ -80089,7 +80121,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-22|2027-07-03",
@@ -80160,7 +80192,7 @@
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-22|2027-07-04",
@@ -80225,13 +80257,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:09:49Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 900,
           "delta": 0,
           "best_ever": 900,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-22|2027-07-05",
@@ -80295,15 +80328,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:55:27Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:23:27Z",
+          "stale": false,
+          "error": null,
           "prev_price": 960,
           "delta": 0,
           "best_ever": 960,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-22|2027-07-06",
@@ -80374,7 +80406,7 @@
           "best_ever": 960,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-22|2027-07-07",
@@ -80446,7 +80478,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-23|2027-06-30",
@@ -80517,7 +80549,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-23|2027-07-01",
@@ -80588,7 +80620,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-23|2027-07-02",
@@ -80659,7 +80691,7 @@
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-23|2027-07-03",
@@ -80731,7 +80763,7 @@
           "best_ever": 989,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-23|2027-07-04",
@@ -80796,13 +80828,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:09:09Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-23|2027-07-05",
@@ -80874,7 +80907,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-23|2027-07-06",
@@ -80946,7 +80979,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-23|2027-07-07",
@@ -81018,7 +81051,7 @@
           "best_ever": 1000,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-23|2027-07-08",
@@ -81090,7 +81123,7 @@
           "best_ever": 1000,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-24|2027-07-01",
@@ -81145,22 +81178,21 @@
           "dest": "CDG",
           "depart": "2027-06-24",
           "return": "2027-07-02",
-          "price": 1049,
+          "price": 1060,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:52:27Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:27:34Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1049,
-          "delta": 0,
+          "delta": 11,
           "best_ever": 1007,
           "best_ever_date": "2026-11-27",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-24|2027-07-02",
@@ -81231,7 +81263,7 @@
           "best_ever": 985,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-24|2027-07-03",
@@ -81303,7 +81335,7 @@
           "best_ever": 1000,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-24|2027-07-04",
@@ -81367,15 +81399,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T06:53:49Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-22T20:28:59Z",
+          "stale": false,
+          "error": null,
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 1000,
           "best_ever_date": "2026-11-27",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "hit_target": false
         },
         {
           "key": "par|EWR|CDG|2027-06-24|2027-07-05",
@@ -81440,13 +81471,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:09Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1009,
           "delta": 0,
           "best_ever": 1007,
           "best_ever_date": "2026-11-27",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-24|2027-07-06",
@@ -81511,13 +81543,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:02:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1060,
           "delta": 0,
           "best_ever": 1003,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-24|2027-07-07",
@@ -81589,7 +81622,7 @@
           "best_ever": 1000,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-24|2027-07-08",
@@ -81654,13 +81687,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:03:17Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 985,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-24|2027-07-09",
@@ -81731,7 +81765,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-25|2027-07-02",
@@ -81803,7 +81837,7 @@
           "best_ever": 1000,
           "best_ever_date": "2026-11-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-25|2027-07-03",
@@ -81874,7 +81908,7 @@
           "best_ever": 998,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-25|2027-07-04",
@@ -81939,13 +81973,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-21T22:08:11Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 1000,
           "delta": 0,
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-25|2027-07-05",
@@ -82017,7 +82052,7 @@
           "best_ever": 989,
           "best_ever_date": "2026-12-16",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-25|2027-07-06",
@@ -82089,7 +82124,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-25|2027-07-07",
@@ -82161,7 +82196,7 @@
           "best_ever": 998,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-25|2027-07-08",
@@ -82233,7 +82268,7 @@
           "best_ever": 980,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-25|2027-07-09",
@@ -82305,7 +82340,7 @@
           "best_ever": 996,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-21T22:00:26Z"
+          "last_attempt_at": "2026-12-22T20:20:55Z"
         },
         {
           "key": "par|EWR|CDG|2027-06-25|2027-07-10",
