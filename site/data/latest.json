@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:34:09Z",
+  "generated_at": "2026-12-23T00:43:53Z",
   "currency": "USD",
   "routes": [
     {
@@ -114581,7 +114581,7 @@
         14,
         15
       ],
-      "last_success": "2026-12-22T20:54:15Z",
+      "last_success": "2026-12-23T00:43:04Z",
       "target_hits": 0,
       "searches": [
         {
@@ -114654,7 +114654,7 @@
           "best_ever": 645,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-17|2027-05-25",
@@ -114726,7 +114726,7 @@
           "best_ever": 644,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-17|2027-05-26",
@@ -114797,7 +114797,7 @@
           "best_ever": 597,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-17|2027-05-27",
@@ -114868,7 +114868,7 @@
           "best_ever": 644,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-17|2027-05-28",
@@ -114931,13 +114931,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 644,
           "delta": 0,
           "best_ever": 644,
           "best_ever_date": "2026-12-06",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-17|2027-05-29",
@@ -115000,13 +115001,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:17Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-17|2027-05-30",
@@ -115078,7 +115080,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-17|2027-05-31",
@@ -115150,7 +115152,7 @@
           "best_ever": 645,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-17|2027-06-01",
@@ -115222,7 +115224,7 @@
           "best_ever": 644,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-18|2027-05-25",
@@ -115293,7 +115295,7 @@
           "best_ever": 644,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-18|2027-05-26",
@@ -115365,7 +115367,7 @@
           "best_ever": 597,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-18|2027-05-27",
@@ -115436,7 +115438,7 @@
           "best_ever": 644,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-18|2027-05-28",
@@ -115493,22 +115495,21 @@
           "dest": "BCN",
           "depart": "2027-05-18",
           "return": "2027-05-28",
-          "price": 644,
+          "price": 643,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:56:35Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 644,
-          "delta": 0,
-          "best_ever": 644,
-          "best_ever_date": "2026-12-06",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "delta": -1,
+          "best_ever": 643,
+          "best_ever_date": "2026-12-23",
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-18|2027-05-29",
@@ -115579,7 +115580,7 @@
           "best_ever": 669,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-18|2027-05-30",
@@ -115635,22 +115636,21 @@
           "dest": "BCN",
           "depart": "2027-05-18",
           "return": "2027-05-30",
-          "price": 668,
+          "price": 688,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:51:02Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:59Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
-          "delta": 0,
+          "delta": 20,
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-18|2027-05-31",
@@ -115707,22 +115707,21 @@
           "dest": "BCN",
           "depart": "2027-05-18",
           "return": "2027-05-31",
-          "price": 674,
+          "price": 673,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:57:56Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:42:25Z",
+          "stale": false,
+          "error": null,
           "prev_price": 674,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 645,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-18|2027-06-01",
@@ -115794,7 +115793,7 @@
           "best_ever": 644,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-18|2027-06-02",
@@ -115866,7 +115865,7 @@
           "best_ever": 644,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-19|2027-05-26",
@@ -115938,7 +115937,7 @@
           "best_ever": 597,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-19|2027-05-27",
@@ -116009,7 +116008,7 @@
           "best_ever": 644,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-19|2027-05-28",
@@ -116074,13 +116073,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:08Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 687,
           "delta": 0,
           "best_ever": 644,
           "best_ever_date": "2026-12-15",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-19|2027-05-29",
@@ -116152,7 +116152,7 @@
           "best_ever": 672,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-19|2027-05-30",
@@ -116223,7 +116223,7 @@
           "best_ever": 680,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-19|2027-05-31",
@@ -116286,15 +116286,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T23:04:14Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:59Z",
+          "stale": false,
+          "error": null,
           "prev_price": 690,
           "delta": 0,
           "best_ever": 645,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-19|2027-06-01",
@@ -116365,7 +116364,7 @@
           "best_ever": 644,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-19|2027-06-02",
@@ -116436,7 +116435,7 @@
           "best_ever": 644,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-19|2027-06-03",
@@ -116508,7 +116507,7 @@
           "best_ever": 644,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-20|2027-05-27",
@@ -116564,22 +116563,21 @@
           "dest": "BCN",
           "depart": "2027-05-20",
           "return": "2027-05-27",
-          "price": 707,
+          "price": 663,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:41:06Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:40:20Z",
+          "stale": false,
+          "error": null,
           "prev_price": 707,
-          "delta": 0,
-          "best_ever": 664,
-          "best_ever_date": "2026-12-06",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "delta": -44,
+          "best_ever": 663,
+          "best_ever_date": "2026-12-23",
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-20|2027-05-28",
@@ -116650,7 +116648,7 @@
           "best_ever": 664,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-20|2027-05-29",
@@ -116715,13 +116713,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:08Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-20|2027-05-30",
@@ -116784,15 +116783,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:56:35Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-20|2027-05-31",
@@ -116856,15 +116854,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:57:02Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
           "delta": 0,
           "best_ever": 665,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-20|2027-06-01",
@@ -116936,7 +116933,7 @@
           "best_ever": 664,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-20|2027-06-02",
@@ -117007,7 +117004,7 @@
           "best_ever": 664,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-20|2027-06-03",
@@ -117078,7 +117075,7 @@
           "best_ever": 664,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-20|2027-06-04",
@@ -117150,7 +117147,7 @@
           "best_ever": 664,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-21|2027-05-28",
@@ -117221,7 +117218,7 @@
           "best_ever": 709,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-21|2027-05-29",
@@ -117292,7 +117289,7 @@
           "best_ever": 729,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-21|2027-05-30",
@@ -117356,13 +117353,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:08Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 722,
           "delta": 0,
           "best_ever": 722,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-21|2027-05-31",
@@ -117426,13 +117424,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 722,
           "delta": 0,
           "best_ever": 709,
           "best_ever_date": "2026-12-12",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-21|2027-06-01",
@@ -117495,13 +117494,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 722,
           "delta": 0,
           "best_ever": 709,
           "best_ever_date": "2026-12-12",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-21|2027-06-02",
@@ -117563,7 +117563,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:09:17Z",
+          "fetched_at": "2026-12-23T00:41:59Z",
           "stale": false,
           "error": null,
           "prev_price": 722,
@@ -117641,7 +117641,7 @@
           "best_ever": 709,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-21|2027-06-04",
@@ -117713,7 +117713,7 @@
           "best_ever": 709,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-21|2027-06-05",
@@ -117785,7 +117785,7 @@
           "best_ever": 709,
           "best_ever_date": "2026-12-12",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-22|2027-05-29",
@@ -117856,7 +117856,7 @@
           "best_ever": 669,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-22|2027-05-30",
@@ -117928,7 +117928,7 @@
           "best_ever": 688,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-22|2027-05-31",
@@ -117998,7 +117998,7 @@
           "best_ever": 669,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-22|2027-06-01",
@@ -118063,13 +118063,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 709,
           "delta": 0,
           "best_ever": 669,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-22|2027-06-02",
@@ -118133,15 +118134,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:57:02Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 688,
           "delta": 0,
           "best_ever": 669,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-22|2027-06-03",
@@ -118212,7 +118212,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-22|2027-06-04",
@@ -118275,13 +118275,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:03:46Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 709,
           "delta": 0,
           "best_ever": 669,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-22|2027-06-05",
@@ -118353,7 +118354,7 @@
           "best_ever": 669,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-22|2027-06-06",
@@ -118424,7 +118425,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-23|2027-05-30",
@@ -118495,7 +118496,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-23|2027-05-31",
@@ -118567,7 +118568,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-23|2027-06-01",
@@ -118631,13 +118632,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:02:36Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 659,
           "delta": 0,
           "best_ever": 659,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-23|2027-06-02",
@@ -118692,22 +118694,21 @@
           "dest": "BCN",
           "depart": "2027-05-23",
           "return": "2027-06-02",
-          "price": 688,
+          "price": 658,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:56:35Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 688,
-          "delta": 0,
-          "best_ever": 688,
-          "best_ever_date": "2026-12-20",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "delta": -30,
+          "best_ever": 658,
+          "best_ever_date": "2026-12-23",
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-23|2027-06-03",
@@ -118779,7 +118780,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-23|2027-06-04",
@@ -118849,7 +118850,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-15",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-23|2027-06-05",
@@ -118913,15 +118914,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T23:05:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:42:25Z",
+          "stale": false,
+          "error": null,
           "prev_price": 688,
           "delta": 0,
           "best_ever": 688,
           "best_ever_date": "2026-12-20",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-23|2027-06-06",
@@ -118978,22 +118978,21 @@
           "dest": "BCN",
           "depart": "2027-05-23",
           "return": "2027-06-06",
-          "price": 668,
+          "price": 688,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:51:58Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:42:48Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
-          "delta": 0,
+          "delta": 20,
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-23|2027-06-07",
@@ -119065,7 +119064,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-24|2027-05-31",
@@ -119136,7 +119135,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-24|2027-06-01",
@@ -119201,13 +119200,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:07:50Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 688,
           "delta": 0,
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-24|2027-06-02",
@@ -119271,13 +119271,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 688,
           "delta": 0,
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-24|2027-06-03",
@@ -119340,7 +119341,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:08:30Z",
+          "fetched_at": "2026-12-23T00:41:10Z",
           "stale": false,
           "error": null,
           "prev_price": 688,
@@ -119417,7 +119418,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-24|2027-06-05",
@@ -119489,7 +119490,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-24|2027-06-06",
@@ -119544,22 +119545,21 @@
           "dest": "BCN",
           "depart": "2027-05-24",
           "return": "2027-06-06",
-          "price": 722,
+          "price": 713,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:43:13Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:42:25Z",
+          "stale": false,
+          "error": null,
           "prev_price": 722,
-          "delta": 0,
+          "delta": -9,
           "best_ever": 680,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-24|2027-06-07",
@@ -119631,7 +119631,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-24|2027-06-08",
@@ -119703,7 +119703,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-25|2027-06-01",
@@ -119774,7 +119774,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-25|2027-06-02",
@@ -119845,7 +119845,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-25|2027-06-03",
@@ -119917,7 +119917,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-25|2027-06-04",
@@ -119981,13 +119981,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-25|2027-06-05",
@@ -120050,7 +120051,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:08:53Z",
+          "fetched_at": "2026-12-23T00:41:37Z",
           "stale": false,
           "error": null,
           "prev_price": 668,
@@ -120114,22 +120115,21 @@
           "dest": "BCN",
           "depart": "2027-05-25",
           "return": "2027-06-06",
-          "price": 688,
+          "price": 668,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T23:04:22Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:59Z",
+          "stale": false,
+          "error": null,
           "prev_price": 688,
-          "delta": 0,
-          "best_ever": 680,
-          "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "delta": -20,
+          "best_ever": 668,
+          "best_ever_date": "2026-12-23",
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-25|2027-06-07",
@@ -120201,7 +120201,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-25|2027-06-08",
@@ -120273,7 +120273,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-25|2027-06-09",
@@ -120345,7 +120345,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-26|2027-06-02",
@@ -120417,7 +120417,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-26|2027-06-03",
@@ -120488,7 +120488,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-26|2027-06-04",
@@ -120559,7 +120559,7 @@
           "best_ever": 690,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-26|2027-06-05",
@@ -120615,22 +120615,21 @@
           "dest": "BCN",
           "depart": "2027-05-26",
           "return": "2027-06-05",
-          "price": 776,
+          "price": 713,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:42:12Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 776,
-          "delta": 0,
+          "delta": -63,
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-26|2027-06-06",
@@ -120695,13 +120694,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 688,
           "delta": 0,
           "best_ever": 688,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-26|2027-06-07",
@@ -120772,7 +120772,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-26|2027-06-08",
@@ -120843,7 +120843,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-26|2027-06-09",
@@ -120915,7 +120915,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-26|2027-06-10",
@@ -120987,7 +120987,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-27|2027-06-03",
@@ -121058,7 +121058,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-27|2027-06-04",
@@ -121130,7 +121130,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-27|2027-06-05",
@@ -121202,7 +121202,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-27|2027-06-06",
@@ -121266,15 +121266,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:50:17Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-27|2027-06-07",
@@ -121339,13 +121338,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-27|2027-06-08",
@@ -121416,7 +121416,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-27|2027-06-09",
@@ -121488,7 +121488,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-27|2027-06-10",
@@ -121560,7 +121560,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-27|2027-06-11",
@@ -121632,7 +121632,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-28|2027-06-04",
@@ -121703,7 +121703,7 @@
           "best_ever": 727,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-28|2027-06-05",
@@ -121775,7 +121775,7 @@
           "best_ever": 727,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-28|2027-06-06",
@@ -121838,7 +121838,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:08:15Z",
+          "fetched_at": "2026-12-23T00:40:51Z",
           "stale": false,
           "error": null,
           "prev_price": 818,
@@ -121900,18 +121900,18 @@
           "dest": "BCN",
           "depart": "2027-05-28",
           "return": "2027-06-07",
-          "price": 794,
+          "price": 793,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:08:30Z",
+          "fetched_at": "2026-12-23T00:41:10Z",
           "stale": false,
           "error": null,
           "prev_price": 794,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 727,
           "best_ever_date": "2026-12-01",
           "hit_target": false
@@ -121985,7 +121985,7 @@
           "best_ever": 727,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-28|2027-06-09",
@@ -122049,7 +122049,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:09:17Z",
+          "fetched_at": "2026-12-23T00:41:59Z",
           "stale": false,
           "error": null,
           "prev_price": 818,
@@ -122121,13 +122121,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 794,
           "delta": 0,
           "best_ever": 727,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-28|2027-06-11",
@@ -122192,13 +122193,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 818,
           "delta": 0,
           "best_ever": 726,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-28|2027-06-12",
@@ -122269,7 +122271,7 @@
           "best_ever": 729,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-29|2027-06-05",
@@ -122340,7 +122342,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-29|2027-06-06",
@@ -122412,7 +122414,7 @@
           "best_ever": 688,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-29|2027-06-07",
@@ -122484,7 +122486,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-29|2027-06-08",
@@ -122539,20 +122541,20 @@
           "dest": "BCN",
           "depart": "2027-05-29",
           "return": "2027-06-08",
-          "price": 688,
+          "price": 668,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:08:30Z",
+          "fetched_at": "2026-12-23T00:41:10Z",
           "stale": false,
           "error": null,
           "prev_price": 688,
-          "delta": 0,
-          "best_ever": 688,
-          "best_ever_date": "2026-12-18",
+          "delta": -20,
+          "best_ever": 668,
+          "best_ever_date": "2026-12-23",
           "hit_target": false
         },
         {
@@ -122609,20 +122611,20 @@
           "dest": "BCN",
           "depart": "2027-05-29",
           "return": "2027-06-09",
-          "price": 688,
+          "price": 668,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:08:53Z",
+          "fetched_at": "2026-12-23T00:41:37Z",
           "stale": false,
           "error": null,
           "prev_price": 688,
-          "delta": 0,
-          "best_ever": 688,
-          "best_ever_date": "2026-12-20",
+          "delta": -20,
+          "best_ever": 668,
+          "best_ever_date": "2026-12-23",
           "hit_target": false
         },
         {
@@ -122695,7 +122697,7 @@
           "best_ever": 688,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-29|2027-06-11",
@@ -122767,7 +122769,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-29|2027-06-12",
@@ -122839,7 +122841,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-29|2027-06-13",
@@ -122896,22 +122898,21 @@
           "dest": "BCN",
           "depart": "2027-05-29",
           "return": "2027-06-13",
-          "price": 688,
+          "price": 668,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T23:31:18Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:43:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 688,
-          "delta": 0,
-          "best_ever": 688,
-          "best_ever_date": "2026-12-18",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "delta": -20,
+          "best_ever": 668,
+          "best_ever_date": "2026-12-23",
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-30|2027-06-06",
@@ -122982,7 +122983,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-30|2027-06-07",
@@ -123053,7 +123054,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-30|2027-06-08",
@@ -123118,13 +123119,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-30|2027-06-09",
@@ -123188,15 +123190,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:56:35Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-30|2027-06-10",
@@ -123259,13 +123260,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-30|2027-06-11",
@@ -123322,22 +123324,21 @@
           "dest": "BCN",
           "depart": "2027-05-30",
           "return": "2027-06-11",
-          "price": 775,
+          "price": 668,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:42:56Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:59Z",
+          "stale": false,
+          "error": null,
           "prev_price": 775,
-          "delta": 0,
-          "best_ever": 690,
-          "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "delta": -107,
+          "best_ever": 668,
+          "best_ever_date": "2026-12-23",
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-30|2027-06-12",
@@ -123401,13 +123402,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-30|2027-06-13",
@@ -123479,7 +123481,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-30|2027-06-14",
@@ -123551,7 +123553,7 @@
           "best_ever": 690,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-31|2027-06-07",
@@ -123623,7 +123625,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-31|2027-06-08",
@@ -123694,7 +123696,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-31|2027-06-09",
@@ -123758,13 +123760,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 719,
           "delta": 0,
           "best_ever": 689,
           "best_ever_date": "2026-12-06",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-31|2027-06-10",
@@ -123819,22 +123822,21 @@
           "dest": "BCN",
           "depart": "2027-05-31",
           "return": "2027-06-10",
-          "price": 689,
+          "price": 688,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:50:17Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 689,
-          "delta": 0,
-          "best_ever": 689,
-          "best_ever_date": "2026-12-06",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "delta": -1,
+          "best_ever": 688,
+          "best_ever_date": "2026-12-23",
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-05-31|2027-06-11",
@@ -123898,13 +123900,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 719,
           "delta": 0,
           "best_ever": 689,
           "best_ever_date": "2026-12-06",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-31|2027-06-12",
@@ -123975,7 +123978,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-31|2027-06-13",
@@ -124046,7 +124049,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-31|2027-06-14",
@@ -124118,7 +124121,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-05-31|2027-06-15",
@@ -124190,7 +124193,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-01|2027-06-08",
@@ -124262,7 +124265,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-01|2027-06-09",
@@ -124334,7 +124337,7 @@
           "best_ever": 688,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-01|2027-06-10",
@@ -124406,7 +124409,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-01|2027-06-11",
@@ -124477,7 +124480,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-01|2027-06-12",
@@ -124540,7 +124543,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:08:53Z",
+          "fetched_at": "2026-12-23T00:41:37Z",
           "stale": false,
           "error": null,
           "prev_price": 688,
@@ -124602,22 +124605,21 @@
           "dest": "BCN",
           "depart": "2027-06-01",
           "return": "2027-06-13",
-          "price": 668,
+          "price": 688,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T23:30:23Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:59Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
-          "delta": 0,
+          "delta": 20,
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-01|2027-06-14",
@@ -124682,13 +124684,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 688,
           "delta": 0,
           "best_ever": 688,
           "best_ever_date": "2026-12-19",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-01|2027-06-15",
@@ -124759,7 +124762,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-01|2027-06-16",
@@ -124830,7 +124833,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-02|2027-06-09",
@@ -124901,7 +124904,7 @@
           "best_ever": 723,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-02|2027-06-10",
@@ -124973,7 +124976,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-02|2027-06-11",
@@ -125037,13 +125040,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-02|2027-06-12",
@@ -125108,13 +125112,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-20",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-02|2027-06-13",
@@ -125179,13 +125184,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-02|2027-06-14",
@@ -125248,7 +125254,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:09:17Z",
+          "fetched_at": "2026-12-23T00:41:59Z",
           "stale": false,
           "error": null,
           "prev_price": 668,
@@ -125327,7 +125333,7 @@
           "best_ever": 723,
           "best_ever_date": "2026-12-14",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-02|2027-06-16",
@@ -125384,22 +125390,21 @@
           "dest": "BCN",
           "depart": "2027-06-02",
           "return": "2027-06-16",
-          "price": 730,
+          "price": 668,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:43:30Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:42:48Z",
+          "stale": false,
+          "error": null,
           "prev_price": 730,
-          "delta": 0,
-          "best_ever": 723,
-          "best_ever_date": "2026-12-14",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "delta": -62,
+          "best_ever": 668,
+          "best_ever_date": "2026-12-23",
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-02|2027-06-17",
@@ -125471,7 +125476,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-03|2027-06-10",
@@ -125543,7 +125548,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-03|2027-06-11",
@@ -125614,7 +125619,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-03|2027-06-12",
@@ -125677,7 +125682,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:08:15Z",
+          "fetched_at": "2026-12-23T00:40:51Z",
           "stale": false,
           "error": null,
           "prev_price": 668,
@@ -125746,15 +125751,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:50:17Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-03|2027-06-14",
@@ -125818,13 +125822,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-03|2027-06-15",
@@ -125895,7 +125900,7 @@
           "best_ever": 680,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-03|2027-06-16",
@@ -125960,13 +125965,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-20",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-03|2027-06-17",
@@ -126038,7 +126044,7 @@
           "best_ever": 680,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-03|2027-06-18",
@@ -126110,7 +126116,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-04|2027-06-11",
@@ -126181,7 +126187,7 @@
           "best_ever": 709,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-04|2027-06-12",
@@ -126252,7 +126258,7 @@
           "best_ever": 721,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-04|2027-06-13",
@@ -126315,13 +126321,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 736,
           "delta": 0,
           "best_ever": 730,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-04|2027-06-14",
@@ -126392,7 +126399,7 @@
           "best_ever": 709,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-04|2027-06-15",
@@ -126456,13 +126463,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 722,
           "delta": 0,
           "best_ever": 709,
           "best_ever_date": "2026-12-06",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-04|2027-06-16",
@@ -126534,7 +126542,7 @@
           "best_ever": 709,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-04|2027-06-17",
@@ -126606,7 +126614,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-04|2027-06-18",
@@ -126678,7 +126686,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-04|2027-06-19",
@@ -126742,15 +126750,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:52:28Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:43:04Z",
+          "stale": false,
+          "error": null,
           "prev_price": 736,
           "delta": 0,
           "best_ever": 736,
           "best_ever_date": "2026-12-19",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-05|2027-06-12",
@@ -126822,7 +126829,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-05|2027-06-13",
@@ -126894,7 +126901,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-05|2027-06-14",
@@ -126959,13 +126966,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-20",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-05|2027-06-15",
@@ -127028,15 +127036,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:56:35Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-05|2027-06-16",
@@ -127106,7 +127113,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-05|2027-06-17",
@@ -127178,7 +127185,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-05|2027-06-18",
@@ -127241,15 +127248,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T23:05:08Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:42:25Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
           "delta": 0,
           "best_ever": 668,
           "best_ever_date": "2026-12-19",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-05|2027-06-19",
@@ -127321,7 +127327,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-05|2027-06-20",
@@ -127393,7 +127399,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-06|2027-06-13",
@@ -127465,7 +127471,7 @@
           "best_ever": 668,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-06|2027-06-14",
@@ -127537,7 +127543,7 @@
           "best_ever": 659,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-06|2027-06-15",
@@ -127607,7 +127613,7 @@
           "best_ever": 659,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-06|2027-06-16",
@@ -127671,15 +127677,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:50:17Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
           "delta": 0,
           "best_ever": 659,
           "best_ever_date": "2026-12-06",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-06|2027-06-17",
@@ -127742,15 +127747,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:57:02Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
           "delta": 0,
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-06|2027-06-18",
@@ -127821,7 +127825,7 @@
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-06|2027-06-19",
@@ -127893,7 +127897,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-06|2027-06-20",
@@ -127965,7 +127969,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-06|2027-06-21",
@@ -128037,7 +128041,7 @@
           "best_ever": 730,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-07|2027-06-14",
@@ -128109,7 +128113,7 @@
           "best_ever": 659,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-07|2027-06-15",
@@ -128181,7 +128185,7 @@
           "best_ever": 659,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-07|2027-06-16",
@@ -128237,18 +128241,18 @@
           "dest": "BCN",
           "depart": "2027-06-07",
           "return": "2027-06-16",
-          "price": 659,
+          "price": 688,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:08:15Z",
+          "fetched_at": "2026-12-23T00:40:51Z",
           "stale": false,
           "error": null,
           "prev_price": 659,
-          "delta": 0,
+          "delta": 29,
           "best_ever": 659,
           "best_ever_date": "2026-12-06",
           "hit_target": false
@@ -128307,22 +128311,21 @@
           "dest": "BCN",
           "depart": "2027-06-07",
           "return": "2027-06-17",
-          "price": 719,
+          "price": 743,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:50:17Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 719,
-          "delta": 0,
+          "delta": 24,
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-07|2027-06-18",
@@ -128387,13 +128390,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:53Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 709,
           "delta": 0,
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-07|2027-06-19",
@@ -128450,22 +128454,21 @@
           "dest": "BCN",
           "depart": "2027-06-07",
           "return": "2027-06-19",
-          "price": 738,
+          "price": 743,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T23:04:52Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:59Z",
+          "stale": false,
+          "error": null,
           "prev_price": 738,
-          "delta": 0,
+          "delta": 5,
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-07|2027-06-20",
@@ -128537,7 +128540,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-07|2027-06-21",
@@ -128609,7 +128612,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-07|2027-06-22",
@@ -128681,7 +128684,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-08|2027-06-15",
@@ -128753,7 +128756,7 @@
           "best_ever": 659,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-08|2027-06-16",
@@ -128818,13 +128821,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:02:16Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 659,
           "delta": 0,
           "best_ever": 659,
           "best_ever_date": "2026-12-06",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-08|2027-06-17",
@@ -128888,13 +128892,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 719,
           "delta": 0,
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-08|2027-06-18",
@@ -128959,13 +128964,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 709,
           "delta": 0,
           "best_ever": 660,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-08|2027-06-19",
@@ -129021,22 +129027,21 @@
           "dest": "BCN",
           "depart": "2027-06-08",
           "return": "2027-06-19",
-          "price": 668,
+          "price": 736,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T23:29:56Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 668,
-          "delta": 0,
+          "delta": 68,
           "best_ever": 668,
           "best_ever_date": "2026-12-18",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-08|2027-06-20",
@@ -129108,7 +129113,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-08|2027-06-21",
@@ -129173,13 +129178,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 736,
           "delta": 0,
           "best_ever": 734,
           "best_ever_date": "2026-12-01",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-08|2027-06-22",
@@ -129251,7 +129257,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-08|2027-06-23",
@@ -129323,7 +129329,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-10",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-09|2027-06-16",
@@ -129395,7 +129401,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-09|2027-06-17",
@@ -129467,7 +129473,7 @@
           "best_ever": 688,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-09|2027-06-18",
@@ -129531,13 +129537,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 713,
           "delta": 0,
           "best_ever": 688,
           "best_ever_date": "2026-12-18",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-09|2027-06-19",
@@ -129599,15 +129606,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:56:35Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 688,
           "delta": 0,
           "best_ever": 688,
           "best_ever_date": "2026-12-20",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-09|2027-06-20",
@@ -129670,13 +129676,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:03:10Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 713,
           "delta": 0,
           "best_ever": 688,
           "best_ever_date": "2026-12-18",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-09|2027-06-21",
@@ -129741,13 +129748,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:17Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 713,
           "delta": 0,
           "best_ever": 713,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-09|2027-06-22",
@@ -129819,7 +129827,7 @@
           "best_ever": 688,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-09|2027-06-23",
@@ -129891,7 +129899,7 @@
           "best_ever": 713,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-09|2027-06-24",
@@ -129963,7 +129971,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-10|2027-06-17",
@@ -130035,7 +130043,7 @@
           "best_ever": 688,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-10|2027-06-18",
@@ -130107,7 +130115,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-10|2027-06-19",
@@ -130171,13 +130179,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 688,
           "delta": 0,
           "best_ever": 688,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-10|2027-06-20",
@@ -130232,18 +130241,18 @@
           "dest": "BCN",
           "depart": "2027-06-10",
           "return": "2027-06-20",
-          "price": 688,
+          "price": 743,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:08:30Z",
+          "fetched_at": "2026-12-23T00:41:10Z",
           "stale": false,
           "error": null,
           "prev_price": 688,
-          "delta": 0,
+          "delta": 55,
           "best_ever": 688,
           "best_ever_date": "2026-12-22",
           "hit_target": false
@@ -130302,22 +130311,21 @@
           "dest": "BCN",
           "depart": "2027-06-10",
           "return": "2027-06-21",
-          "price": 734,
+          "price": 743,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T01:37:27Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 734,
-          "delta": 0,
+          "delta": 9,
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-10|2027-06-22",
@@ -130382,13 +130390,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:17Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 688,
           "delta": 0,
           "best_ever": 688,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-10|2027-06-23",
@@ -130445,18 +130454,18 @@
           "dest": "BCN",
           "depart": "2027-06-10",
           "return": "2027-06-23",
-          "price": 688,
+          "price": 743,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:09:40Z",
+          "fetched_at": "2026-12-23T00:42:25Z",
           "stale": false,
           "error": null,
           "prev_price": 688,
-          "delta": 0,
+          "delta": 55,
           "best_ever": 688,
           "best_ever_date": "2026-12-22",
           "hit_target": false
@@ -130531,7 +130540,7 @@
           "best_ever": 713,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-10|2027-06-25",
@@ -130603,7 +130612,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-11|2027-06-18",
@@ -130674,7 +130683,7 @@
           "best_ever": 710,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-11|2027-06-19",
@@ -130745,7 +130754,7 @@
           "best_ever": 766,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-11|2027-06-20",
@@ -130809,13 +130818,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 766,
           "delta": 0,
           "best_ever": 766,
           "best_ever_date": "2026-12-19",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-11|2027-06-21",
@@ -130878,13 +130888,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:30Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 766,
           "delta": 0,
           "best_ever": 766,
           "best_ever_date": "2026-12-19",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-11|2027-06-22",
@@ -130948,13 +130959,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 766,
           "delta": 0,
           "best_ever": 766,
           "best_ever_date": "2026-12-20",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-11|2027-06-23",
@@ -131025,7 +131037,7 @@
           "best_ever": 785,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-11|2027-06-24",
@@ -131090,13 +131102,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 766,
           "delta": 0,
           "best_ever": 766,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-11|2027-06-25",
@@ -131167,7 +131180,7 @@
           "best_ever": 766,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-11|2027-06-26",
@@ -131239,7 +131252,7 @@
           "best_ever": 834,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-12|2027-06-19",
@@ -131311,7 +131324,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-12|2027-06-20",
@@ -131383,7 +131396,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-12|2027-06-21",
@@ -131454,7 +131467,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-12|2027-06-22",
@@ -131516,15 +131529,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:50:17Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-19",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-12|2027-06-23",
@@ -131587,15 +131599,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T23:29:56Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:37Z",
+          "stale": false,
+          "error": null,
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-18",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-12|2027-06-24",
@@ -131660,13 +131671,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:17Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-12|2027-06-25",
@@ -131738,7 +131750,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-12|2027-06-26",
@@ -131810,7 +131822,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-12|2027-06-27",
@@ -131882,7 +131894,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-13|2027-06-20",
@@ -131939,22 +131951,21 @@
           "dest": "BCN",
           "depart": "2027-06-13",
           "return": "2027-06-20",
-          "price": 754,
+          "price": 733,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:41:06Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:40:20Z",
+          "stale": false,
+          "error": null,
           "prev_price": 754,
-          "delta": 0,
-          "best_ever": 754,
-          "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "delta": -21,
+          "best_ever": 733,
+          "best_ever_date": "2026-12-23",
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-13|2027-06-21",
@@ -132025,7 +132036,7 @@
           "best_ever": 730,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-13|2027-06-22",
@@ -132088,13 +132099,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-19",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-13|2027-06-23",
@@ -132156,15 +132168,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T23:29:37Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 733,
           "delta": 0,
           "best_ever": 730,
           "best_ever_date": "2026-12-09",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-13|2027-06-24",
@@ -132236,7 +132247,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-13|2027-06-25",
@@ -132300,7 +132311,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:09:17Z",
+          "fetched_at": "2026-12-23T00:41:59Z",
           "stale": false,
           "error": null,
           "prev_price": 733,
@@ -132379,7 +132390,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-13|2027-06-27",
@@ -132451,7 +132462,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-13|2027-06-28",
@@ -132523,7 +132534,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-14|2027-06-21",
@@ -132595,7 +132606,7 @@
           "best_ever": 730,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-14|2027-06-22",
@@ -132667,7 +132678,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-14|2027-06-23",
@@ -132731,13 +132742,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 733,
           "delta": 0,
           "best_ever": 730,
           "best_ever_date": "2026-12-09",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-14|2027-06-24",
@@ -132800,7 +132812,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:08:30Z",
+          "fetched_at": "2026-12-23T00:41:10Z",
           "stale": false,
           "error": null,
           "prev_price": 733,
@@ -132878,7 +132890,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-14|2027-06-26",
@@ -132935,22 +132947,21 @@
           "dest": "BCN",
           "depart": "2027-06-14",
           "return": "2027-06-26",
-          "price": 753,
+          "price": 733,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:51:18Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:59Z",
+          "stale": false,
+          "error": null,
           "prev_price": 753,
-          "delta": 0,
-          "best_ever": 734,
-          "best_ever_date": "2026-12-02",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "delta": -20,
+          "best_ever": 733,
+          "best_ever_date": "2026-12-23",
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-14|2027-06-27",
@@ -133022,7 +133033,7 @@
           "best_ever": 736,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-14|2027-06-28",
@@ -133094,7 +133105,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-14|2027-06-29",
@@ -133166,7 +133177,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-15|2027-06-22",
@@ -133238,7 +133249,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-15|2027-06-23",
@@ -133310,7 +133321,7 @@
           "best_ever": 730,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-15|2027-06-24",
@@ -133374,13 +133385,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-19",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-15|2027-06-25",
@@ -133452,7 +133464,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-15|2027-06-26",
@@ -133523,7 +133535,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-15|2027-06-27",
@@ -133587,15 +133599,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:57:33Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:59Z",
+          "stale": false,
+          "error": null,
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-19",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-15|2027-06-28",
@@ -133666,7 +133677,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-15|2027-06-29",
@@ -133723,22 +133734,21 @@
           "dest": "BCN",
           "depart": "2027-06-15",
           "return": "2027-06-29",
-          "price": 734,
+          "price": 733,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-17T01:38:34Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:42:48Z",
+          "stale": false,
+          "error": null,
           "prev_price": 734,
-          "delta": 0,
-          "best_ever": 734,
-          "best_ever_date": "2026-12-05",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "delta": -1,
+          "best_ever": 733,
+          "best_ever_date": "2026-12-23",
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-15|2027-06-30",
@@ -133810,7 +133820,7 @@
           "best_ever": 779,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-16|2027-06-23",
@@ -133881,7 +133891,7 @@
           "best_ever": 730,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-16|2027-06-24",
@@ -133953,7 +133963,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-16|2027-06-25",
@@ -134024,7 +134034,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-16|2027-06-26",
@@ -134086,15 +134096,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:50:32Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:10Z",
+          "stale": false,
+          "error": null,
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-18",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-16|2027-06-27",
@@ -134158,13 +134167,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:07Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-18",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-16|2027-06-28",
@@ -134227,15 +134237,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-19T22:51:18Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-23T00:41:59Z",
+          "stale": false,
+          "error": null,
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-19",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "hit_target": false
         },
         {
           "key": "bcn|BOS|BCN|2027-06-16|2027-06-29",
@@ -134307,7 +134316,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-16|2027-06-30",
@@ -134379,7 +134388,7 @@
           "best_ever": 779,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-16|2027-07-01",
@@ -134451,7 +134460,7 @@
           "best_ever": 765,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-17|2027-06-24",
@@ -134523,7 +134532,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-17|2027-06-25",
@@ -134594,7 +134603,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-17|2027-06-26",
@@ -134659,13 +134668,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-19",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-17|2027-06-27",
@@ -134728,13 +134738,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-17|2027-06-28",
@@ -134805,7 +134816,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-17|2027-06-29",
@@ -134876,7 +134887,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-17|2027-06-30",
@@ -134947,7 +134958,7 @@
           "best_ever": 779,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-17|2027-07-01",
@@ -135018,7 +135029,7 @@
           "best_ever": 778,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-17|2027-07-02",
@@ -135090,7 +135101,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-18|2027-06-25",
@@ -135162,7 +135173,7 @@
           "best_ever": 802,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-18|2027-06-26",
@@ -135234,7 +135245,7 @@
           "best_ever": 801,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-18|2027-06-27",
@@ -135298,13 +135309,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 801,
           "delta": 0,
           "best_ever": 801,
           "best_ever_date": "2026-12-18",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-18|2027-06-28",
@@ -135367,13 +135379,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 801,
           "delta": 0,
           "best_ever": 801,
           "best_ever_date": "2026-12-22",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-18|2027-06-29",
@@ -135436,7 +135449,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:09:07Z",
+          "fetched_at": "2026-12-23T00:41:51Z",
           "stale": false,
           "error": null,
           "prev_price": 801,
@@ -135500,18 +135513,18 @@
           "dest": "BCN",
           "depart": "2027-06-18",
           "return": "2027-06-30",
-          "price": 887,
+          "price": 886,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:09:30Z",
+          "fetched_at": "2026-12-23T00:42:18Z",
           "stale": false,
           "error": null,
           "prev_price": 887,
-          "delta": 0,
+          "delta": -1,
           "best_ever": 845,
           "best_ever_date": "2026-11-30",
           "hit_target": false
@@ -135586,7 +135599,7 @@
           "best_ever": 815,
           "best_ever_date": "2026-11-30",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-18|2027-07-02",
@@ -135658,7 +135671,7 @@
           "best_ever": 801,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-18|2027-07-03",
@@ -135729,7 +135742,7 @@
           "best_ever": 822,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-19|2027-06-26",
@@ -135801,7 +135814,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-19|2027-06-27",
@@ -135873,7 +135886,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-19|2027-06-28",
@@ -135937,13 +135950,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-18",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-19|2027-06-29",
@@ -136005,7 +136019,7 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:08:43Z",
+          "fetched_at": "2026-12-23T00:41:29Z",
           "stale": false,
           "error": null,
           "prev_price": 733,
@@ -136084,7 +136098,7 @@
           "best_ever": 779,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-19|2027-07-01",
@@ -136154,7 +136168,7 @@
           "best_ever": 779,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-19|2027-07-02",
@@ -136219,13 +136233,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:09:40Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 733,
           "delta": 0,
           "best_ever": 733,
           "best_ever_date": "2026-12-19",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-19|2027-07-03",
@@ -136297,7 +136312,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-19|2027-07-04",
@@ -136369,7 +136384,7 @@
           "best_ever": 779,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-20|2027-06-27",
@@ -136441,7 +136456,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-20|2027-06-28",
@@ -136513,7 +136528,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-20|2027-06-29",
@@ -136583,7 +136598,7 @@
           "best_ever": 733,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-20|2027-06-30",
@@ -136648,13 +136663,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:08:43Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 794,
           "delta": 0,
           "best_ever": 779,
           "best_ever_date": "2026-12-05",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-20|2027-07-01",
@@ -136710,18 +136726,18 @@
           "dest": "BCN",
           "depart": "2027-06-20",
           "return": "2027-07-01",
-          "price": 808,
+          "price": 778,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-22T02:09:07Z",
+          "fetched_at": "2026-12-23T00:41:51Z",
           "stale": false,
           "error": null,
           "prev_price": 808,
-          "delta": 0,
+          "delta": -30,
           "best_ever": 765,
           "best_ever_date": "2026-11-24",
           "hit_target": false
@@ -136796,7 +136812,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-20|2027-07-03",
@@ -136868,7 +136884,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-20|2027-07-04",
@@ -136933,13 +136949,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-22T02:10:02Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 843,
           "delta": 0,
           "best_ever": 809,
           "best_ever_date": "2026-12-09",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         },
         {
           "key": "bcn|BOS|BCN|2027-06-20|2027-07-05",
@@ -137010,7 +137027,7 @@
           "best_ever": 734,
           "best_ever_date": "2026-12-05",
           "hit_target": false,
-          "last_attempt_at": "2026-12-22T02:01:58Z"
+          "last_attempt_at": "2026-12-23T00:34:51Z"
         }
       ],
       "cheapest": {
