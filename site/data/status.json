@@ -1,20 +1,20 @@
 {
-  "last_run": "2026-12-25T23:27:04Z",
-  "state": "degraded",
+  "last_run": "2026-12-25T23:33:40Z",
+  "state": "failed",
   "searches_planned": 189,
   "searches_attempted": 189,
-  "searches_succeeded": 40,
+  "searches_succeeded": 0,
   "errors": [
-    "JFK->BOG 2027-03-01: empty result",
-    "JFK->BOG 2027-03-01: empty result",
-    "JFK->BOG 2027-03-01: empty result",
-    "JFK->BOG 2027-03-01: empty result",
-    "JFK->BOG 2027-03-01: empty result",
-    "JFK->BOG 2027-03-01: empty result",
-    "JFK->BOG 2027-03-01: empty result",
-    "JFK->BOG 2027-03-02: empty result",
-    "JFK->BOG 2027-03-02: empty result",
-    "JFK->BOG 2027-03-02: empty result"
+    "JFK->MDE 2027-03-01: empty result",
+    "JFK->MDE 2027-03-01: empty result",
+    "JFK->MDE 2027-03-01: empty result",
+    "JFK->MDE 2027-03-01: empty result",
+    "JFK->MDE 2027-03-01: empty result",
+    "JFK->MDE 2027-03-01: empty result",
+    "JFK->MDE 2027-03-01: empty result",
+    "JFK->MDE 2027-03-01: empty result",
+    "JFK->MDE 2027-03-01: empty result",
+    "JFK->MDE 2027-03-02: empty result"
   ],
   "last_success": "2026-12-25T23:27:04Z",
   "coverage": {
@@ -25,7 +25,7 @@
     "mode": "price-pass",
     "date_calls": 18,
     "calendar_calls": 18,
-    "detail_calls": 3,
+    "detail_calls": 0,
     "origins": {
       "JFK": "merged"
     }
