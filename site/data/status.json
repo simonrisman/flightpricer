@@ -1,33 +1,33 @@
 {
-  "last_run": "2026-12-25T20:51:28Z",
+  "last_run": "2026-12-25T23:27:04Z",
   "state": "degraded",
-  "searches_planned": 540,
-  "searches_attempted": 540,
-  "searches_succeeded": 112,
+  "searches_planned": 189,
+  "searches_attempted": 189,
+  "searches_succeeded": 40,
   "errors": [
-    "BOS->FNC 2027-04-12: empty result",
-    "BOS->FNC 2027-04-12: empty result",
-    "BOS->FNC 2027-04-12: empty result",
-    "BOS->FNC 2027-04-12: empty result",
-    "BOS->FNC 2027-04-12: empty result",
-    "BOS->FNC 2027-04-12: empty result",
-    "BOS->FNC 2027-04-12: empty result",
-    "BOS->FNC 2027-04-12: Priced 0 of 2 dates — 1 of the 2 dates tried failed to load, so \"no flights\" cannot be concluded from the 1 that did. Reasons: the search page carried no ds:1 payload — Google may have changed the page shape, or served a consent/blocked page instead",
-    "BOS->FNC 2027-04-13: empty result",
-    "BOS->FNC 2027-04-13: empty result"
+    "JFK->BOG 2027-03-01: empty result",
+    "JFK->BOG 2027-03-01: empty result",
+    "JFK->BOG 2027-03-01: empty result",
+    "JFK->BOG 2027-03-01: empty result",
+    "JFK->BOG 2027-03-01: empty result",
+    "JFK->BOG 2027-03-01: empty result",
+    "JFK->BOG 2027-03-01: empty result",
+    "JFK->BOG 2027-03-02: empty result",
+    "JFK->BOG 2027-03-02: empty result",
+    "JFK->BOG 2027-03-02: empty result"
   ],
-  "last_success": "2026-12-25T20:51:28Z",
+  "last_success": "2026-12-25T23:27:04Z",
   "coverage": {
-    "total": 540,
-    "scheduled": 540,
+    "total": 189,
+    "scheduled": 189,
     "offset": 0,
-    "origin": "BOS",
+    "origin": "JFK",
     "mode": "price-pass",
-    "date_calls": 55,
-    "calendar_calls": 55,
+    "date_calls": 18,
+    "calendar_calls": 18,
     "detail_calls": 3,
     "origins": {
-      "BOS": "merged"
+      "JFK": "merged"
     }
   },
   "stopped_early": false
