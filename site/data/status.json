@@ -1,20 +1,20 @@
 {
-  "last_run": "2026-12-26T09:36:11Z",
-  "state": "degraded",
+  "last_run": "2026-12-26T09:43:03Z",
+  "state": "failed",
   "searches_planned": 189,
   "searches_attempted": 189,
-  "searches_succeeded": 27,
+  "searches_succeeded": 0,
   "errors": [
-    "EWR->BOG 2027-03-01: empty result",
-    "EWR->BOG 2027-03-01: empty result",
-    "EWR->BOG 2027-03-01: empty result",
-    "EWR->BOG 2027-03-01: empty result",
-    "EWR->BOG 2027-03-01: empty result",
-    "EWR->BOG 2027-03-01: empty result",
-    "EWR->BOG 2027-03-01: empty result",
-    "EWR->BOG 2027-03-01: empty result",
-    "EWR->BOG 2027-03-02: empty result",
-    "EWR->BOG 2027-03-02: empty result"
+    "EWR->MDE 2027-03-01: empty result",
+    "EWR->MDE 2027-03-01: empty result",
+    "EWR->MDE 2027-03-01: empty result",
+    "EWR->MDE 2027-03-01: empty result",
+    "EWR->MDE 2027-03-01: empty result",
+    "EWR->MDE 2027-03-01: empty result",
+    "EWR->MDE 2027-03-01: empty result",
+    "EWR->MDE 2027-03-01: empty result",
+    "EWR->MDE 2027-03-01: empty result",
+    "EWR->MDE 2027-03-02: empty result"
   ],
   "last_success": "2026-12-26T09:36:11Z",
   "coverage": {
@@ -23,9 +23,9 @@
     "offset": 0,
     "origin": "EWR",
     "mode": "price-pass",
-    "date_calls": 19,
-    "calendar_calls": 19,
-    "detail_calls": 3,
+    "date_calls": 18,
+    "calendar_calls": 18,
+    "detail_calls": 0,
     "origins": {
       "EWR": "merged"
     }
