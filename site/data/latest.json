@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:44:47Z",
+  "generated_at": "2026-12-31T00:53:29Z",
   "currency": "USD",
   "routes": [
     {
@@ -56293,7 +56293,7 @@
         14,
         15
       ],
-      "last_success": "2026-12-30T20:37:43Z",
+      "last_success": "2026-12-31T00:52:27Z",
       "target_hits": 0,
       "searches": [
         {
@@ -56366,7 +56366,7 @@
           "best_ever": 661,
           "best_ever_date": "2026-11-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-17|2027-05-25",
@@ -56437,7 +56437,7 @@
           "best_ever": 602,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-17|2027-05-26",
@@ -56509,7 +56509,7 @@
           "best_ever": 602,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-17|2027-05-27",
@@ -56574,13 +56574,14 @@
           "arrive_time": "11:30",
           "google_url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMTdqBRIDSkZLcgUSA0NERxoaEgoyMDI3LTA1LTI3agUSA0NER3IFEgNKRktCAQFIAZgBAQ==&hl=en&curr=USD",
           "fetched_at": "2026-12-30T00:45:55Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 714,
           "delta": 0,
           "best_ever": 714,
           "best_ever_date": "2026-12-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-17|2027-05-28",
@@ -56645,13 +56646,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:43:47Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 714,
           "delta": 0,
           "best_ever": 714,
           "best_ever_date": "2026-12-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-17|2027-05-29",
@@ -56723,7 +56725,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-17|2027-05-30",
@@ -56795,7 +56797,7 @@
           "best_ever": 719,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-17|2027-05-31",
@@ -56867,7 +56869,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-17|2027-06-01",
@@ -56938,7 +56940,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-18|2027-05-25",
@@ -57010,7 +57012,7 @@
           "best_ever": 602,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-18|2027-05-26",
@@ -57082,7 +57084,7 @@
           "best_ever": 602,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-18|2027-05-27",
@@ -57154,7 +57156,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-18|2027-05-28",
@@ -57226,7 +57228,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-18|2027-05-29",
@@ -57297,7 +57299,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-18|2027-05-30",
@@ -57362,13 +57364,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:44:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 720,
           "delta": 0,
           "best_ever": 719,
           "best_ever_date": "2026-11-28",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-18|2027-05-31",
@@ -57440,7 +57443,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-18|2027-06-01",
@@ -57511,7 +57514,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-18|2027-06-02",
@@ -57583,7 +57586,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-19|2027-05-26",
@@ -57655,7 +57658,7 @@
           "best_ever": 602,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-19|2027-05-27",
@@ -57727,7 +57730,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-19|2027-05-28",
@@ -57799,7 +57802,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-19|2027-05-29",
@@ -57870,7 +57873,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-19|2027-05-30",
@@ -57942,7 +57945,7 @@
           "best_ever": 719,
           "best_ever_date": "2026-11-28",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-19|2027-05-31",
@@ -58014,7 +58017,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-19|2027-06-01",
@@ -58085,7 +58088,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-19|2027-06-02",
@@ -58156,7 +58159,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-19|2027-06-03",
@@ -58227,7 +58230,7 @@
           "best_ever": 726,
           "best_ever_date": "2026-12-02",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-20|2027-05-27",
@@ -58298,7 +58301,7 @@
           "best_ever": 716,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-20|2027-05-28",
@@ -58370,7 +58373,7 @@
           "best_ever": 716,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-20|2027-05-29",
@@ -58442,7 +58445,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-20|2027-05-30",
@@ -58514,7 +58517,7 @@
           "best_ever": 716,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-20|2027-05-31",
@@ -58579,13 +58582,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:43:47Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 714,
           "delta": 0,
           "best_ever": 714,
           "best_ever_date": "2026-12-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-20|2027-06-01",
@@ -58657,7 +58661,7 @@
           "best_ever": 720,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-20|2027-06-02",
@@ -58713,22 +58717,21 @@
           "dest": "CDG",
           "depart": "2027-05-20",
           "return": "2027-06-02",
-          "price": 720,
+          "price": 713,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:23:55Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-31T00:52:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 720,
-          "delta": 0,
-          "best_ever": 720,
-          "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "delta": -7,
+          "best_ever": 713,
+          "best_ever_date": "2026-12-31",
+          "hit_target": false
         },
         {
           "key": "par|BOS|CDG|2027-05-20|2027-06-03",
@@ -58792,13 +58795,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:44:58Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 714,
           "delta": 0,
           "best_ever": 714,
           "best_ever_date": "2026-12-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-20|2027-06-04",
@@ -58870,7 +58874,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-21|2027-05-28",
@@ -58942,7 +58946,7 @@
           "best_ever": 760,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-21|2027-05-29",
@@ -59014,7 +59018,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-21|2027-05-30",
@@ -59086,7 +59090,7 @@
           "best_ever": 760,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-21|2027-05-31",
@@ -59157,7 +59161,7 @@
           "best_ever": 760,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-21|2027-06-01",
@@ -59228,7 +59232,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-21|2027-06-02",
@@ -59300,7 +59304,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-21|2027-06-03",
@@ -59371,7 +59375,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-21|2027-06-04",
@@ -59442,7 +59446,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-21|2027-06-05",
@@ -59506,13 +59510,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:45:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 769,
           "delta": 0,
           "best_ever": 743,
           "best_ever_date": "2026-11-24",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-22|2027-05-29",
@@ -59584,7 +59589,7 @@
           "best_ever": 760,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-22|2027-05-30",
@@ -59656,7 +59661,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-22|2027-05-31",
@@ -59728,7 +59733,7 @@
           "best_ever": 756,
           "best_ever_date": "2026-12-16",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-22|2027-06-01",
@@ -59799,7 +59804,7 @@
           "best_ever": 717,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-22|2027-06-02",
@@ -59871,7 +59876,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-22|2027-06-03",
@@ -59943,7 +59948,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-22|2027-06-04",
@@ -60014,7 +60019,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-22|2027-06-05",
@@ -60086,7 +60091,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-22|2027-06-06",
@@ -60151,13 +60156,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:45:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 763,
           "delta": 0,
           "best_ever": 724,
           "best_ever_date": "2026-12-25",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-23|2027-05-30",
@@ -60229,7 +60235,7 @@
           "best_ever": 760,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-23|2027-05-31",
@@ -60300,7 +60306,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-23|2027-06-01",
@@ -60364,15 +60370,14 @@
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-25T23:45:35Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-31T00:51:24Z",
+          "stale": false,
+          "error": null,
           "prev_price": 760,
           "delta": 0,
           "best_ever": 760,
           "best_ever_date": "2026-11-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "hit_target": false
         },
         {
           "key": "par|BOS|CDG|2027-05-23|2027-06-02",
@@ -60444,7 +60449,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-23|2027-06-03",
@@ -60516,7 +60521,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-23|2027-06-04",
@@ -60587,7 +60592,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-23|2027-06-05",
@@ -60644,22 +60649,21 @@
           "dest": "CDG",
           "depart": "2027-05-23",
           "return": "2027-06-05",
-          "price": 744,
+          "price": 800,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-20T22:42:04Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-31T00:52:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 744,
-          "delta": 0,
+          "delta": 56,
           "best_ever": 744,
           "best_ever_date": "2026-12-20",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "hit_target": false
         },
         {
           "key": "par|BOS|CDG|2027-05-23|2027-06-06",
@@ -60731,7 +60735,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-23|2027-06-07",
@@ -60803,7 +60807,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-24|2027-05-31",
@@ -60874,7 +60878,7 @@
           "best_ever": 717,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-24|2027-06-01",
@@ -60946,7 +60950,7 @@
           "best_ever": 717,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-24|2027-06-02",
@@ -61011,13 +61015,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:42:56Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 756,
           "delta": 0,
           "best_ever": 689,
           "best_ever_date": "2026-12-18",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-24|2027-06-03",
@@ -61088,7 +61093,7 @@
           "best_ever": 716,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-24|2027-06-04",
@@ -61160,7 +61165,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-24|2027-06-05",
@@ -61232,7 +61237,7 @@
           "best_ever": 722,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-24|2027-06-06",
@@ -61289,22 +61294,21 @@
           "dest": "CDG",
           "depart": "2027-05-24",
           "return": "2027-06-06",
-          "price": 790,
+          "price": 783,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:23:55Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-31T00:52:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 790,
-          "delta": 0,
+          "delta": -7,
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "hit_target": false
         },
         {
           "key": "par|BOS|CDG|2027-05-24|2027-06-07",
@@ -61375,7 +61379,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-24|2027-06-08",
@@ -61446,7 +61450,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-25|2027-06-01",
@@ -61518,7 +61522,7 @@
           "best_ever": 760,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-25|2027-06-02",
@@ -61590,7 +61594,7 @@
           "best_ever": 760,
           "best_ever_date": "2026-11-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-25|2027-06-03",
@@ -61662,7 +61666,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-25|2027-06-04",
@@ -61734,7 +61738,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-25|2027-06-05",
@@ -61806,7 +61810,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-25|2027-06-06",
@@ -61878,7 +61882,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-25|2027-06-07",
@@ -61948,7 +61952,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-25|2027-06-08",
@@ -62019,7 +62023,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-25|2027-06-09",
@@ -62091,7 +62095,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-26|2027-06-02",
@@ -62163,7 +62167,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-26|2027-06-03",
@@ -62235,7 +62239,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-26|2027-06-04",
@@ -62307,7 +62311,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-26|2027-06-05",
@@ -62379,7 +62383,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-26|2027-06-06",
@@ -62451,7 +62455,7 @@
           "best_ever": 723,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-26|2027-06-07",
@@ -62516,13 +62520,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:44:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 724,
           "delta": 0,
           "best_ever": 724,
           "best_ever_date": "2026-12-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-26|2027-06-08",
@@ -62594,7 +62599,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-26|2027-06-09",
@@ -62665,7 +62670,7 @@
           "best_ever": 723,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-26|2027-06-10",
@@ -62729,13 +62734,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:45:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 724,
           "delta": 0,
           "best_ever": 723,
           "best_ever_date": "2026-12-25",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-27|2027-06-03",
@@ -62807,7 +62813,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-27|2027-06-04",
@@ -62879,7 +62885,7 @@
           "best_ever": 704,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-27|2027-06-05",
@@ -62951,7 +62957,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-27|2027-06-06",
@@ -63022,7 +63028,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-27|2027-06-07",
@@ -63093,7 +63099,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-27|2027-06-08",
@@ -63164,7 +63170,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-27|2027-06-09",
@@ -63236,7 +63242,7 @@
           "best_ever": 769,
           "best_ever_date": "2026-12-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-27|2027-06-10",
@@ -63307,7 +63313,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-27|2027-06-11",
@@ -63377,7 +63383,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-28|2027-06-04",
@@ -63449,7 +63455,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-28|2027-06-05",
@@ -63521,7 +63527,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-28|2027-06-06",
@@ -63593,7 +63599,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-28|2027-06-07",
@@ -63664,7 +63670,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-28|2027-06-08",
@@ -63736,7 +63742,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-28|2027-06-09",
@@ -63808,7 +63814,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-28|2027-06-10",
@@ -63880,7 +63886,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-28|2027-06-11",
@@ -63952,7 +63958,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-28|2027-06-12",
@@ -64024,7 +64030,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-29|2027-06-05",
@@ -64096,7 +64102,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-29|2027-06-06",
@@ -64161,13 +64167,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:42:36Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 744,
           "delta": 0,
           "best_ever": 744,
           "best_ever_date": "2026-12-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-29|2027-06-07",
@@ -64239,7 +64246,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-29|2027-06-08",
@@ -64311,7 +64318,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-29|2027-06-09",
@@ -64383,7 +64390,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-29|2027-06-10",
@@ -64455,7 +64462,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-29|2027-06-11",
@@ -64526,7 +64533,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-23",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-29|2027-06-12",
@@ -64598,7 +64605,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-29|2027-06-13",
@@ -64669,7 +64676,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-30|2027-06-06",
@@ -64741,7 +64748,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-30|2027-06-07",
@@ -64813,7 +64820,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-30|2027-06-08",
@@ -64885,7 +64892,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-23",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-30|2027-06-09",
@@ -64957,7 +64964,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-30|2027-06-10",
@@ -65029,7 +65036,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-30|2027-06-11",
@@ -65100,7 +65107,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-30|2027-06-12",
@@ -65172,7 +65179,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-30|2027-06-13",
@@ -65244,7 +65251,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-30|2027-06-14",
@@ -65316,7 +65323,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-31|2027-06-07",
@@ -65388,7 +65395,7 @@
           "best_ever": 805,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-31|2027-06-08",
@@ -65460,7 +65467,7 @@
           "best_ever": 785,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-31|2027-06-09",
@@ -65531,7 +65538,7 @@
           "best_ever": 785,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-31|2027-06-10",
@@ -65602,7 +65609,7 @@
           "best_ever": 785,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-31|2027-06-11",
@@ -65672,7 +65679,7 @@
           "best_ever": 785,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-31|2027-06-12",
@@ -65743,7 +65750,7 @@
           "best_ever": 785,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-31|2027-06-13",
@@ -65815,7 +65822,7 @@
           "best_ever": 785,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-31|2027-06-14",
@@ -65886,7 +65893,7 @@
           "best_ever": 785,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-05-31|2027-06-15",
@@ -65958,7 +65965,7 @@
           "best_ever": 785,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-01|2027-06-08",
@@ -66030,7 +66037,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-01|2027-06-09",
@@ -66102,7 +66109,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-01|2027-06-10",
@@ -66174,7 +66181,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-01|2027-06-11",
@@ -66245,7 +66252,7 @@
           "best_ever": 769,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-01|2027-06-12",
@@ -66317,7 +66324,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-01|2027-06-13",
@@ -66389,7 +66396,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-01|2027-06-14",
@@ -66461,7 +66468,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-01|2027-06-15",
@@ -66533,7 +66540,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-01|2027-06-16",
@@ -66605,7 +66612,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-02|2027-06-09",
@@ -66677,7 +66684,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-02|2027-06-10",
@@ -66749,7 +66756,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-02|2027-06-11",
@@ -66821,7 +66828,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-02|2027-06-12",
@@ -66886,13 +66893,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:43:19Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 744,
           "delta": 0,
           "best_ever": 743,
           "best_ever_date": "2026-12-23",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-02|2027-06-13",
@@ -66964,7 +66972,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-02|2027-06-14",
@@ -67035,7 +67043,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-02|2027-06-15",
@@ -67107,7 +67115,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-02|2027-06-16",
@@ -67179,7 +67187,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-02|2027-06-17",
@@ -67244,13 +67252,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:45:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 744,
           "delta": 0,
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-03|2027-06-10",
@@ -67322,7 +67331,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-03|2027-06-11",
@@ -67394,7 +67403,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-03|2027-06-12",
@@ -67465,7 +67474,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-03|2027-06-13",
@@ -67537,7 +67546,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-03|2027-06-14",
@@ -67609,7 +67618,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-03|2027-06-15",
@@ -67681,7 +67690,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-03|2027-06-16",
@@ -67753,7 +67762,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-03|2027-06-17",
@@ -67824,7 +67833,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-03|2027-06-18",
@@ -67895,7 +67904,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-04|2027-06-11",
@@ -67966,7 +67975,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-04|2027-06-12",
@@ -68038,7 +68047,7 @@
           "best_ever": 769,
           "best_ever_date": "2026-12-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-04|2027-06-13",
@@ -68110,7 +68119,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-04|2027-06-14",
@@ -68180,7 +68189,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-04|2027-06-15",
@@ -68252,7 +68261,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-04|2027-06-16",
@@ -68324,7 +68333,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-04|2027-06-17",
@@ -68396,7 +68405,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-04|2027-06-18",
@@ -68468,7 +68477,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-04|2027-06-19",
@@ -68540,7 +68549,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-05|2027-06-12",
@@ -68612,7 +68621,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-05|2027-06-13",
@@ -68684,7 +68693,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-05|2027-06-14",
@@ -68756,7 +68765,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-05|2027-06-15",
@@ -68827,7 +68836,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-05|2027-06-16",
@@ -68899,7 +68908,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-05|2027-06-17",
@@ -68970,7 +68979,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-05|2027-06-18",
@@ -69035,13 +69044,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:44:37Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 744,
           "delta": 0,
           "best_ever": 744,
           "best_ever_date": "2026-12-20",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-05|2027-06-19",
@@ -69113,7 +69123,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-05|2027-06-20",
@@ -69185,7 +69195,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-06|2027-06-13",
@@ -69257,7 +69267,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-06|2027-06-14",
@@ -69322,13 +69332,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:42:36Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 769,
           "delta": 0,
           "best_ever": 689,
           "best_ever_date": "2026-12-18",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-06|2027-06-15",
@@ -69399,7 +69410,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-06|2027-06-16",
@@ -69471,7 +69482,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-06|2027-06-17",
@@ -69542,7 +69553,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-06|2027-06-18",
@@ -69614,7 +69625,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-06|2027-06-19",
@@ -69685,7 +69696,7 @@
           "best_ever": 769,
           "best_ever_date": "2026-12-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-06|2027-06-20",
@@ -69757,7 +69768,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-06|2027-06-21",
@@ -69829,7 +69840,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-07|2027-06-14",
@@ -69901,7 +69912,7 @@
           "best_ever": 769,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-07|2027-06-15",
@@ -69973,7 +69984,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-07|2027-06-16",
@@ -70045,7 +70056,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-07|2027-06-17",
@@ -70117,7 +70128,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-07|2027-06-18",
@@ -70189,7 +70200,7 @@
           "best_ever": 769,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-07|2027-06-19",
@@ -70259,7 +70270,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-07|2027-06-20",
@@ -70331,7 +70342,7 @@
           "best_ever": 769,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-07|2027-06-21",
@@ -70403,7 +70414,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-07|2027-06-22",
@@ -70474,7 +70485,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-08|2027-06-15",
@@ -70546,7 +70557,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-08|2027-06-16",
@@ -70617,7 +70628,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-08|2027-06-17",
@@ -70689,7 +70700,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-08|2027-06-18",
@@ -70761,7 +70772,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-08|2027-06-19",
@@ -70833,7 +70844,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-08|2027-06-20",
@@ -70898,13 +70909,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:44:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 799,
           "delta": 0,
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-08|2027-06-21",
@@ -70975,7 +70987,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-08|2027-06-22",
@@ -71040,13 +71052,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:44:58Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 799,
           "delta": 0,
           "best_ever": 754,
           "best_ever_date": "2026-12-17",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-08|2027-06-23",
@@ -71110,13 +71123,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:45:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 799,
           "delta": 0,
           "best_ever": 770,
           "best_ever_date": "2026-12-07",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-09|2027-06-16",
@@ -71188,7 +71202,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-09|2027-06-17",
@@ -71253,13 +71267,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:42:36Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 744,
           "delta": 0,
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-09|2027-06-18",
@@ -71331,7 +71346,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-09|2027-06-19",
@@ -71402,7 +71417,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-09|2027-06-20",
@@ -71474,7 +71489,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-09|2027-06-21",
@@ -71545,7 +71560,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-09|2027-06-22",
@@ -71617,7 +71632,7 @@
           "best_ever": 744,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-09|2027-06-23",
@@ -71689,7 +71704,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-09|2027-06-24",
@@ -71760,7 +71775,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-10|2027-06-17",
@@ -71832,7 +71847,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-10|2027-06-18",
@@ -71903,7 +71918,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-10|2027-06-19",
@@ -71975,7 +71990,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-10|2027-06-20",
@@ -72046,7 +72061,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-10|2027-06-21",
@@ -72118,7 +72133,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-10|2027-06-22",
@@ -72190,7 +72205,7 @@
           "best_ever": 769,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-10|2027-06-23",
@@ -72246,22 +72261,21 @@
           "dest": "CDG",
           "depart": "2027-06-10",
           "return": "2027-06-23",
-          "price": 769,
+          "price": 833,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-24T23:55:11Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-31T00:52:17Z",
+          "stale": false,
+          "error": null,
           "prev_price": 769,
-          "delta": 0,
+          "delta": 64,
           "best_ever": 769,
           "best_ever_date": "2026-12-24",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "hit_target": false
         },
         {
           "key": "par|BOS|CDG|2027-06-10|2027-06-24",
@@ -72333,7 +72347,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-10|2027-06-25",
@@ -72404,7 +72418,7 @@
           "best_ever": 743,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-11|2027-06-18",
@@ -72476,7 +72490,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-11|2027-06-19",
@@ -72548,7 +72562,7 @@
           "best_ever": 689,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-11|2027-06-20",
@@ -72620,7 +72634,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-11|2027-06-21",
@@ -72691,7 +72705,7 @@
           "best_ever": 703,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-11|2027-06-22",
@@ -72763,7 +72777,7 @@
           "best_ever": 704,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-11|2027-06-23",
@@ -72835,7 +72849,7 @@
           "best_ever": 724,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-11|2027-06-24",
@@ -72907,7 +72921,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-11|2027-06-25",
@@ -72978,7 +72992,7 @@
           "best_ever": 703,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-11|2027-06-26",
@@ -73050,7 +73064,7 @@
           "best_ever": 703,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-12|2027-06-19",
@@ -73122,7 +73136,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-12|2027-06-20",
@@ -73194,7 +73208,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-12|2027-06-21",
@@ -73259,13 +73273,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:42:56Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 754,
           "delta": 0,
           "best_ever": 754,
           "best_ever_date": "2026-12-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-12|2027-06-22",
@@ -73336,7 +73351,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-12|2027-06-23",
@@ -73407,7 +73422,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-23",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-12|2027-06-24",
@@ -73479,7 +73494,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-12|2027-06-25",
@@ -73551,7 +73566,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-23",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-12|2027-06-26",
@@ -73623,7 +73638,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-12|2027-06-27",
@@ -73694,7 +73709,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-13|2027-06-20",
@@ -73766,7 +73781,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-13|2027-06-21",
@@ -73838,7 +73853,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-13|2027-06-22",
@@ -73909,7 +73924,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-13|2027-06-23",
@@ -73980,7 +73995,7 @@
           "best_ever": 769,
           "best_ever_date": "2026-12-27",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-13|2027-06-24",
@@ -74051,7 +74066,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-13|2027-06-25",
@@ -74108,22 +74123,21 @@
           "dest": "CDG",
           "depart": "2027-06-13",
           "return": "2027-06-25",
-          "price": 754,
+          "price": 807,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-18T23:10:24Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-31T00:52:01Z",
+          "stale": false,
+          "error": null,
           "prev_price": 754,
-          "delta": 0,
+          "delta": 53,
           "best_ever": 754,
           "best_ever_date": "2026-12-18",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "hit_target": false
         },
         {
           "key": "par|BOS|CDG|2027-06-13|2027-06-26",
@@ -74195,7 +74209,7 @@
           "best_ever": 769,
           "best_ever_date": "2026-12-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-13|2027-06-27",
@@ -74267,7 +74281,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-23",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-13|2027-06-28",
@@ -74338,7 +74352,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-14|2027-06-21",
@@ -74410,7 +74424,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-14|2027-06-22",
@@ -74481,7 +74495,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-14|2027-06-23",
@@ -74552,7 +74566,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-14|2027-06-24",
@@ -74623,7 +74637,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-14|2027-06-25",
@@ -74695,7 +74709,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-14|2027-06-26",
@@ -74759,13 +74773,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:44:15Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 809,
           "delta": 0,
           "best_ever": 755,
           "best_ever_date": "2026-12-17",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-14|2027-06-27",
@@ -74837,7 +74852,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-14|2027-06-28",
@@ -74908,7 +74923,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-14|2027-06-29",
@@ -74980,7 +74995,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-15|2027-06-22",
@@ -75052,7 +75067,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-15|2027-06-23",
@@ -75124,7 +75139,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-07",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-15|2027-06-24",
@@ -75196,7 +75211,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-15|2027-06-25",
@@ -75261,13 +75276,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:43:19Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 789,
           "delta": 0,
           "best_ever": 754,
           "best_ever_date": "2026-12-19",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-15|2027-06-26",
@@ -75339,7 +75355,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-15|2027-06-27",
@@ -75411,7 +75427,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-15|2027-06-28",
@@ -75476,13 +75492,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:44:37Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 789,
           "delta": 0,
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-15|2027-06-29",
@@ -75554,7 +75571,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-15|2027-06-30",
@@ -75626,7 +75643,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-16|2027-06-23",
@@ -75698,7 +75715,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-16|2027-06-24",
@@ -75770,7 +75787,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-16|2027-06-25",
@@ -75842,7 +75859,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-16|2027-06-26",
@@ -75913,7 +75930,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-16|2027-06-27",
@@ -75977,13 +75994,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:43:47Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 754,
           "delta": 0,
           "best_ever": 754,
           "best_ever_date": "2026-12-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-16|2027-06-28",
@@ -76055,7 +76073,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-16|2027-06-29",
@@ -76127,7 +76145,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-16|2027-06-30",
@@ -76199,7 +76217,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-16|2027-07-01",
@@ -76264,13 +76282,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:45:26Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 754,
           "delta": 0,
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-17|2027-06-24",
@@ -76342,7 +76361,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-17|2027-06-25",
@@ -76414,7 +76433,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-17",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-17|2027-06-26",
@@ -76486,7 +76505,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-17|2027-06-27",
@@ -76558,7 +76577,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-17|2027-06-28",
@@ -76623,13 +76642,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:44:06Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 754,
           "delta": 0,
           "best_ever": 754,
           "best_ever_date": "2026-12-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-17|2027-06-29",
@@ -76701,7 +76721,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-17|2027-06-30",
@@ -76772,7 +76792,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-17|2027-07-01",
@@ -76844,7 +76864,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-17|2027-07-02",
@@ -76916,7 +76936,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-18|2027-06-25",
@@ -76988,7 +77008,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-18|2027-06-26",
@@ -77060,7 +77080,7 @@
           "best_ever": 769,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-18|2027-06-27",
@@ -77131,7 +77151,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-18|2027-06-28",
@@ -77203,7 +77223,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-18|2027-06-29",
@@ -77275,7 +77295,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-29",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-18|2027-06-30",
@@ -77332,22 +77352,21 @@
           "dest": "CDG",
           "depart": "2027-06-18",
           "return": "2027-06-30",
-          "price": 809,
+          "price": 955,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-27T23:18:25Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-31T00:52:11Z",
+          "stale": false,
+          "error": null,
           "prev_price": 809,
-          "delta": 0,
+          "delta": 146,
           "best_ever": 790,
           "best_ever_date": "2026-12-08",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "hit_target": false
         },
         {
           "key": "par|BOS|CDG|2027-06-18|2027-07-01",
@@ -77418,7 +77437,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-18|2027-07-02",
@@ -77489,7 +77508,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-18|2027-07-03",
@@ -77561,7 +77580,7 @@
           "best_ever": 835,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-19|2027-06-26",
@@ -77633,7 +77652,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-19|2027-06-27",
@@ -77705,7 +77724,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-19|2027-06-28",
@@ -77777,7 +77796,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-19|2027-06-29",
@@ -77848,7 +77867,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-19|2027-06-30",
@@ -77919,7 +77938,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-19|2027-07-01",
@@ -77990,7 +78009,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-19|2027-07-02",
@@ -78062,7 +78081,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-19|2027-07-03",
@@ -78133,7 +78152,7 @@
           "best_ever": 755,
           "best_ever_date": "2026-12-17",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-19|2027-07-04",
@@ -78204,7 +78223,7 @@
           "best_ever": 791,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-20|2027-06-27",
@@ -78276,7 +78295,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-20|2027-06-28",
@@ -78347,7 +78366,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-20|2027-06-29",
@@ -78418,7 +78437,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-20|2027-06-30",
@@ -78490,7 +78509,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-20|2027-07-01",
@@ -78562,7 +78581,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-20",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-20|2027-07-02",
@@ -78634,7 +78653,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-20|2027-07-03",
@@ -78691,22 +78710,21 @@
           "dest": "CDG",
           "depart": "2027-06-20",
           "return": "2027-07-03",
-          "price": 865,
+          "price": 862,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-16T09:24:09Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-31T00:52:27Z",
+          "stale": false,
+          "error": null,
           "prev_price": 865,
-          "delta": 0,
+          "delta": -3,
           "best_ever": 835,
           "best_ever_date": "2026-12-06",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "hit_target": false
         },
         {
           "key": "par|BOS|CDG|2027-06-20|2027-07-04",
@@ -78776,7 +78794,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-23",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-20|2027-07-05",
@@ -78847,7 +78865,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-21|2027-06-28",
@@ -78919,7 +78937,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-21|2027-06-29",
@@ -78991,7 +79009,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-21|2027-06-30",
@@ -79056,13 +79074,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:43:13Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 860,
           "delta": 0,
           "best_ever": 790,
           "best_ever_date": "2026-12-09",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-21|2027-07-01",
@@ -79134,7 +79153,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-21|2027-07-02",
@@ -79206,7 +79225,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-21|2027-07-03",
@@ -79278,7 +79297,7 @@
           "best_ever": 835,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-21|2027-07-04",
@@ -79349,7 +79368,7 @@
           "best_ever": 791,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-21|2027-07-05",
@@ -79421,7 +79440,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-21|2027-07-06",
@@ -79492,7 +79511,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-22|2027-06-29",
@@ -79564,7 +79583,7 @@
           "best_ever": 770,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-22|2027-06-30",
@@ -79636,7 +79655,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-22|2027-07-01",
@@ -79708,7 +79727,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-19",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-22|2027-07-02",
@@ -79780,7 +79799,7 @@
           "best_ever": 788,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-22|2027-07-03",
@@ -79837,18 +79856,18 @@
           "dest": "CDG",
           "depart": "2027-06-22",
           "return": "2027-07-03",
-          "price": 899,
+          "price": 900,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-30T00:44:06Z",
+          "fetched_at": "2026-12-31T00:51:56Z",
           "stale": false,
           "error": null,
           "prev_price": 899,
-          "delta": 0,
+          "delta": 1,
           "best_ever": 835,
           "best_ever_date": "2026-12-06",
           "hit_target": false
@@ -79907,22 +79926,21 @@
           "dest": "CDG",
           "depart": "2027-06-22",
           "return": "2027-07-04",
-          "price": 869,
+          "price": 826,
           "airline": null,
           "stops": null,
           "duration": null,
           "depart_time": null,
           "arrive_time": null,
           "google_url": "",
-          "fetched_at": "2026-12-29T02:44:00Z",
-          "stale": true,
-          "error": "empty result",
+          "fetched_at": "2026-12-31T00:52:11Z",
+          "stale": false,
+          "error": null,
           "prev_price": 869,
-          "delta": 0,
+          "delta": -43,
           "best_ever": 791,
           "best_ever_date": "2026-12-01",
-          "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "hit_target": false
         },
         {
           "key": "par|BOS|CDG|2027-06-22|2027-07-05",
@@ -79993,7 +80011,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-24",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-22|2027-07-06",
@@ -80065,7 +80083,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-22|2027-07-07",
@@ -80137,7 +80155,7 @@
           "best_ever": 788,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-23|2027-06-30",
@@ -80209,7 +80227,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-23|2027-07-01",
@@ -80281,7 +80299,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-23|2027-07-02",
@@ -80353,7 +80371,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-23|2027-07-03",
@@ -80425,7 +80443,7 @@
           "best_ever": 835,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-23|2027-07-04",
@@ -80497,7 +80515,7 @@
           "best_ever": 791,
           "best_ever_date": "2026-12-01",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-23|2027-07-05",
@@ -80569,7 +80587,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-18",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-23|2027-07-06",
@@ -80640,7 +80658,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-23|2027-07-07",
@@ -80712,7 +80730,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-23|2027-07-08",
@@ -80784,7 +80802,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-24|2027-07-01",
@@ -80856,7 +80874,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-24|2027-07-02",
@@ -80928,7 +80946,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-24|2027-07-03",
@@ -81000,7 +81018,7 @@
           "best_ever": 835,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-24|2027-07-04",
@@ -81072,7 +81090,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-23",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-24|2027-07-05",
@@ -81144,7 +81162,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-24|2027-07-06",
@@ -81216,7 +81234,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-24|2027-07-07",
@@ -81288,7 +81306,7 @@
           "best_ever": 790,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-24|2027-07-08",
@@ -81360,7 +81378,7 @@
           "best_ever": 768,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-24|2027-07-09",
@@ -81432,7 +81450,7 @@
           "best_ever": 754,
           "best_ever_date": "2026-12-22",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-25|2027-07-02",
@@ -81504,7 +81522,7 @@
           "best_ever": 805,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-25|2027-07-03",
@@ -81576,7 +81594,7 @@
           "best_ever": 850,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-25|2027-07-04",
@@ -81641,13 +81659,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:43:13Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 834,
           "delta": 0,
           "best_ever": 834,
           "best_ever_date": "2026-12-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-25|2027-07-05",
@@ -81718,7 +81737,7 @@
           "best_ever": 805,
           "best_ever_date": "2026-12-09",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-25|2027-07-06",
@@ -81790,7 +81809,7 @@
           "best_ever": 805,
           "best_ever_date": "2026-12-08",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-25|2027-07-07",
@@ -81862,7 +81881,7 @@
           "best_ever": 753,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-25|2027-07-08",
@@ -81933,7 +81952,7 @@
           "best_ever": 805,
           "best_ever_date": "2026-12-06",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-25|2027-07-09",
@@ -81998,13 +82017,14 @@
           "arrive_time": null,
           "google_url": "",
           "fetched_at": "2026-12-30T00:45:18Z",
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "empty result",
           "prev_price": 754,
           "delta": 0,
           "best_ever": 754,
           "best_ever_date": "2026-12-30",
-          "hit_target": false
+          "hit_target": false,
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         },
         {
           "key": "par|BOS|CDG|2027-06-25|2027-07-10",
@@ -82075,7 +82095,7 @@
           "best_ever": 833,
           "best_ever_date": "2026-12-25",
           "hit_target": false,
-          "last_attempt_at": "2026-12-30T00:37:05Z"
+          "last_attempt_at": "2026-12-31T00:45:47Z"
         }
       ],
       "cheapest": {
